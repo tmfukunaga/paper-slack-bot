@@ -31,7 +31,8 @@
     "2026-11-25": 20,
     "2026-11-26": 25,
     "2026-11-27": 25,
-    "2026-11-28": 25
+    "2026-11-28": 25,
+    "2026-11-29": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -618,6 +619,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Halide Anions Regulate the Self-Assembly of HPMC Coating on PP Separator to Synergistically Modulate Weak Solvation Structure and Anode Interface to Enhance Lithium Metal Battery"
+    },
+    "10.1002/adfm.79851": {
+      "doi": "10.1002/adfm.79851",
+      "posted_at": "2026-11-28T17:33:24+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795887204.644999",
+      "summary_character_count": 114,
+      "summary_japanese": "微流体下の速度論制御で、従来得られなかった1D PbBr2-PW12 sub-nanowiresを合成した。乾燥時の自発的らせん化はL/D-leucineで制御され、9.6–16%のスピン偏極と円偏光フォトディテクターを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Halide-Polyoxometalate Sub-1 nm Nanowires: Kinetic-Controlled Microfluidic Synthesis, Chiroptical and Spin Polarization Properties"
     },
     "10.1002/adfm.79868": {
       "doi": "10.1002/adfm.79868",
@@ -9230,6 +9244,19 @@
       "summary_used_fallback": false,
       "title": "Slanted Lithium Niobate Meta-Atoms Enable Nonlinear Chiroptical Response With Electro-Optic Tunability"
     },
+    "10.1002/lpor.72288": {
+      "doi": "10.1002/lpor.72288",
+      "posted_at": "2026-11-28T17:33:20+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795887200.222179",
+      "summary_character_count": 93,
+      "summary_japanese": "開口四量体メタサーフェスで単一符号の超キラル場を生成し、遠方場キラルフラックスによりペニシラミン鏡像異性体を識別した。理論・数値・実験で検証し、最小識別濃度0.1 μg/μLを達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Theoretical and Experimental Demonstration of Trace Enantiomer Sensing via Chiral Flux in Aperture Tetramers Metasurfaces"
+    },
     "10.1002/maco.70299": {
       "doi": "10.1002/maco.70299",
       "posted_at": "2026-11-05T06:47:22+00:00",
@@ -13525,6 +13552,19 @@
       "summary_used_fallback": false,
       "title": "Synthesis of Chiral Pyrrolo[3,2,1- ij ]quinolines by Rh-Catalyzed Asymmetric Arylation/Acid-Promoted Condensation Sequence"
     },
+    "10.1021/acs.joc.6c02448": {
+      "doi": "10.1021/acs.joc.6c02448",
+      "posted_at": "2026-11-28T17:33:35+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795887214.978399",
+      "summary_character_count": 132,
+      "summary_japanese": "補因子欠損ene-reductaseに外因性flavin mononucleotideをin situ再構成し、可視光駆動でキラルγ-aryl estersを最大92%収率、99% ee超で合成した。ITC/CD解析で、脱溶媒和と構造変化を伴う補因子統合を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Plug-and-Play Photoenzymatic Platform for the Asymmetric Synthesis of Chiral γ -Aryl Esters"
+    },
     "10.1021/acs.jpca.6c01773": {
       "doi": "10.1021/acs.jpca.6c01773",
       "posted_at": "2026-09-05T12:22:41+00:00",
@@ -15675,6 +15715,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synergistic Pd/Cu Catalysis for the Asymmetric Synthesis of Alkylidenecycloalkanes Bearing Axial and Central Chirality"
+    },
+    "10.1021/acs.orglett.6c04702": {
+      "doi": "10.1021/acs.orglett.6c04702",
+      "posted_at": "2026-11-28T17:33:30+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795887210.585759",
+      "summary_character_count": 133,
+      "summary_japanese": "キラルphosphoramidite配位子制御Pd触媒により、プロキラル2-bromoaryldivinylphosphine oxideを非対称脱対称化endocyclizationし、P-不斉benzophosphole oxideを高いエナンチオマー比で得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Palladium-Catalyzed Desymmetrizing Endo-Cyclization for the Construction of P-Stereogenic Centers"
     },
     "10.1021/acs.orglett.6c04717": {
       "doi": "10.1021/acs.orglett.6c04717",
@@ -29330,6 +29383,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Automated Corner Detection for Shape Characterization of Molecular Cages"
+    },
+    "10.26434/chemrxiv.15012885/v1": {
+      "doi": "10.26434/chemrxiv.15012885/v1",
+      "posted_at": "2026-11-28T17:33:39+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795887219.270039",
+      "summary_character_count": 104,
+      "summary_japanese": "Ru(β-diketonate)3誘導体のキラリティ依存吸収をDFT/TD-DFTで解析し、733 nm帯は励起子結合ではなく、パッキングにより強制されるRu–O距離や配座変化、分子間接触に起因すると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Dependent Packing and the Visible LMCT Band of Arylethynyl-Substituted Ru(β-diketonate)3 Complexes: A Computational Study"
     },
     "10.26434/chemrxiv.15012905/v1": {
       "doi": "10.26434/chemrxiv.15012905/v1",
