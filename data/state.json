@@ -32,7 +32,7 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 5
+    "2026-11-29": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -11746,6 +11746,19 @@
       "summary_used_fallback": false,
       "title": "Comparative investigation of chirality-dependent thermoelectric performance in hexagonal boron nitride nanoscrolls under ballistic transport regime"
     },
+    "10.1016/j.rinp.2026.108795": {
+      "doi": "10.1016/j.rinp.2026.108795",
+      "posted_at": "2026-11-28T19:32:07+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795894327.080849",
+      "summary_character_count": 111,
+      "summary_japanese": "非対称十字型BaTiO3単層メタサーフェスで磁気双極子共鳴を利用し、474 nmで円二色性0.872、Q値1185を達成した。腕幅の変更で円二色性の符号を0.99から−0.98へ反転し、他の寸法で共鳴波長を独立に調整した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Sign-switchable circular dichroism in single-layer BaTiO3 metasurfaces via magnetic resonance"
+    },
     "10.1016/j.saa.2026.129096": {
       "doi": "10.1016/j.saa.2026.129096",
       "posted_at": "2026-11-07T13:01:54+00:00",
@@ -20077,6 +20090,19 @@
       "summary_used_fallback": false,
       "title": "Spiral-in-Shrink Assembly of Microarchitected Circularly Polarized Luminescent Networks"
     },
+    "10.1021/jacs.6c18862": {
+      "doi": "10.1021/jacs.6c18862",
+      "posted_at": "2026-11-28T19:32:01+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795894321.350529",
+      "summary_character_count": 133,
+      "summary_japanese": "photoredox/Ni二重触媒により、alkyl iodideとalkyl bromideのハロゲン原子移動に伴うラジカル生成速度差を利用し、アルケンを位置切替的かつ高エナンチオ選択的にdialkylationして、β-・γ-amino estersを合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Regioswitchable and Enantioselective Dialkylation of Alkenes: Modular Access to Chiral β- and γ-Amino Esters"
+    },
     "10.1021/jacs.6c18941": {
       "doi": "10.1021/jacs.6c18941",
       "posted_at": "2026-11-05T19:29:42+00:00",
@@ -22664,6 +22690,19 @@
       "summary_used_fallback": false,
       "title": "Integrating redox activity and chirality into 1D covalent organic frameworks for synergistic enantioselective sensing"
     },
+    "10.1039/d6cc06107a": {
+      "doi": "10.1039/d6cc06107a",
+      "posted_at": "2026-11-28T19:32:17+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795894337.534069",
+      "summary_character_count": 118,
+      "summary_japanese": "アミノ酸由来キラルロッドを恒常的な構築単位として用い、立体情報とserine由来官能基を細孔へ移したhomochiral MOFを構築した。SPE条件でラセミ体ibuprofenをエナンチオ選択的に認識し、(R)-体に富む溶出液を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Transferring chirality and functionality through persistent rod-like building units: a homochiral MOF for ibuprofen enantiodiscrimination"
+    },
     "10.1039/d6cc06120f": {
       "doi": "10.1039/d6cc06120f",
       "posted_at": "2026-11-26T03:34:51+00:00",
@@ -22975,6 +23014,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Catalytic construction of P-stereogenic centers"
+    },
+    "10.1039/d6qi01395c": {
+      "doi": "10.1039/d6qi01395c",
+      "posted_at": "2026-11-28T19:32:13+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795894332.954989",
+      "summary_character_count": 300,
+      "summary_japanese": "This study rationally designed and controllably assembled supramolecular isomeric DyIII nano-macrocycles containing different numbers of building blocks. The work aimed to elucidate the assembly rules governing these metal clusters and to clarify correlations between their structures and properties.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Rational Design and Controllable Assembly of Supramolecular Isomeric DyIII Nano-macrocycles with Varying Numbers of Building Blocks"
     },
     "10.1039/d6qi02239a": {
       "doi": "10.1039/d6qi02239a",
@@ -30111,6 +30163,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral Behavior and Racemization of Salen-Type Ligands and Their Iron Complexes: An X-Ray Crystal Structure Study"
+    },
+    "10.3390/cryst16120755": {
+      "doi": "10.3390/cryst16120755",
+      "posted_at": "2026-11-28T19:31:55+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795894315.848469",
+      "summary_character_count": 124,
+      "summary_japanese": "人工光ヌクレアーゼ足場APPEの単結晶X線構造で、(S)炭素中心を保ちながら窒素配置が逆の(CS, NR)と(CS, NS)配座が同一非対称単位に共存した。相互作用エネルギーはほぼ同一で、孤立分子最適化ではBが70.4 kJ/mol大きく低下した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Coexistence of Opposite Nitrogen Configurations in a Carbon-Chiral Dipicolylamine Crystal"
     },
     "10.3390/e28101065": {
       "doi": "10.3390/e28101065",
