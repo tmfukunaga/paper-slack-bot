@@ -32,7 +32,7 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 10
+    "2026-11-29": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1126,6 +1126,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Smart Luminescent Materials: From Basic Luminophores to Stimuli-Responsive Luminescent Systems"
+    },
+    "10.1002/adma.75727": {
+      "doi": "10.1002/adma.75727",
+      "posted_at": "2026-11-28T23:41:17+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795909277.559689",
+      "summary_character_count": 106,
+      "summary_japanese": "希薄C合金化によりGeSn薄膜をCGeSnへ設計し、負の縦磁気抵抗と堅牢な平面Hall効果を観測した。磁場・角度・温度・組成依存性はカイラル異常の輸送現象論に従い、CMOS互換半導体でその輸送シグネチャを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor"
     },
     "10.1002/adma.75741": {
       "doi": "10.1002/adma.75741",
@@ -8684,6 +8697,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Synthetic Journey Toward Functional N -Amidophenyl-Substituted Hexaaza[1 6 ]paracyclophanes"
+    },
+    "10.1002/ejoc.71011": {
+      "doi": "10.1002/ejoc.71011",
+      "posted_at": "2026-11-28T23:41:21+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795909281.653439",
+      "summary_character_count": 95,
+      "summary_japanese": "キラルindolizineの不斉合成について、金属触媒、有機触媒、光電気触媒による近年の革新的手法を、キラル要素と触媒的不斉反応別に整理し、その合成的可能性と実用的価値を概説する総説である。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Advancements in Enantioselective Synthesis of Chiral Indolizines"
     },
     "10.1002/ejoc.71025": {
       "doi": "10.1002/ejoc.71025",
@@ -22872,6 +22898,19 @@
       "summary_used_fallback": false,
       "title": "Photosensitive silicon-based optically switchable terahertz metasurface: linear and circular dichroism control and near- and far-field four-channel multiplexing"
     },
+    "10.1039/d6dt02260j": {
+      "doi": "10.1039/d6dt02260j",
+      "posted_at": "2026-11-28T23:41:30+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795909290.157719",
+      "summary_character_count": 121,
+      "summary_japanese": "Ni(acac)2(R/S-3-quinuclidinol)2の鏡像異性錯体を軸配位で設計し、両温度相で極性I2結晶を形成した。約330 Kの可逆相転移を示し、b軸方向で約5–6 pC N−1の圧電応答と広い励起波長域でのSHG信号を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Axial coordination of chiral ligands affords polar Ni(ii) crystals with piezoelectric and second-harmonic generation responses"
+    },
     "10.1039/d6mh01600f": {
       "doi": "10.1039/d6mh01600f",
       "posted_at": "2026-11-25T03:57:11+00:00",
@@ -22936,6 +22975,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Intensity enhancement of circularly polarized luminescence in TbPO 4 ·0.64H 2 O nanocrystals induced by the antenna effect"
+    },
+    "10.1039/d6nr03226e": {
+      "doi": "10.1039/d6nr03226e",
+      "posted_at": "2026-11-28T23:41:26+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795909286.178779",
+      "summary_character_count": 130,
+      "summary_japanese": "テトラアニオン性cyclophane ACypによるisotonitazeneと活性代謝物の包接を計算解析し、1:1複合体の自発的・発熱的会合と、水中での持続的包接を示した。認識は主にammonium-carboxylate静電相互作用と誘起適合に支配された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Toward a strategy against isotonitazene intoxication through supramolecular sequestration of the parent opioid and its active metabolites"
     },
     "10.1039/d6nr03503e": {
       "doi": "10.1039/d6nr03503e",
@@ -23807,6 +23859,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Application of vibrational circular dichroism for determining the absolute configuration of Bubonium graveolens plant major constituents"
+    },
+    "10.1080/00397911.2026.2765878": {
+      "doi": "10.1080/00397911.2026.2765878",
+      "posted_at": "2026-11-28T23:41:36+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795909296.710089",
+      "summary_character_count": 133,
+      "summary_japanese": "キラルNi(II) Schiff-base錯体を鋳型に、propargylamine付加とSonogashiraクロスカップリングでβ-N-propargylaminoalanine誘導体を合成し、ee>99%を保持した。脱錯体化で新規5種を30–57%収率で得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Stereoselective synthesis of β-N-propargylaminoalanine derivatives using a chiral Ni(II) schiff-base complex"
     },
     "10.1080/01457632.2026.2752478": {
       "doi": "10.1080/01457632.2026.2752478",
