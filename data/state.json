@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-10-28": 16,
     "2026-10-29": 15,
     "2026-10-30": 15,
     "2026-10-31": 30,
@@ -32,7 +31,7 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 15
+    "2026-11-29": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -22755,6 +22754,19 @@
       "summary_used_fallback": false,
       "title": "Impact of monomer purity on backbone branching and optoelectronic properties of chiral bifacial IDT copolymers via direct arylation polymerisation"
     },
+    "10.1039/d6cc06138a": {
+      "doi": "10.1039/d6cc06138a",
+      "posted_at": "2026-11-29T01:52:33+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795917153.393609",
+      "summary_character_count": 117,
+      "summary_japanese": "非共有結合性の面外超分子集合による機能界面設計を概説し、graphene、MoS2、金属基板で分子間距離・配向・電子結合を制御するpedestal、host–guest template、spacer、機能ユニットの活用例を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Engineering functional interfaces through out-of-plane supramolecular assembly"
+    },
     "10.1039/d6cc06192c": {
       "doi": "10.1039/d6cc06192c",
       "posted_at": "2026-11-27T16:08:20+00:00",
@@ -29449,6 +29461,19 @@
       "summary_used_fallback": false,
       "title": "Chiroptical Photonic Manipulation in CdTe0.75Se0.25 Alloy Quantum Dots"
     },
+    "10.26434/chemrxiv.15012778/v1": {
+      "doi": "10.26434/chemrxiv.15012778/v1",
+      "posted_at": "2026-11-29T01:52:29+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795917149.280229",
+      "summary_character_count": 117,
+      "summary_japanese": "14研究室がcatechol/bromideとZnTPP/DMAPの会合定数を通常法で測定し、Kaは各26–260 M−1、7,000–1,700,000 M−1と大きくばらついた。滴定誤差を検討し、溶液濃度誤差が最大要因と示唆した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Does Supramolecular Chemistry Have a Reproducibility Problem?"
+    },
     "10.26434/chemrxiv.15012816/v1": {
       "doi": "10.26434/chemrxiv.15012816/v1",
       "posted_at": "2026-11-28T07:49:42+00:00",
@@ -29513,6 +29538,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality-Dependent Packing and the Visible LMCT Band of Arylethynyl-Substituted Ru(β-diketonate)3 Complexes: A Computational Study"
+    },
+    "10.26434/chemrxiv.15012899/v1": {
+      "doi": "10.26434/chemrxiv.15012899/v1",
+      "posted_at": "2026-11-29T01:52:25+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795917145.572399",
+      "summary_character_count": 134,
+      "summary_japanese": "1-RDMの正規化コヒーレンスを閉路上で積算するloop holonomyを導入し、局所位相変換に不変な絶対値CNと位相ΦNで芳香族性を尺度化した。結合グラフのcycle rank β1で閉路の存在を定め、多環系、球状系、CASSCF/CASCI、励起状態へ拡張した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Gauge-Invariant Aromaticity Scale from the Loop Holonomy of the One-Body Density Matrix"
+    },
+    "10.26434/chemrxiv.15012904/v1": {
+      "doi": "10.26434/chemrxiv.15012904/v1",
+      "posted_at": "2026-11-29T01:52:21+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795917141.597419",
+      "summary_character_count": 114,
+      "summary_japanese": "bis(imidazolyl)benzeneの置換様式を変え、Cu(II)と単価多原子陰イオンから{Cu[bib(OMe)2]2X}X型等網目状MOF 3種を構築した。これらは脱溶媒和後も結晶性とアクセス可能な微細孔を保持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Self-assembly of monovalent anion pillared metal-organic frameworks: linker functionalization matters"
     },
     "10.26434/chemrxiv.15012905/v1": {
       "doi": "10.26434/chemrxiv.15012905/v1",
@@ -31996,6 +32047,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Intra-individual Comparison of High-Relaxivity versus Standard Macrocyclic Gadolinium Agents for Detecting Hepatic Micrometastases at 3.0 T"
+    },
+    "10.6026/973206300228535": {
+      "doi": "10.6026/973206300228535",
+      "posted_at": "2026-11-29T01:52:37+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795917157.047299",
+      "summary_character_count": 114,
+      "summary_japanese": "脱灰した抜去乳歯72本をpHサイクル下で10日間BioMin-F、5% NaF配合CPP-ACP varnish、Emdogainにより処置し、表面微小硬さを評価した。全処置群で未処置群より改善し、BioMin-Fが最大だった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Evaluation of surface microhardness in primary teeth following remineralization using enamel matrix derivative, CPP-ACP with 5% NaF and Biomin-F: An in vitro study"
     },
     "10.61796/ipteks.v3i4.614": {
       "doi": "10.61796/ipteks.v3i4.614",
