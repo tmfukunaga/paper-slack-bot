@@ -31,7 +31,7 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 25
+    "2026-11-29": 30
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -22468,6 +22468,19 @@
       "summary_used_fallback": false,
       "title": "ANN-GA-based optimization of a hybrid battery thermal regulation system with helical liquid cooling, PCM, and copper foam"
     },
+    "10.1038/s41598-026-78302-x": {
+      "doi": "10.1038/s41598-026-78302-x",
+      "posted_at": "2026-11-29T11:29:38+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795951778.606199",
+      "summary_character_count": 117,
+      "summary_japanese": "ヘリカル走査で得た順序付き点群に対し、方位分割・放射補間、軸投影三角形分割、層間閉鎖を行う表面再構成法を提案した。GPT比で再構成時間を95%以上削減し、自己交差のない細密メッシュと環状部の正しい2-manifoldトポロジーを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "An efficient surface reconstruction method for helical scan data based on ordered point clouds"
+    },
     "10.1038/s41598-026-78648-2": {
       "doi": "10.1038/s41598-026-78648-2",
       "posted_at": "2026-11-14T12:57:54+00:00",
@@ -24586,6 +24599,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Performance assessment of electromechanical energy-harvesting floor tiles: spur versus helical gear multipliers"
+    },
+    "10.1093/bioinformatics/btag872": {
+      "doi": "10.1093/bioinformatics/btag872",
+      "posted_at": "2026-11-29T11:29:46+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795951786.737169",
+      "summary_character_count": 109,
+      "summary_japanese": "pdb_cppは、共有座標表現上で座標解析、原子選択、水素結合・SASA計算、DockQおよびTM-score/US-align比較を統合した、複合体の高速評価用C++ライブラリとPython bindingsである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "pdb_cpp: a C ++ library with Python bindings for fast parsing, interface analysis and docking evaluation of macromolecular complexes"
     },
     "10.1093/bulcsj/uoag140": {
       "doi": "10.1093/bulcsj/uoag140",
@@ -26744,6 +26770,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Flat-band localization and chiral texture formation in magnonic crystals with graded Dzyaloshinskii-Moriya interaction"
+    },
+    "10.21468/scipostphyscore.9.4.077": {
+      "doi": "10.21468/scipostphyscore.9.4.077",
+      "posted_at": "2026-11-29T11:29:56+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795951796.205949",
+      "summary_character_count": 125,
+      "summary_japanese": "chiral Potts modelの星三角関係から、3つのスペクトルパラメータに依存する新たなYang–Baxter方程式を構成し、edge-vertex対応を拡張してBazhanov-Stroganov R行列とShastry R演算子を結んだ。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The Yang-Baxter equation for the chiral Potts model and integrable parafermions"
     },
     "10.2174/0118722121512330260923103526": {
       "doi": "10.2174/0118722121512330260923103526",
@@ -32113,6 +32152,19 @@
       "summary_used_fallback": false,
       "title": "Intra-individual Comparison of High-Relaxivity versus Standard Macrocyclic Gadolinium Agents for Detecting Hepatic Micrometastases at 3.0 T"
     },
+    "10.59765/vpw93": {
+      "doi": "10.59765/vpw93",
+      "posted_at": "2026-11-29T11:29:50+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795951790.435579",
+      "summary_character_count": 111,
+      "summary_japanese": "BulawayoのECD centresを混合研究法で評価し、教育者のトラウマ認識は中程度（M=3.34）だが症状認識（M=2.18）と実践自己効力感は低く、専任カウンセラー不在などTIC提供体制が構造的に未整備と示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Trauma-Informed Care in Early Childhood Development: Assessing the Preparedness of Bulawayo ECD Centres to Address the Psychosocial Needs of Children Displaced by Xenophobic Violence in South Africa"
+    },
     "10.6026/973206300228535": {
       "doi": "10.6026/973206300228535",
       "posted_at": "2026-11-29T01:52:37+00:00",
@@ -32320,6 +32372,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A CONVALIDAÇÃO HISTÓRICA DO RECONHECIMENTO FOTOGRÁFICO IRREGULAR (ART. 226 DO CPP) E A ATUAL GUINADA JURISPRUDENCIAL DO SUPERIOR TRIBUNAL DE JUSTIÇA (STJ)"
+    },
+    "10.70773/revistatopicos/795572274": {
+      "doi": "10.70773/revistatopicos/795572274",
+      "posted_at": "2026-11-29T11:29:43+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795951783.361429",
+      "summary_character_count": 102,
+      "summary_japanese": "ブラジルCPP第385条による検察の無罪請求に反する有罪判決の適法性を、文献・判例分析で検討した。上級裁判所は弾劾主義との両立を支持し、STJは強化された理由付けを求める一方、学説・州判例では争いが残る。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A CONDENAÇÃO PENAL DIANTE DO PEDIDO DE ABSOLVIÇÃO DO MINISTÉRIO PÚBLICO: A COMPATIBILIDADE DO ARTIGO 385 DO CPP COM O SISTEMA ACUSATÓRIO"
     },
     "10.71229/gep31t82": {
       "doi": "10.71229/gep31t82",
