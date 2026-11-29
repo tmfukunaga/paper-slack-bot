@@ -31,7 +31,7 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 20
+    "2026-11-29": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7098,6 +7098,32 @@
       "summary_used_fallback": false,
       "title": "Strain and Chirality: Catalytic Asymmetric Synthesis of Planar Chiral [2.2]Paracyclophanes"
     },
+    "10.1002/ceur.70384": {
+      "doi": "10.1002/ceur.70384",
+      "posted_at": "2026-11-29T07:28:34+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795937314.714329",
+      "summary_character_count": 313,
+      "summary_japanese": "This perspective surveys metal complexes featuring heteroatom-doped nanographene ligands, classified by the type and charge of their binding pockets. It discusses their synthesis and properties, opportunities for new ligand systems, and the challenges and prospects of their characterization and use in catalysis.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Nanographene Ligands and Complexes"
+    },
+    "10.1002/ceur.70397": {
+      "doi": "10.1002/ceur.70397",
+      "posted_at": "2026-11-29T07:28:28+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795937308.815939",
+      "summary_character_count": 131,
+      "summary_japanese": "biphenyl-embedded cyclopropylidene enyneをAu(I)触媒で環化異性化し、外部求核剤の捕捉により官能基化dibenzofused heptafulveneを温和に合成した。予備的エナンチオ選択的反応でエナンチオ富化体も得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of Inherently Chiral Dibenzoheptafulvenes by Gold-Catalyzed Nucleophilic Cyclization of Enynes"
+    },
     "10.1002/chem.71367": {
       "doi": "10.1002/chem.71367",
       "posted_at": "2026-07-17T21:11:25+00:00",
@@ -11497,6 +11523,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral Copper(II) Schiff Base Complexes Derived from Alanine: Structural Insights and Catalytic Performance in Cyclopropanation and C-S Coupling Reactions"
+    },
+    "10.1016/j.mtadv.2026.101058": {
+      "doi": "10.1016/j.mtadv.2026.101058",
+      "posted_at": "2026-11-29T07:28:51+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795937331.485089",
+      "summary_character_count": 118,
+      "summary_japanese": "L-/D-/R-lysine修飾HAPナノワイヤ複合膜を作製し、抗菌性、マクロファージM2偏倚、骨形成を評価した。L-HAPはPI3K-Akt活性化とNF-κB炎症シグナル抑制に関連し、感染性頭蓋骨欠損ラットで新生骨形成を最も促進した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral lysine-modified composite membranes for the treatment of infectious bone defects"
     },
     "10.1016/j.mtbio.2026.103754": {
       "doi": "10.1016/j.mtbio.2026.103754",
@@ -22507,6 +22546,19 @@
       "summary_used_fallback": false,
       "title": "MEGPNM as a multiscale edge-aware GAT network with hybrid pooling predicting permeability of non-peptidic macrocycles"
     },
+    "10.1038/s42004-026-02285-z": {
+      "doi": "10.1038/s42004-026-02285-z",
+      "posted_at": "2026-11-29T07:28:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795937320.909419",
+      "summary_character_count": 127,
+      "summary_japanese": "モデルphytochrome Is PadCを分光解析と計算で調べ、biliverdin結合NTS Cys型とphycocyanobilin結合GAF Cys型は光活性化機構を共有し、円二色性差はbilinの化学性と結合部位由来の構造差で決まると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chemical diversity of bilin species defines the chiroptical landscape of phytochromes"
+    },
     "10.1038/s44160-026-01155-9": {
       "doi": "10.1038/s44160-026-01155-9",
       "posted_at": "2026-09-23T10:46:31+00:00",
@@ -25730,6 +25782,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Relationship between changes in CP/CPPS symptoms and erectile function over 12 weeks: a retrospective cohort study"
+    },
+    "10.1186/s12903-026-10402-6": {
+      "doi": "10.1186/s12903-026-10402-6",
+      "posted_at": "2026-11-29T07:28:46+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795937326.682209",
+      "summary_character_count": 94,
+      "summary_japanese": "牛歯エナメル質でair-polishing粉末とCPP-ACPFの影響を評価し、sodium bicarbonateは硬さとCa/P比を最も低下させ、CPP-ACPFは両指標を上昇させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Effects of different air-polishing powders and CPP-ACPF treatment on sound and demineralized enamel by vickers microhardness and FE-SEM/EDX analysis"
     },
     "10.1186/s12951-026-05035-4": {
       "doi": "10.1186/s12951-026-05035-4",
