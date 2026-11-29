@@ -32,7 +32,7 @@
     "2026-11-27": 25,
     "2026-11-28": 25,
     "2026-11-29": 30,
-    "2026-11-30": 5
+    "2026-11-30": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7112,6 +7112,19 @@
       "summary_used_fallback": false,
       "title": "Preparation of Silica-Based Chitosan Chiral Stationary Phases by Two Synthetic Approaches and Evaluation of Their Enantioseparation Performance by HPLC"
     },
+    "10.1002/cctc.71173": {
+      "doi": "10.1002/cctc.71173",
+      "posted_at": "2026-11-29T19:55:44+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795982144.631519",
+      "summary_character_count": 107,
+      "summary_japanese": "エステル結合型thiourea/tertiary-amine不均一系有機触媒の失活経路を計算・実験で解析し、活性低下の根本原因を特定した。これに基づき、寿命と再使用性を向上したtriazole結合型触媒を設計した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Mitigating Catalyst Leaching and Deactivation in Heterogeneous Hydrogen-Bonding/Tertiary Amine Chiral Organocatalysts"
+    },
     "10.1002/ceur.70382": {
       "doi": "10.1002/ceur.70382",
       "posted_at": "2026-10-26T20:18:29+00:00",
@@ -12747,6 +12760,19 @@
       "summary_used_fallback": false,
       "title": "Enantiomer-Dependent Modulation of Lithium Uptake and Accumulation in Plants by Foliar Application of Chiral SeNPs"
     },
+    "10.1021/acs.estlett.6c00982": {
+      "doi": "10.1021/acs.estlett.6c00982",
+      "posted_at": "2026-11-29T19:55:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795982140.745029",
+      "summary_character_count": 108,
+      "summary_japanese": "海産メダカをR-(-)-およびS-(+)-venlafaxine 1、3、10 μg/Lに胚期から90日間曝露し、酸化ストレス、代謝・消化障害と腸内細菌叢異常を確認した。細菌多様性にはエナンチオ選択的差異がみられた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chronic Exposure to Chiral Venlafaxine Alters the Gut Microbial Community and Host Health in Marine Medaka (Oryzias melastigma)"
+    },
     "10.1021/acs.iecr.6c00723": {
       "doi": "10.1021/acs.iecr.6c00723",
       "posted_at": "2026-07-20T18:14:58+00:00",
@@ -16872,6 +16898,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Pd-Catalyzed Enantioselective C(sp3)-H Arylation for Synergized Construction of C(sp2)-C(sp3) Axial and Central Chirality"
+    },
+    "10.1021/acscatal.6c07540": {
+      "doi": "10.1021/acscatal.6c07540",
+      "posted_at": "2026-11-29T19:55:36+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795982136.354419",
+      "summary_character_count": 390,
+      "summary_japanese": "An easily accessible cinchona alkaloid-derived catalyst, QD-7, enabled chemoselective and enantioselective isomerization of N-α-cyanoalkylidene propargylamines to chiral allenamines at loadings as low as 0.2 mol %. The method accommodated diverse substrates, and mechanistic studies identified hydrogen bonding between the catalyst 6′-OH group and imine nitrogen as crucial for selectivity.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Organocatalytic Enantioselective Isomerization of Propargylamines to Chiral Allenamines"
     },
     "10.1021/acscatal.6c07642": {
       "doi": "10.1021/acscatal.6c07642",
@@ -24055,6 +24094,19 @@
       "summary_used_fallback": false,
       "title": "Tensorial model of chiral smectic C liquid crystals"
     },
+    "10.1080/0889311x.2026.2759002": {
+      "doi": "10.1080/0889311x.2026.2759002",
+      "posted_at": "2026-11-29T19:55:52+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795982152.143649",
+      "summary_character_count": 89,
+      "summary_japanese": "連続対称性尺度とキラリティー・形状への拡張について、概念的基盤、計算アルゴリズム、有機・無機・生体・結晶系への応用を概説し、理想構造からの連続的なずれを定量化する手法を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Molecular structure through the lens of continuous symmetry and chirality measures"
+    },
     "10.1080/08916152.2026.2708635": {
       "doi": "10.1080/08916152.2026.2708635",
       "posted_at": "2026-07-26T12:21:27+00:00",
@@ -29916,6 +29968,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Catalytic Asymmetric Ring Contraction to Construct Chiral Tertiary Boronic Esters with Non-Adjacent Tertiary Stereocenters"
+    },
+    "10.31635/ccschem.026.202608794": {
+      "doi": "10.31635/ccschem.026.202608794",
+      "posted_at": "2026-11-29T19:55:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795982148.629589",
+      "summary_character_count": 133,
+      "summary_japanese": "オン表面合成で、SCS内のgraphitic-N数・配置を変えたtetrapyridine-fused porphyrinsを構築し、単分子顕微分光とDFTで解析した。N数増加はHOMOを主に移動させHOMO–LUMOギャップを縮小し、一部で開殻基底状態を誘起した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "On-Surface Synthesis and Electronic Structures of pi-Extended Porphyrins with Atomically Precise Graphitic-N Incorporation in the Second Coordination Sphere"
     },
     "10.31772/2712-8970-2026-27-3-543-552": {
       "doi": "10.31772/2712-8970-2026-27-3-543-552",
