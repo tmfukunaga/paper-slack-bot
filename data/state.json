@@ -31,7 +31,8 @@
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
-    "2026-11-29": 30
+    "2026-11-29": 30,
+    "2026-11-30": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -3258,6 +3259,19 @@
       "summary_used_fallback": false,
       "title": "Catalytic Enantioselective Remote Transannular Desymmetrization of Calix[4]Arenes to Inherently Chiral Double-Macrocycles"
     },
+    "10.1002/ange.7183632": {
+      "doi": "10.1002/ange.7183632",
+      "posted_at": "2026-11-29T17:52:43+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795974763.305539",
+      "summary_character_count": 118,
+      "summary_japanese": "トポロジカルキラル[2]catenaneとEu(hfa)3・2H2OからEu(III) pretzelaneを合成し、Na+錯化による可逆配座変換でCPLのglumを+0.011から−0.017へ反転させ、MCPLスペクトルも変調した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Europium Pretzelanes With Switchable Circularly Polarized Luminescence"
+    },
     "10.1002/ange.7264908": {
       "doi": "10.1002/ange.7264908",
       "posted_at": "2026-10-18T11:06:32+00:00",
@@ -5974,6 +5988,19 @@
       "summary_used_fallback": true,
       "title": "Catalytic Enantioselective Remote Transannular Desymmetrization of Calix[4]Arenes to Inherently Chiral Double-Macrocycles"
     },
+    "10.1002/anie.7183632": {
+      "doi": "10.1002/anie.7183632",
+      "posted_at": "2026-11-29T17:52:38+00:00",
+      "score": 48,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795974758.669809",
+      "summary_character_count": 128,
+      "summary_japanese": "トポロジカルにキラルな[2]catenaneとEu(hfa)3·2H2OからEu(III) pretzelaneを合成し、|glum|≈0.011の強いCPLを得た。Na+錯形成による可逆的配座転換で、CPL符号は+0.011から−0.017へ変調された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Europium Pretzelanes With Switchable Circularly Polarized Luminescence"
+    },
     "10.1002/anie.7195803": {
       "doi": "10.1002/anie.7195803",
       "posted_at": "2026-09-05T19:55:58+00:00",
@@ -8332,6 +8359,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Photo-aerobic Oxidation/Tandem Cyclization Enabled by a Novel Photocatalyst: Metal-Free Synthesis of Chiral Pyrrolidines"
+    },
+    "10.1002/cjoc.70864": {
+      "doi": "10.1002/cjoc.70864",
+      "posted_at": "2026-11-29T17:52:57+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795974777.570149",
+      "summary_character_count": 367,
+      "summary_japanese": "A pi-extended bis-pyridyl ligand L was combined with binuclear rhodium acceptors of varied Rh···Rh separations to control assembly into rectangular macrocycles, linear [3]catenanes, or Borromean rings. Crystal structures identified an 8.0–8.3 Å clip-span window for three-ring catenation. Rh-6 showed 47.0% photothermal conversion efficiency under 650 nm irradiation.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Clip-Span Control Enables Topology-Selective Self-Assembly of Half-Sandwich Rhodium Linear [3]Catenanes and Borromean Rings"
     },
     "10.1002/cphc.70451": {
       "doi": "10.1002/cphc.70451",
@@ -12511,6 +12551,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Interfacial Transport Control of Chiral Symmetry Breaking in Confined Sodium Chlorate Droplets"
+    },
+    "10.1021/acs.cgd.6c01179": {
+      "doi": "10.1021/acs.cgd.6c01179",
+      "posted_at": "2026-11-29T17:52:47+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795974767.255179",
+      "summary_character_count": 88,
+      "summary_japanese": "Cd(II)-IMP-phen配位高分子CP-1を結晶構造に基づくキヌレニン認識ホストとして設計し、30種の代謝物ドッキングと分光測定によりL-KYNへの選択的結合を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Crystal-Structure-Guided Enantioselective Binding of Kynurenine by a Chiral Cd(II)-IMP-Phen Coordination Polymer"
     },
     "10.1021/acs.cgd.6c01430": {
       "doi": "10.1021/acs.cgd.6c01430",
@@ -23013,6 +23066,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality transfer from molecularly dispersed versus supramolecularly assembled chiral inducers to achiral conjugated polymer semiconductors"
+    },
+    "10.1039/d6mh02135b": {
+      "doi": "10.1039/d6mh02135b",
+      "posted_at": "2026-11-29T17:52:51+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795974771.426169",
+      "summary_character_count": 102,
+      "summary_japanese": "8電極または8電磁コイルで鏡像非対称な変位四重極電場・磁場を生成し、非キラル液晶分子や磁鉄鉱ナノ粒子を配向集合させた。電気信号により両手性のねじれ超構造を迅速に切替え、左右円偏光を選択的に生成・変調した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Handedness-switchable assembly chirality of non-chiral soft materials twisted by configurationally enantiomorphous displaced quadrupolar electric and magnetic fields: generation and modulation of circularly polarized light"
     },
     "10.1039/d6np00079g": {
       "doi": "10.1039/d6np00079g",
