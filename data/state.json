@@ -31,7 +31,7 @@
     "2026-11-27": 25,
     "2026-11-28": 25,
     "2026-11-29": 30,
-    "2026-11-30": 15
+    "2026-11-30": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2101,6 +2101,19 @@
       "summary_used_fallback": false,
       "title": "Rewritable Chirality of Metasurfaces with Permittivity-Asymmetric Flatband Quasi-Bound States in the Continuum"
     },
+    "10.1002/advs.79032": {
+      "doi": "10.1002/advs.79032",
+      "posted_at": "2026-11-30T12:56:55+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796043415.881309",
+      "summary_character_count": 102,
+      "summary_japanese": "CLCテンプレート中で4 V・7 minの不斉電解重合を行い、均一な螺旋ナノ構造を大面積に刻印したポリマーを作製した。これをOLED発光層に用い、632 nmで|gEL|=0.11の赤色CP-ELを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "CLC-Templated Asymmetric Electropolymerization Enables Helical Polymers with Chirality-Stamped Imprinting for Circularly Polarized Electroluminescence"
+    },
     "10.1002/aenm.71428": {
       "doi": "10.1002/aenm.71428",
       "posted_at": "2026-08-11T23:23:39+00:00",
@@ -3440,6 +3453,19 @@
       "summary_used_fallback": false,
       "title": "Water-Mediated Reversible Crystalline Phase Transformation Enables Color Switching and Circularly Polarized Luminescence Handedness Inversion"
     },
+    "10.1002/ange.8321737": {
+      "doi": "10.1002/ange.8321737",
+      "posted_at": "2026-11-30T12:57:04+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796043424.843029",
+      "summary_character_count": 110,
+      "summary_japanese": "アキラル前駆体から0次元Sb(III) halideを構築し、配座固定と無機格子の協同的対称性破れを解明した。結晶は|glum|最大5.6×10−2、PLQY 92.84%のCPLと約90–92%のCISS偏極を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Efficient Circularly Polarized Luminescence and Chiral-Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks"
+    },
     "10.1002/ange.8393760": {
       "doi": "10.1002/ange.8393760",
       "posted_at": "2026-11-06T18:53:38+00:00",
@@ -4673,6 +4699,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Water Helicity-Modulated Hierarchical Inverse Chirality Transfer in Supramolecular Assembly"
+    },
+    "10.1002/anie.3387891": {
+      "doi": "10.1002/anie.3387891",
+      "posted_at": "2026-11-30T12:57:09+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796043429.489729",
+      "summary_character_count": 114,
+      "summary_japanese": "キラルペプチド系多官能ホスホニウム塩を用いるDKRにより、biaryl lactamのエナンチオ選択的開環と遠隔環化を連結し、10–12員環atropisomerを両エナンチオマーとして最大99%収率、>99% eeで合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Catalyst-Controlled Stereodivergent Synthesis of Atropisomeric Medium-Sized and Macrocyclic Rings by Dynamic Kinetic Resolution"
     },
     "10.1002/anie.3408014": {
       "doi": "10.1002/anie.3408014",
@@ -6448,6 +6487,19 @@
       "summary_used_fallback": false,
       "title": "Water-Mediated Reversible Crystalline Phase Transformation Enables Color Switching and Circularly Polarized Luminescence Handedness Inversion"
     },
+    "10.1002/anie.8321737": {
+      "doi": "10.1002/anie.8321737",
+      "posted_at": "2026-11-30T12:56:45+00:00",
+      "score": 46,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796043405.189259",
+      "summary_character_count": 132,
+      "summary_japanese": "アキラル前駆体から0次元Sb(III)ハライドP/M-(Me-PIP-Me)2[SbCl6]Cl·2.5H2Oを構築し、協同的配座固定化による対称性破れを解明した。結晶は|glum|最大5.6×10−2、PLQY 92.84%、CISS偏極約90–92%を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Efficient Circularly Polarized Luminescence and Chiral-Induced Spin Selectivity in Antimony Halides Assembled From Achiral Building Blocks"
+    },
     "10.1002/anie.8360226": {
       "doi": "10.1002/anie.8360226",
       "posted_at": "2026-09-27T16:23:41+00:00",
@@ -7019,6 +7071,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Cryptochiral Circularly Polarized Luminescence Emerges From Cosolvent-Regulated Pathway Complexity in Amyloidogenic Peptide Self-Assembly"
+    },
+    "10.1002/anie.anie-26-23707": {
+      "doi": "10.1002/anie.anie-26-23707",
+      "posted_at": "2026-11-30T12:56:51+00:00",
+      "score": 45,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796043411.198729",
+      "summary_character_count": 123,
+      "summary_japanese": "本総説は、cucurbit[n]urils、pillar[n]arenes、imine/amine-linked macrocyclesなどによる選択分離を概観し、空孔幾何・官能基配置・固体組織化と拡散・再生過程が選択性を規定することを整理する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
     },
     "10.1002/anse.70138": {
       "doi": "10.1002/anse.70138",
