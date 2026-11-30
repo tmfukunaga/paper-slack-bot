@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-10-29": 15,
     "2026-10-30": 15,
     "2026-10-31": 30,
     "2026-11-01": 35,
@@ -32,7 +31,7 @@
     "2026-11-27": 25,
     "2026-11-28": 25,
     "2026-11-29": 30,
-    "2026-11-30": 10
+    "2026-11-30": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -23028,6 +23027,19 @@
       "summary_used_fallback": false,
       "title": "Self-assembly of indolocarbazole Pt 2 L 4 cages for red light photocatalytic reduction of sulfonylazides to sulfonamides"
     },
+    "10.1039/d6cp03319a": {
+      "doi": "10.1039/d6cp03319a",
+      "posted_at": "2026-11-30T00:17:34+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795997854.753369",
+      "summary_character_count": 99,
+      "summary_japanese": "レーザー脱離光電子円二色性で非揮発性の光学純粋tryptophanを測定し、約±10%の前後方散乱非対称性を得た。これを較正標準として混合物のenantiomeric excessを正確に定量した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantiomeric excess measurements in non-volatile biomolecules using laser-based desorption photoelectron circular dichroism"
+    },
     "10.1039/d6cp03527b": {
       "doi": "10.1039/d6cp03527b",
       "posted_at": "2026-11-19T19:57:19+00:00",
@@ -23040,6 +23052,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Probing electronic structure of chiral and achiral unsaturated hydrocarbons at the carbon edge"
+    },
+    "10.1039/d6cp03636h": {
+      "doi": "10.1039/d6cp03636h",
+      "posted_at": "2026-11-30T00:17:38+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795997858.921369",
+      "summary_character_count": 133,
+      "summary_japanese": "トポロジー同一のhexavacancyを持つ3種の多孔性nanographeneを分散補正DFTで比較し、窒素終端ではHF・OHが多点水素結合様静電相互作用でproton-first吸着し、水素終端では配向反転、OHの電荷移動吸着とO(1D)の選択的安定化を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Electronic origins of gas-selective adsorption in rim-functionalized porous nanographenes"
     },
     "10.1039/d6cp03660k": {
       "doi": "10.1039/d6cp03660k",
@@ -26291,6 +26316,19 @@
       "summary_used_fallback": false,
       "title": "Nonvolatile reconfiguration of chirality via phase-change modulation of radiative interference in quasi-BIC metasurfaces"
     },
+    "10.1364/opticaopen.35077009.v2": {
+      "doi": "10.1364/opticaopen.35077009.v2",
+      "posted_at": "2026-11-30T00:17:30+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795997850.872399",
+      "summary_character_count": 111,
+      "summary_japanese": "螺旋異方性媒質の光子停止帯は、動的位相とPancharatnam-Berry位相の相殺に起因し、局所インピーダンス異方性が縮退を虚波数へ分裂させることを示した。複屈折なしでも停止帯が開き、インピーダンス整合時には消失する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Geometric-Phase Origin of the Photonic Stop Band in Helical Anisotropic Media"
+    },
     "10.1364/prj.608183": {
       "doi": "10.1364/prj.608183",
       "posted_at": "2026-08-29T12:16:54+00:00",
@@ -26836,6 +26874,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Non-Kirchhoff, Chiral and Quantized Thermal Emissivity of Laser-Driven Rotating Conductors"
+    },
+    "10.20944/preprints202611.2528.v2": {
+      "doi": "10.20944/preprints202611.2528.v2",
+      "posted_at": "2026-11-30T00:17:26+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795997846.800549",
+      "summary_character_count": 90,
+      "summary_japanese": "円偏光チョップドレーザーで強磁性金属円板に逆Faraday効果由来の振動磁化と回転を誘起し、波状温度勾配との動的結合によるキラルThomson効果と周期振動磁気抵抗を理論予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light-Induced Out-of-Equilibrium Chiral Thermoelectric Hall Effect, Dynamic Tunable Chiral Thomson Effect and Periodic Oscillating Magnetoresistance via the Inverse Faraday Effect"
     },
     "10.21203/rs.3.rs-8639072/v1": {
       "doi": "10.21203/rs.3.rs-8639072/v1",
@@ -32412,6 +32463,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Mechanical canalization of chiral gut morphogenesis"
+    },
+    "10.64898/2026.11.21.768319": {
+      "doi": "10.64898/2026.11.21.768319",
+      "posted_at": "2026-11-30T00:17:43+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1795997863.536999",
+      "summary_character_count": 131,
+      "summary_japanese": "高悪性度腫瘍50検体で、primary ELB周囲3.4 mmの排除間隙を保つmicro-satellite clustersを記録し、76.0%で親核構造の鏡像反転を確認した。これらを腫瘍細胞の再プログラム化と平面極性回復を誘導しうる形態形成中心と仮説化した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Mirror Satellites in Embryo-Like Bodies as Morphogenetic Inductors for Tumor Cell Reprogramming and Polarity Restoration"
     },
     "10.66977/xsci.2611.003t": {
       "doi": "10.66977/xsci.2611.003t",
