@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-10-30": 15,
     "2026-10-31": 30,
     "2026-11-01": 35,
     "2026-11-02": 9,
@@ -31,7 +30,8 @@
     "2026-11-27": 25,
     "2026-11-28": 25,
     "2026-11-29": 30,
-    "2026-11-30": 20
+    "2026-11-30": 20,
+    "2026-12-01": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4986,6 +4986,19 @@
       "summary_used_fallback": false,
       "title": "Supramolecular Self-Assembly Enables Controlled Lithium Replenishment Toward High-Performance and Sustainable Regeneration of Spent LiFePO 4 Batteries"
     },
+    "10.1002/anie.4156517": {
+      "doi": "10.1002/anie.4156517",
+      "posted_at": "2026-12-01T05:31:35+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796103095.864439",
+      "summary_character_count": 107,
+      "summary_japanese": "新規spiro chiral monophosphine配位子を用いるNi触媒で、1,3-dieneをenoneへ直接不斉共役付加し、β-stereogenic ketoneを最高98%収率、>99% eeで得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nickel-Catalyzed Direct Asymmetric Conjugate Addition of 1,3-Dienes to Enones"
+    },
     "10.1002/anie.4171725": {
       "doi": "10.1002/anie.4171725",
       "posted_at": "2026-08-23T09:25:14+00:00",
@@ -8501,6 +8514,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "C-N Axial Chirality in Donor-Acceptor Luminophores: A Design Strategy for Circularly Polarized Luminescence-Active Systems"
+    },
+    "10.1002/cptc.70350": {
+      "doi": "10.1002/cptc.70350",
+      "posted_at": "2026-12-01T05:31:40+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796103100.463849",
+      "summary_character_count": 106,
+      "summary_japanese": "アキラルγ-cyanopropyl cobaloxime結晶の光異性化を単結晶X線・中性子回折で追跡し、キラル反応空間に応じて(S)-αまたは(R)-α体のみが生成し、β中間体を経るγ→β→α段階機構を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asymmetric γ-α Photoisomerization Induced by Chiral Crystal Environments in Cobaloxime Crystals Revealed by X-Ray and Neutron Diffraction"
     },
     "10.1002/cssc.71010": {
       "doi": "10.1002/cssc.71010",
@@ -12641,6 +12667,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Crystal-Structure-Guided Enantioselective Binding of Kynurenine by a Chiral Cd(II)-IMP-Phen Coordination Polymer"
+    },
+    "10.1021/acs.cgd.6c01334": {
+      "doi": "10.1021/acs.cgd.6c01334",
+      "posted_at": "2026-12-01T05:31:45+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796103104.998209",
+      "summary_character_count": 110,
+      "summary_japanese": "2,6-NDCとpyまたは4,4′-bipyからCo(II)配位高分子を合成し、補助配位子により3D pcu骨格とキラルC2の非対称三重相互貫入骨格を形成した。後者は低温で弱強磁性秩序（Hc = 250 Oe）を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Rare Asymmetric Threefold Interpenetrated Co(II) Framework Crystallizing in a Chiral Space Group: Auxiliary Ligand-Directed Assembly, Magnetic and Antibacterial Properties"
     },
     "10.1021/acs.cgd.6c01430": {
       "doi": "10.1021/acs.cgd.6c01430",
@@ -17144,6 +17183,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Regulation of Sol Viscosity and Gel Elasticity in Thermoresponsive Polyrotaxane Block Copolymers via Tunable Macrocycle Coverage"
+    },
+    "10.1021/acsmacrolett.6c00548": {
+      "doi": "10.1021/acsmacrolett.6c00548",
+      "posted_at": "2026-12-01T05:31:29+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796103089.077559",
+      "summary_character_count": 100,
+      "summary_japanese": "青色・黄緑色発光の[n]CPP acrylateを合成し、標準RAFT重合で低モル比共重合した。鎖当たり約1単位の導入でも吸収・発光特性を保ち、複数のアクリレートコモノマーとの適合性をGPCで示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "[n]Cycloparaphenylene Acrylates as Robust Fluorescent Comonomers for RAFT Polymerization"
     },
     "10.1021/acsmaterialsau.5c00256": {
       "doi": "10.1021/acsmaterialsau.5c00256",
@@ -32554,6 +32606,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Higher-order magnetic hopfions in uniaxial chiral magnets"
+    },
+    "10.67347/pith.preprint.2026.000106": {
+      "doi": "10.67347/pith.preprint.2026.000106",
+      "posted_at": "2026-12-01T05:31:52+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796103112.433059",
+      "summary_character_count": 123,
+      "summary_japanese": "FCC格子で光速一致と複屈折なしを示し、単一カイラルPauli-square fermionで任意格子間隔のg=2を達成した。1ループではSchwinger値の再現にc_P(alpha)=1+5.804(1)alpha/(2 pi)が必要だった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Exact Lattice Electromagnetism, the Chiral-Projected Pauli-Square Fermion (g = 2), and One-Loop Radiative Matching of the Electron Magnetic Moment"
     },
     "10.68366/r2wxe526": {
       "doi": "10.68366/r2wxe526",
