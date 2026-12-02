@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-10-31": 30,
     "2026-11-01": 35,
     "2026-11-02": 9,
     "2026-11-03": 5,
@@ -31,7 +30,8 @@
     "2026-11-28": 25,
     "2026-11-29": 30,
     "2026-11-30": 20,
-    "2026-12-01": 5
+    "2026-12-01": 5,
+    "2026-12-02": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -16560,6 +16560,19 @@
       "summary_used_fallback": false,
       "title": "Mechanisms of Bound States in the Continuum-Induced Terahertz Circular Dichroism Enhancement and Dynamic Reversal Imaging Characteristics"
     },
+    "10.1021/acsaom.6c00571": {
+      "doi": "10.1021/acsaom.6c00571",
+      "posted_at": "2026-12-02T01:11:34+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796173894.449049",
+      "summary_character_count": 128,
+      "summary_japanese": "キラルhybrid metal-halidesの固体キロプティカル特性評価法を論じ、薄膜向け分子設計と、性能・デバイス加工で進展したhalide perovskite nanocrystalの形態的キラリティ誘起を比較し、2D材料の非相反効果の展望を示す。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Circular Dichroism and Circularly Polarized Luminescence in Anisotropic Crystalline Materials: The Twist in Hybrid Metal-Halides"
+    },
     "10.1021/acsapm.6c02040": {
       "doi": "10.1021/acsapm.6c02040",
       "posted_at": "2026-08-23T06:36:56+00:00",
@@ -17423,6 +17436,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Kinetic Control of Symmetry-Broken Spin Architectures of Azafullerene on [10]Cycloparaphenylene Templates: From Frustrated 2D Lattices to Quasi-1D Chains"
+    },
+    "10.1021/acsnano.6c13980": {
+      "doi": "10.1021/acsnano.6c13980",
+      "posted_at": "2026-12-02T01:11:23+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796173883.864659",
+      "summary_character_count": 119,
+      "summary_japanese": "固体材料の線二色性と線複屈折の干渉で生じるapparent circular dichroism（ACD）を包括的に解説し、理論・歴史・材料系を整理するとともに、円偏光発光デバイスやchiral polaritonsへの応用機会を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "New Chiroptical Engineering Opportunities with Apparent Circular Dichroism"
     },
     "10.1021/acsnano.6c14330": {
       "doi": "10.1021/acsnano.6c14330",
@@ -20400,6 +20426,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Programming MOF Topology through Twelve-Connected Linker Isomerism"
+    },
+    "10.1021/jacs.6c20273": {
+      "doi": "10.1021/jacs.6c20273",
+      "posted_at": "2026-12-02T01:11:29+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796173889.903379",
+      "summary_character_count": 126,
+      "summary_japanese": "グラフ理論に基づき、expanded heliceneとall-benzene catenaneを融合した完全共役catenated ladderの2異性体を設計・合成・光学分割し、結晶学・分光学で不斉中心を持たないトポロジカルキラリティーを確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Fully Conjugated Catenated Ladder Exhibiting Topological Chirality"
     },
     "10.1021/jacs.6c20335": {
       "doi": "10.1021/jacs.6c20335",
@@ -24924,6 +24963,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Physics and Chemistry of Molecule-Based Strongly Isotropic Lattices: Hidden Frustrations, Flat Bands, Chirality, and Electrochemical Control"
+    },
+    "10.1093/bulcsj/uoag169": {
+      "doi": "10.1093/bulcsj/uoag169",
+      "posted_at": "2026-12-02T01:11:39+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796173899.281479",
+      "summary_character_count": 123,
+      "summary_japanese": "複数heliceneの共有結合化、重合、配位自己集合により立体化学・発光特性を制御し、Pd cageは蛍光効率と配位子由来キロプティカル応答を保持した。発光異方性因子はhelicene数と単純には相関せず、局所配置や遷移双極子配向が重要であった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Assembling Helicenes into Molecules, Polymers, and Cages: Designing Stereocontrol and Chiroptical Response"
     },
     "10.1093/chemle/upag153": {
       "doi": "10.1093/chemle/upag153",
@@ -30266,6 +30318,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Stretchable helical fiber sensor with human motion monitoring capability for mandibular motion assessment in temporomandibular disorders"
+    },
+    "10.3389/fchem.2026.2048079": {
+      "doi": "10.3389/fchem.2026.2048079",
+      "posted_at": "2026-12-02T01:11:42+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796173902.785919",
+      "summary_character_count": 108,
+      "summary_japanese": "Lewis酸促進環化で合成したpyridinium macrocycle PyClをPVAにドープし、ΦPL 38.5%、りん光寿命4.75 msのフィルムを得た。粉末比でΦPLは5.5倍、寿命は13.2倍となった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of pyridinium macrocycles for Poly(vinyl alcohol) promoted phosphorescence"
     },
     "10.3389/fmech.2026.1915019": {
       "doi": "10.3389/fmech.2026.1915019",
