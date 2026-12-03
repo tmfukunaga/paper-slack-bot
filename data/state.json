@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-01": 35,
     "2026-11-02": 9,
     "2026-11-03": 5,
     "2026-11-04": 18,
@@ -31,7 +30,8 @@
     "2026-11-29": 30,
     "2026-11-30": 20,
     "2026-12-01": 5,
-    "2026-12-02": 5
+    "2026-12-02": 5,
+    "2026-12-03": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -3796,6 +3796,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Cryptochiral Circularly Polarized Luminescence Emerges From Cosolvent-Regulated Pathway Complexity in Amyloidogenic Peptide Self-Assembly"
+    },
+    "10.1002/ange.anie-26-23707": {
+      "doi": "10.1002/ange.anie-26-23707",
+      "posted_at": "2026-12-03T01:36:31+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796261791.363049",
+      "summary_character_count": 118,
+      "summary_japanese": "cucurbit[n]urils、pillar[n]arenes、imine/amine-linked macrocyclesなどを対象に、空孔形状・官能基配置・固体組織化が選択分離を規定する機構と、拡散・再生を含む材料過程を総説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
     },
     "10.1002/anie.1026671": {
       "doi": "10.1002/anie.1026671",
@@ -23079,6 +23092,19 @@
       "summary_used_fallback": false,
       "title": "Engineering functional interfaces through out-of-plane supramolecular assembly"
     },
+    "10.1039/d6cc06184b": {
+      "doi": "10.1039/d6cc06184b",
+      "posted_at": "2026-12-03T01:36:19+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796261779.571959",
+      "summary_character_count": 106,
+      "summary_japanese": "本総説は、過去5年間のcrown ether含有離散超分子構造体を対象に、マクロ環・分子ケージ・クラスターなどの構造設計、認識挙動、光学センシング、エネルギー変換、不斉触媒、膜輸送、応答性材料への応用を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Recent advances in crown ether-containing discrete supramolecular architectures"
+    },
     "10.1039/d6cc06192c": {
       "doi": "10.1039/d6cc06192c",
       "posted_at": "2026-11-27T16:08:20+00:00",
@@ -25093,6 +25119,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral phonons: lattice angular momentum and beyond"
+    },
+    "10.1093/nsr/nwag716": {
+      "doi": "10.1093/nsr/nwag716",
+      "posted_at": "2026-12-03T01:36:37+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796261797.055059",
+      "summary_character_count": 365,
+      "summary_japanese": "This work addresses magneto-induced circularly polarized luminescence (MCPL) from small achiral molecules at room temperature. It proposes using a magnetic-proximity effect to achieve rapid, dynamic modulation of both the intensity and helicity of circularly polarized luminescence, avoiding the structural locking associated with intrinsically chiral luminophores.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Magnetic-proximity effect for molecular chiroptical modulation"
     },
     "10.1093/pnasnexus/pgag248": {
       "doi": "10.1093/pnasnexus/pgag248",
@@ -30019,6 +30058,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Hierarchical symmetry breaking in bilateral paper wasp forewings: vibrational circular dichroism reveals hidden chirality upon folding"
+    },
+    "10.26434/chemrxiv.15013089/v1": {
+      "doi": "10.26434/chemrxiv.15013089/v1",
+      "posted_at": "2026-12-03T01:36:27+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796261787.034809",
+      "summary_character_count": 126,
+      "summary_japanese": "MRSF-TDDFTによるECD計算を初実装し、標準TDDFT相当の計算コストで二重励起を含む一重項・三重項遷移のrotatory strengthを算出した。twisted ethyleneなどで相関波動関数法の主要なスペクトル特徴と傾向を再現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From Closed-Shell Molecules to Diradicals: Electronic Circular Dichroism with Mixed-Reference Spin-Flip TDDFT"
+    },
+    "10.26434/chemrxiv.15013109/v1": {
+      "doi": "10.26434/chemrxiv.15013109/v1",
+      "posted_at": "2026-12-03T01:36:14+00:00",
+      "score": 43,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796261774.480739",
+      "summary_character_count": 108,
+      "summary_japanese": "(R/S-x-XMBA)2CuCl4（X=F, Cl, Br）の置換位置・ハロゲン効果をX線回折、分光・磁化測定で比較し、Cu(II)配位構造とCD応答が変化して最大|gCD|約8.5×10−3に達することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Positional Isomerism and Halogen Substitution Control Coordination Geometry and Chiroptical Properties in Chiral Cu(II) Hybrid Halides"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
