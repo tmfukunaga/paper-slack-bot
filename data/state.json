@@ -31,7 +31,7 @@
     "2026-12-01": 5,
     "2026-12-02": 5,
     "2026-12-03": 5,
-    "2026-12-04": 5
+    "2026-12-04": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1658,6 +1658,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chemically Gated Multilevel Photonic Encryption Enabled by Multicolor Separation in Crosslink-Density-Programmed Chiral Photonic Elastomers"
+    },
+    "10.1002/adom.72155": {
+      "doi": "10.1002/adom.72155",
+      "posted_at": "2026-12-04T14:20:12+00:00",
+      "score": 31,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796394012.272669",
+      "summary_character_count": 113,
+      "summary_japanese": "キラルhexathiobenzeneのEtOH/H2O集合体は、準安定ナノ球からねじれナノファイバーへ時効変換し、集団キラリティー増幅と蛍光からりん光への発光切替を同時に示した。PL量子収率は0.41%から8.1%へ増加した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Pathway-Controlled Supramolecular Assemblies Enable Coupled Chirality Emergence and Singlet-Triplet Emission Switching"
     },
     "10.1002/adpr.70306": {
       "doi": "10.1002/adpr.70306",
@@ -3809,6 +3822,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
+    },
+    "10.1002/anie-26-24876": {
+      "doi": "10.1002/anie-26-24876",
+      "posted_at": "2026-12-04T14:20:18+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796394018.436849",
+      "summary_character_count": 128,
+      "summary_japanese": "環状polyethylene glycolを反応媒体兼threading成分とするmacrocyclizationにより、多重相互貫入catenaneを有用な収率で合成し、macrocycle-rich環境がthreading効率を強く高めることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
     },
     "10.1002/anie.1026671": {
       "doi": "10.1002/anie.1026671",
@@ -12836,6 +12862,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Molecular Recognition Affords Ligand-Free Au Nanoparticle Catalysts on an Interfacially Inert Supramolecular Support"
+    },
+    "10.1021/acs.chemmater.6c02012": {
+      "doi": "10.1021/acs.chemmater.6c02012",
+      "posted_at": "2026-12-04T14:20:02+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796394002.837169",
+      "summary_character_count": 114,
+      "summary_japanese": "6位n-heptyl ester置換PB2NAを合成し、キラルamide化後の熱アニールで片巻きらせんを形成させた。溶媒依存的な巻き方向反転により、HPLCで各種ラセミ体への相補的エナンチオ選択性と一部で溶出順序の逆転を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of One-Handed Helical Poly(bis(2-naphthyl)acetylene)s Exhibiting Solvent-Dependent Helix-Sense Inversion and Their Application as Tunable Chiral Stationary Phases"
     },
     "10.1021/acs.chemmater.6c02485": {
       "doi": "10.1021/acs.chemmater.6c02485",
@@ -23650,6 +23689,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Mechanical macrocyclic effects: stimuli-responsive dual emission by self-inclusion and mutual exclusion"
+    },
+    "10.1039/d6sc06148f": {
+      "doi": "10.1039/d6sc06148f",
+      "posted_at": "2026-12-04T14:19:57+00:00",
+      "score": 48,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796393997.306179",
+      "summary_character_count": 108,
+      "summary_japanese": "l/d-valinol由来の点キラルimide基を持つcoronene diimideを設計し、溶媒依存的なπスタッキング自己集合により点キラリティーを超分子キラリティーへ変換した。薄膜でも強いCDとCPLを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral coronene diimide assemblies with strong chiroptical properties in solution and thin-films"
+    },
+    "10.1039/d6sc06418c": {
+      "doi": "10.1039/d6sc06418c",
+      "posted_at": "2026-12-04T14:20:07+00:00",
+      "score": 33,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796394007.311459",
+      "summary_character_count": 127,
+      "summary_japanese": "本総説は、tetrathiatriarylmethylからhalogen-shielded誘導体までの持続性tritylラジカルを対象に、プロペラキラリティーと追加のキラル要素の設計、超分子集合体、および円偏光発光・CISS・量子技術への展開を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Persistent functionalized triarylmethyl radicals: when spin meets chirality"
     },
     "10.1039/d6sc06421c": {
       "doi": "10.1039/d6sc06421c",
