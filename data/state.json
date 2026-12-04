@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-02": 9,
     "2026-11-03": 5,
     "2026-11-04": 18,
     "2026-11-05": 24,
@@ -31,7 +30,8 @@
     "2026-11-30": 20,
     "2026-12-01": 5,
     "2026-12-02": 5,
-    "2026-12-03": 5
+    "2026-12-03": 5,
+    "2026-12-04": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -5545,6 +5545,19 @@
       "summary_used_fallback": false,
       "title": "Single-Atom Control of Aromaticity and Excited-State Dynamics in Endohedral Zirconium-Antimony Zintl Clusters"
     },
+    "10.1002/anie.6116086": {
+      "doi": "10.1002/anie.6116086",
+      "posted_at": "2026-12-04T03:54:15+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796356455.599519",
+      "summary_character_count": 109,
+      "summary_japanese": "Co/Au(111) single-atom alloyは、6対の周縁methyl基をもつ前駆体の脱水素的methyl-methyl結合を促進し、Au(111)では不利なcircumcoroneneを高収率で生成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Co/Au(111) Single-Atom Alloy Enables On-Surface Synthesis of Nanographene Through Methyl-Methyl Coupling"
+    },
     "10.1002/anie.6151948": {
       "doi": "10.1002/anie.6151948",
       "posted_at": "2026-10-20T18:54:30+00:00",
@@ -6785,6 +6798,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Subcomponent Self-Assembly of Anion-Coordinated Quadruple Helicates With Light-Induced Guest Release"
+    },
+    "10.1002/anie.9062933": {
+      "doi": "10.1002/anie.9062933",
+      "posted_at": "2026-12-04T03:54:05+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796356445.804129",
+      "summary_character_count": 135,
+      "summary_japanese": "Redox catalysisにより[3]dendralenesと電子豊富なdienophileの形式的(4+2)付加を実現し、段階的radical-cation経路と逆転した高い位置選択性を示した。Carbazole置換体ではC(sp3)─N軸不斉体を室温で単離した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Redox Catalysis in Diene-Transmissive Diels-Alder Sequences: Stepwise Cycloadditions With C(sp 3)-N Atropisomerism"
     },
     "10.1002/anie.9070689": {
       "doi": "10.1002/anie.9070689",
@@ -11732,6 +11758,19 @@
       "summary_used_fallback": false,
       "title": "A multi-stable metamaterial design method (MSMDM) based on a bistable chiral structure"
     },
+    "10.1016/j.mtphys.2026.102332": {
+      "doi": "10.1016/j.mtphys.2026.102332",
+      "posted_at": "2026-12-04T03:54:01+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796356441.706269",
+      "summary_character_count": 114,
+      "summary_japanese": "二つのuniaxial ferromagnetsに接したmonoaxial chiral magnetの準安定らせん状態を解析し、弱い磁場・スピン偏極電流下でwinding numberが保存される動的トポロジカル保護を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamical topological protection of helicity in monoaxial chiral magnets"
+    },
     "10.1016/j.nanoen.2026.112256": {
       "doi": "10.1016/j.nanoen.2026.112256",
       "posted_at": "2026-08-01T18:03:42+00:00",
@@ -16390,6 +16429,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Supramolecular Manipulation of Copper Nanoclusters Boosts Chiral Optical Performances"
+    },
+    "10.1021/acsami.6c19273": {
+      "doi": "10.1021/acsami.6c19273",
+      "posted_at": "2026-12-04T03:54:09+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796356449.132779",
+      "summary_character_count": 95,
+      "summary_japanese": "GMPとL-AAの二重還元剤で格子歪みを伴うキラル異方性ナノフラワー状AuNPsを作製し、Tyrエナンチオマー識別とL-Tyrの0.80–500 μM定量、検出限界0.31 μMを実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intrinsically Chiral Gold Nanoparticles Induced by Dual Reductants for Electrochemical Enantiodiscrimination and Quantitative Detection of Tyrosine"
     },
     "10.1021/acsanm.6c00732": {
       "doi": "10.1021/acsanm.6c00732",
@@ -22454,6 +22506,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Quantitative prediction model of FB-113-driven self-assembly nanopesticides"
+    },
+    "10.1038/s41467-026-80212-5": {
+      "doi": "10.1038/s41467-026-80212-5",
+      "posted_at": "2026-12-04T03:54:19+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796356459.500829",
+      "summary_character_count": 100,
+      "summary_japanese": "ガラス海綿のらせん補強に着想を得た回転積層Gyroid系NiTi足場をLPBFで作製し、層間回転角により剛性・透過性を独立に調整した。全構造で約2.8%以上の回復ひずみとほぼ100%の回復率を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Bio-inspired helical metamaterials with tunable properties"
     },
     "10.1038/s41524-026-02311-7": {
       "doi": "10.1038/s41524-026-02311-7",
