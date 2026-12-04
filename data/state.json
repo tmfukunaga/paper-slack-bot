@@ -31,7 +31,8 @@
     "2026-12-01": 5,
     "2026-12-02": 5,
     "2026-12-03": 5,
-    "2026-12-04": 10
+    "2026-12-04": 10,
+    "2026-12-05": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -644,6 +645,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Ultrafast Multiplexed Chiroptical Switching in Terahertz Metasurfaces"
+    },
+    "10.1002/adfm.80023": {
+      "doi": "10.1002/adfm.80023",
+      "posted_at": "2026-12-04T22:19:44+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796422784.763919",
+      "summary_character_count": 335,
+      "summary_japanese": "Helical intrinsically chiral MoS2 nanosheets were used as Li-S battery separator coatings to promote sulfur conversion through enhanced ion transport and CISS-related electron transport. Batteries with these separators delivered an initial capacity of 1143 mAh g−1 at 1 C and a capacity fading of only 0.08% per cycle after 800 cycles.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Intrinsically Chiral MoS 2 Nanosheets Promote Sulfur Conversion in Li-S Batteries"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -8345,6 +8359,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Development and Validation of Chiral Supercritical Fluid Chromatographic Method for Rapid Separation of Viloxazine Using an Immobilized Amylose-Based Chiral Stationary Phase"
+    },
+    "10.1002/chir.70183": {
+      "doi": "10.1002/chir.70183",
+      "posted_at": "2026-12-04T22:19:33+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796422773.532609",
+      "summary_character_count": 91,
+      "summary_japanese": "キラル二金属ナノ材料を誘起型・集合型・固有キラル型に分類し、後者の形態・結晶格子・表面に由来するキラリティー、成長制御合成、キロプラズモンセンシングや不斉触媒などへの応用を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Bimetallic Nanomaterials: Origin of Chirality, Synthetic Strategies, and Emerging Applications"
+    },
+    "10.1002/chir.70185": {
+      "doi": "10.1002/chir.70185",
+      "posted_at": "2026-12-04T22:19:27+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796422767.485399",
+      "summary_character_count": 85,
+      "summary_japanese": "キラル分子の絶対配置決定に用いるVCD分光法について、試料調製、測定、スペクトル計算・比較の実践指針と注意点を解説し、2019～2025年の合成分子への適用例を概観する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Absolute Configuration Determination by Vibrational Circular Dichroism (VCD) Spectroscopy. A Primer With Best Practices"
     },
     "10.1002/cjoc.70674": {
       "doi": "10.1002/cjoc.70674",
@@ -23599,6 +23639,19 @@
       "summary_used_fallback": false,
       "title": "Construction of Chiral Piperidine Scaffold through an Enantioselective (8+3)-Cycloaddition of Donor-Acceptor Cyclopropanes with Azaheptafulvenes"
     },
+    "10.1039/d6qo01630h": {
+      "doi": "10.1039/d6qo01630h",
+      "posted_at": "2026-12-04T22:19:37+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796422777.716969",
+      "summary_character_count": 122,
+      "summary_japanese": "カチオン性dioxa[6]helicene hemicyanineを後期ハロゲン化し、F、Cl、Br誘導体を合成した。置換により折れたs-cis構造が優勢となり、Cl誘導体では動的アトロプ異性化と近赤外域へ拡張したキロプティカル特性が得られた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Halogenated hemicyanines of cationic dioxa[6]helicenes: dynamic atropisomerism and extended NIR chiroptical properties"
+    },
     "10.1039/d6ra06041b": {
       "doi": "10.1039/d6ra06041b",
       "posted_at": "2026-11-16T19:37:46+00:00",
@@ -25899,6 +25952,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Stereoselective polysubstituted bicyclo[1.1.0]butane synthesis by rhodium-catalyzed kinetic resolution"
+    },
+    "10.1126/science.aeh7574": {
+      "doi": "10.1126/science.aeh7574",
+      "posted_at": "2026-12-04T22:19:51+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796422791.496549",
+      "summary_character_count": 101,
+      "summary_japanese": "α位に2つのmethyl基をもつamideに単一のキラルPd触媒で7種の不斉脱対称化C–H活性化を適用し、キラル三級alcoholとepoxideを合成した。両methyl基の逐次的官能基化も達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides"
     },
     "10.1126/science.aem3997": {
       "doi": "10.1126/science.aem3997",
