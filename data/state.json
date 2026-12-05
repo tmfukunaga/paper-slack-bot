@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-03": 5,
     "2026-11-04": 18,
     "2026-11-05": 24,
     "2026-11-06": 21,
@@ -32,7 +31,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 10,
-    "2026-12-05": 5
+    "2026-12-05": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -6748,6 +6747,19 @@
       "summary_used_fallback": false,
       "title": "Flexible Room-Temperature Phosphorescent Materials With Matrix-Independent Luminescence Enabled by Host-Guest Encapsulation"
     },
+    "10.1002/anie.8742840": {
+      "doi": "10.1002/anie.8742840",
+      "posted_at": "2026-12-05T05:59:35+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796450375.391909",
+      "summary_character_count": 125,
+      "summary_japanese": "Ag(111)上の金挿入単原子層で、前駆体を脱ハロゲン均一カップリングして非平面polyradical macrocycleを合成した。NiCp2探針STM/STSとDFTにより、anthracene部位に局在する6つのS = 1/2スピンを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin States of Polyradical Macrocycles Activated by a Gold Intercalation Layer Formed on Ag(111)"
+    },
     "10.1002/anie.8769084": {
       "doi": "10.1002/anie.8769084",
       "posted_at": "2026-08-07T15:11:43+00:00",
@@ -8749,6 +8761,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "An Anionic Helical Cobalt(II) Coordination Polymer With Two Distinct Mixed-Geometry Sites and Methylviologen Guests"
+    },
+    "10.1002/ejic.70366": {
+      "doi": "10.1002/ejic.70366",
+      "posted_at": "2026-12-05T05:59:39+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796450379.824339",
+      "summary_character_count": 118,
+      "summary_japanese": "12員環pyridine系mixed-donor macrocycle L4–L6を合成し、関連配位子L1–L3と金属錯体のX線結晶構造を比較した。金属イオン半径の増大に伴い、折り畳み骨格角と金属中心の空孔外への変位が直線的に増加した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Comparative Structural Analysis of the Coordination Chemistry of 12-Membered Pyridine-Based Mixed-Donor Macrocycles and Their Derivatives"
     },
     "10.1002/ejoc.70700": {
       "doi": "10.1002/ejoc.70700",
@@ -13889,6 +13914,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral Guanidine Catalyzed Silylative Kinetic Resolution of Racemic β-Hydroxy Esters"
+    },
+    "10.1021/acs.joc.6c01940": {
+      "doi": "10.1021/acs.joc.6c01940",
+      "posted_at": "2026-12-05T05:59:46+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796450386.003669",
+      "summary_character_count": 368,
+      "summary_japanese": "A 19F-labeled chiral derivatizing reagent bearing isothiocyanate and CF3 reporter groups was designed for primary and acyclic secondary amines. Conversion to thiourea derivatives enabled chiral discrimination, while tetrabutylammonium chloride improved 19F signal separation. Enantiomeric excess determination of a secondary amine agreed well with chiral HPLC results.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Chloride Anions Unlock 19F NMR Chiral Differentiation of Primary and Acyclic Secondary Amines"
     },
     "10.1021/acs.joc.6c01967": {
       "doi": "10.1021/acs.joc.6c01967",
@@ -23600,6 +23638,19 @@
       "summary_used_fallback": false,
       "title": "Catalytic construction of P-stereogenic centers"
     },
+    "10.1039/d6ob01599a": {
+      "doi": "10.1039/d6ob01599a",
+      "posted_at": "2026-12-05T05:59:52+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796450391.986949",
+      "summary_character_count": 417,
+      "summary_japanese": "Quinone-macrocycle [2]rotaxanes were synthesized by a covalent-template strategy using p-methoxyphenol units as latent quinone precursors. Divergent release from a common prerotaxane furnished acid- and amide-functionalised threads. Cyclic voltammetry showed an anodically shifted, broadened quinone reduction response for the diacid-thread rotaxane, while the diamide analogue remained closer to the free macrocycle.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Covalent-template synthesis, divergent functionalisation, and electrochemistry of quinone macrocycle [2]rotaxanes"
+    },
     "10.1039/d6qi01395c": {
       "doi": "10.1039/d6qi01395c",
       "posted_at": "2026-11-28T19:32:13+00:00",
@@ -23729,6 +23780,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Solvent-programmable organocatalyzed group transfer copolymerization (O-GTcP) of muconate esters: from statistical control to copolymerization-induced self-assembly"
+    },
+    "10.1039/d6sc06038b": {
+      "doi": "10.1039/d6sc06038b",
+      "posted_at": "2026-12-05T05:59:55+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796450395.938099",
+      "summary_character_count": 126,
+      "summary_japanese": "PBr3カップリングと分子内縮環により、二つの6.6.6欠陥をもつtetraaza-dibenzo[g,p]chrysene型aza-nanographeneを合成した。中性体とプロトン化体はいずれもTADFを示し、PLQYは各93%、50%であった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermally activated delayed fluorescence in neutral and cationic stages of aza-nanographene decorated with 6.6.6 defects"
     },
     "10.1039/d6sc06062e": {
       "doi": "10.1039/d6sc06062e",
