@@ -32,7 +32,7 @@
     "2026-12-03": 5,
     "2026-12-04": 10,
     "2026-12-05": 15,
-    "2026-12-06": 5
+    "2026-12-06": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2219,6 +2219,19 @@
       "summary_used_fallback": false,
       "title": "The Elements of Chiral Brønsted Acids for Stereoselective Transformations"
     },
+    "10.1002/alz71965_004057": {
+      "doi": "10.1002/alz71965_004057",
+      "posted_at": "2026-12-05T23:50:36+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796514636.425299",
+      "summary_character_count": 132,
+      "summary_japanese": "トポロジー制御キラルmesoporous silica nanofiberは、薬物修飾なしにAβ42線維化を約70%抑制し、非線維性会合体へ誘導した。SH-SY5Y細胞でミトコンドリア機能とAβ42障害性autophagy-lysosomal fluxを回復した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nanoscale Chirality Regulates Amyloid-β42 Proteostasis By Restoring Autophagy-lysosomal Function"
+    },
     "10.1002/andp.70282": {
       "doi": "10.1002/andp.70282",
       "posted_at": "2026-08-28T15:24:04+00:00",
@@ -3745,6 +3758,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Helically Chiral Tetradentate Pt(II) Emitters via Efficient Diastereoselective Synthesis for High-Performance Deep-Blue CP-PhOLEDs"
+    },
+    "10.1002/ange.9643054": {
+      "doi": "10.1002/ange.9643054",
+      "posted_at": "2026-12-05T23:50:28+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796514628.569169",
+      "summary_character_count": 95,
+      "summary_japanese": "可逆的[4 + 4]光環化付加で得たDAC配位子とCd2+からCd-MOFを構築し、[010]配向CAS-19薄膜はUV書込み・熱消去による蛍光と、ホモキラル誘導された熱可変CPLを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence"
     },
     "10.1002/ange.9666828": {
       "doi": "10.1002/ange.9666828",
@@ -11538,6 +11564,19 @@
       "recovered_from_run": 29635004972,
       "score": 29
     },
+    "10.1016/j.jfca.2026.109739": {
+      "doi": "10.1016/j.jfca.2026.109739",
+      "posted_at": "2026-12-05T23:50:40+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796514640.305369",
+      "summary_character_count": 125,
+      "summary_japanese": "D/L-cysteineで誘導した金ナノヘリックスSERS基板により、局在キラル近接場と選択的吸着を利用し、アミノ酸エナンチオマーを単一スペクトルで識別した。phenylalanineとcysteineで各5倍、4倍の信号差を示し、ee%を定量した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Near-Field Regulation in Gold Nanohelices Enables Single-Spectrum Recognition of Amino Acid Enantiomers"
+    },
     "10.1016/j.jmapro.2026.07.076": {
       "doi": "10.1016/j.jmapro.2026.07.076",
       "posted_at": "2026-08-08T22:01:18+00:00",
@@ -16183,6 +16222,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synergistic Pd/Cu Catalysis for the Asymmetric Synthesis of Alkylidenecycloalkanes Bearing Axial and Central Chirality"
+    },
+    "10.1021/acs.orglett.6c04583": {
+      "doi": "10.1021/acs.orglett.6c04583",
+      "posted_at": "2026-12-05T23:50:46+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796514646.384799",
+      "summary_character_count": 135,
+      "summary_japanese": "キラルリン酸触媒によるN-amino quinazolinonesとo-acetylbenzaldehydesの形式的[4+1]環化付加で、N-N軸不斉と中心不斉を有するquinazolinone-isoindolinonesを最大90%収率、99:1 erで合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Atroposelective Synthesis of Quinazolinone N-N Atropisomers Bearing Central Chirality via Formal [4+1] Cycloaddition"
     },
     "10.1021/acs.orglett.6c04702": {
       "doi": "10.1021/acs.orglett.6c04702",
@@ -22741,6 +22793,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Quantitative prediction model of FB-113-driven self-assembly nanopesticides"
+    },
+    "10.1038/s41467-026-79844-4": {
+      "doi": "10.1038/s41467-026-79844-4",
+      "posted_at": "2026-12-05T23:50:32+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796514632.529759",
+      "summary_character_count": 113,
+      "summary_japanese": "pillar[5]areneの平面キラリティーと配座動態を利用し、可逆的エステル化とisothiourea触媒動的速度論分割を組み合わせた情報ラチェット型一方向回転分子モーターを開発した。非対称アシル化は92% eeを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A pillar[5]arene-based unidirectional rotary molecular motor"
     },
     "10.1038/s41467-026-80212-5": {
       "doi": "10.1038/s41467-026-80212-5",
