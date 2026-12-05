@@ -31,7 +31,7 @@
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 10,
-    "2026-12-05": 10
+    "2026-12-05": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13512,6 +13512,19 @@
       "summary_used_fallback": false,
       "title": "Multi-Emission Regulated by Coordination Bonding and Protonation in Chiral Hybrid Zinc(II) Halides for Circularly Polarized Luminescence and Anticounterfeiting"
     },
+    "10.1021/acs.inorgchem.6c05114": {
+      "doi": "10.1021/acs.inorgchem.6c05114",
+      "posted_at": "2026-12-05T07:47:08+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796456828.396259",
+      "summary_character_count": 123,
+      "summary_japanese": "骨格長の異なるRac-L1–L3とCdX2から9種のCd(II)配位高分子を合成し、骨格長と対アニオンが構造・ヘテロキラル集合を規定した。CPs 6–9はアルコール蒸気を高吸着し、CPs 6と9はヨウ素を各2.75、1.97 g·g−1吸着した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Heterochiral Cd(II) Coordination Polymers from Racemic Ligands with Tunable Backbone Lengths: Chiral Self-Assembly and Alcohol/Iodine Vapor Sorption"
+    },
     "10.1021/acs.inorgchem.6c05188": {
       "doi": "10.1021/acs.inorgchem.6c05188",
       "posted_at": "2026-11-01T05:40:08+00:00",
@@ -16195,6 +16208,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Gold Nanosphere-Mediated Morphology Transitions in Hybrid Assemblies of Helical Polypeptides"
+    },
+    "10.1021/acsabm.6c01910": {
+      "doi": "10.1021/acsabm.6c01910",
+      "posted_at": "2026-12-05T07:47:02+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796456822.457639",
+      "summary_character_count": 123,
+      "summary_japanese": "BM修飾ManBC60とβ-CD修飾G5 PAMAMデンドリマーをDox担持して会合させ、酸性下のBMプロトン化による放出促進と白色光下のROS生成を実証した。MDA-MB-231細胞および3D腫瘍スフェロイドで、光照射により細胞毒性が増強した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Molecular Recognition-Directed Mannosyl Glycofullerene-Cyclodextrin Supramolecular Assembly for pH-Responsive Drug Release and Photoactivity"
     },
     "10.1021/acsaelm.6c01154": {
       "doi": "10.1021/acsaelm.6c01154",
@@ -20648,6 +20674,19 @@
       "summary_used_fallback": false,
       "title": "Majority Rule of Enantiomeric Excess in Chiral Halide Perovskites for Continuous Tuning of Chiroptical Properties"
     },
+    "10.1021/jacs.6c20544": {
+      "doi": "10.1021/jacs.6c20544",
+      "posted_at": "2026-12-05T07:47:12+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796456832.219949",
+      "summary_character_count": 98,
+      "summary_japanese": "Fc[n]CPP（n=6–8）で可視光下のFe2+ uncagingを調べ、フープ遠隔部の局在ひずみが三重項Fe–cyclopentadienyl開裂障壁を低下させ、反応性を支配することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Concerted Photochemical and Mechanical Activation of Ferrocene: A Photomechanophore Paradigm"
+    },
     "10.1021/jacs.6c20617": {
       "doi": "10.1021/jacs.6c20617",
       "posted_at": "2026-11-03T20:46:46+00:00",
@@ -20868,6 +20907,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Stepwise Reduction of a Porphyrin Nanowire: Minimal Structural Reorganization up to the Open-Shell Tetraanion"
+    },
+    "10.1021/jacsau.6c01845": {
+      "doi": "10.1021/jacsau.6c01845",
+      "posted_at": "2026-12-05T07:46:58+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796456818.575979",
+      "summary_character_count": 121,
+      "summary_japanese": "naphthalene-extended biphen[2]arene (C)とcyano置換芳香族ゲストのCT錯体を設計し、ゲストにより固体発光を435–670 nmで青から橙赤へ制御した。DFTでHOMO–LUMOギャップの縮小を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of Naphthalene-Extended Biphen[2]arene for Guest-Regulated Multicolor Luminescence"
     },
     "10.1021/jasms.6c00250": {
       "doi": "10.1021/jasms.6c00250",
@@ -25886,6 +25938,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Bioinspired supramolecular thermistor for resolving subtle temperature variations"
+    },
+    "10.1126/sciadv.aej1637": {
+      "doi": "10.1126/sciadv.aej1637",
+      "posted_at": "2026-12-05T07:46:52+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796456812.209899",
+      "summary_character_count": 111,
+      "summary_japanese": "勾配ヘテロ接合を用いた鉛フリーペロブスカイトCT検出器を256×256 TFTアレイに集積し、膜厚方向の電荷収集と横方向拡散抑制により、MTF=0.1で118 lp/cmの空間分解能と5%密度差の軸方向CT識別を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Confined charge diffusion in lead-free perovskite heterojunction for high-resolution helical CT imaging"
     },
     "10.1126/sciadv.aej9472": {
       "doi": "10.1126/sciadv.aej9472",
