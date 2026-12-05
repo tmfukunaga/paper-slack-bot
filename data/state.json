@@ -31,7 +31,8 @@
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 10,
-    "2026-12-05": 15
+    "2026-12-05": 15,
+    "2026-12-06": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7085,6 +7086,19 @@
       "summary_used_fallback": false,
       "title": "Tunable Oxygen Connectivity in Carbaporphyrinoid Polymers on Metal Surfaces"
     },
+    "10.1002/anie.9643054": {
+      "doi": "10.1002/anie.9643054",
+      "posted_at": "2026-12-05T15:29:02+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796484542.612849",
+      "summary_character_count": 102,
+      "summary_japanese": "可逆的[4 + 4]光環化付加で得るDAC配位子とCd2+から1D～3Dの切断可能Cd-MOFを構築し、配向CAS-19薄膜では光パターニングと熱消去による蛍光変換、キラル誘起した熱可変CPLを実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence"
+    },
     "10.1002/anie.9666828": {
       "doi": "10.1002/anie.9666828",
       "posted_at": "2026-08-09T14:08:01+00:00",
@@ -9944,6 +9958,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synthesis of Chiral Nopinane-Annelated Pyrazolo[3,4- b ]pyridines From 5-Aminopyrazoles and Myrtenal"
+    },
+    "10.1002/slct.75370": {
+      "doi": "10.1002/slct.75370",
+      "posted_at": "2026-12-05T15:29:06+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796484546.407089",
+      "summary_character_count": 123,
+      "summary_japanese": "4つのphosphonic acid基をもつAIE活性TPEPAをD-/L-arginineと分子認識で自己集合させ、THF/water中でD体は左巻き花状、L体は右巻きヒトデ状のキラル超構造を形成した。SEM、蛍光、CD、TDDFTで検証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Induction of Chirality Into Well-Defined Nanostructures of AIE-Active Tetraphenylethene Motif Bearing Phosphonic Acid With D - and L -Arginine Through Molecular Recognition"
     },
     "10.1002/smll.74522": {
       "doi": "10.1002/smll.74522",
@@ -16560,6 +16587,19 @@
       "summary_used_fallback": false,
       "title": "Chiral Lanthanide Complex Isomers Enable Ultra-High-Brightness Narrowband X-Ray Scintillation and Lysosome Optical Imaging via Aggregation and Dual-Antenna Effects"
     },
+    "10.1021/acsami.6c16785": {
+      "doi": "10.1021/acsami.6c16785",
+      "posted_at": "2026-12-05T15:29:10+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796484550.617879",
+      "summary_character_count": 117,
+      "summary_japanese": "アキラルRaman probeを修飾したキラル銀ナノ構造で、plasmonic chiralityとCT-SERSを統合し、l/d体に鏡像的なCT-SERS応答を示す芳香族低分子のμM濃度での高感度・再現性のあるキラル識別を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Plasmonic Chirality Amplifies Enantioselective Charge-Transfer-Assisted SERS for Sensitive and Reproducible Chiral Discrimination"
+    },
     "10.1021/acsami.6c18814": {
       "doi": "10.1021/acsami.6c18814",
       "posted_at": "2026-11-27T12:21:07+00:00",
@@ -17696,6 +17736,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Slit-Confined Self-Assembly of Cellulose Nanocrystals for Long-Range Ordered Cholesteric Architecture"
+    },
+    "10.1021/acsnano.6c15888": {
+      "doi": "10.1021/acsnano.6c15888",
+      "posted_at": "2026-12-05T15:29:14+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796484554.661429",
+      "summary_character_count": 85,
+      "summary_japanese": "D-/L-アミノ酸修飾GQDを分光・顕微鏡・計算で解析し、6種のキラル配座群を同定した。小胞への受動的負荷は配座と膜組織に、能動的細胞取込みはリガンド特性に主に依存した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Distinct Chiral Nanostructures of Graphene Quantum Dots Govern Divergent Passive and Active Enantioselective Transport across Biological Membranes"
     },
     "10.1021/acsnano.6c16414": {
       "doi": "10.1021/acsnano.6c16414",
@@ -20764,6 +20817,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Supramolecular Hexaphyrin Cage: Cooperative Guest Binding and Reversible Aromaticity Switching by Proton-Coupled Electron Transfer"
+    },
+    "10.1021/jacs.6c22486": {
+      "doi": "10.1021/jacs.6c22486",
+      "posted_at": "2026-12-05T15:28:58+00:00",
+      "score": 47,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796484538.185839",
+      "summary_character_count": 131,
+      "summary_japanese": "bis(mandelato)borate対アニオンが動的らせんpyrylium塩の接触イオン対形成を介して逆向きのらせん性を選択し、25 °Cで70:30のジアステレオマー対と19 kcal/molの反転障壁を示した。−90 °Cでは逆符号の円偏光発光を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ion-Pairing-Induced Chirality Control in Dynamic Helical Pyrylium Salts: Molecular Design and Photophysical Properties"
     },
     "10.1021/jacsau.6c00661": {
       "doi": "10.1021/jacsau.6c00661",
