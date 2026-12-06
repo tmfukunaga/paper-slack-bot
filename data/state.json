@@ -32,7 +32,7 @@
     "2026-12-04": 10,
     "2026-12-05": 15,
     "2026-12-06": 25,
-    "2026-12-07": 5
+    "2026-12-07": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -671,6 +671,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Chiral Covalent Organic Framework With Spatially Co-Localized Recognition and Redox Sites for Coreactant-Free Electrochemiluminescence and Enantioselective Sensing"
+    },
+    "10.1002/adfm.80083": {
+      "doi": "10.1002/adfm.80083",
+      "posted_at": "2026-12-06T23:55:04+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796601304.653979",
+      "summary_character_count": 121,
+      "summary_japanese": "自己インターカレーションCr-CrTe2で反転対称性を破り、約1.0 mJ/m²のDMIを実現した。顕微観察とシミュレーションにより、室温超で膜厚可変のカイラル縞・バブル磁区とNéel型磁壁を可視化し、顕著なトポロジカルホール応答を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intercalation-Induced Chiral Magnetic Domains in a van der Waals Ferromagnet"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -9113,6 +9126,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Advancements in Enantioselective Synthesis of Chiral Indolizines"
+    },
+    "10.1002/ejoc.71012": {
+      "doi": "10.1002/ejoc.71012",
+      "posted_at": "2026-12-06T23:55:14+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796601314.227719",
+      "summary_character_count": 123,
+      "summary_japanese": "cis-rac体ホスホネートを(R)-α-MPAまたは(S)-NapOHで誘導体化し、NMRと計算で絶対配置を決定した。Pd/C水素化分解またはNaBH4還元により、光学濃縮tetrahydroquinolinyl phosphonateを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Resolution and Assignment of the Absolute Configuration of 2-(Diethoxyphosphoryl)-4-hydroxy-1,2,3,4-tetrahydroquinoline Using (R)-α-MPA and (S)-NapOH as Chiral Derivatizing Agents"
     },
     "10.1002/ejoc.71025": {
       "doi": "10.1002/ejoc.71025",
@@ -22963,6 +22989,19 @@
       "summary_used_fallback": false,
       "title": "A pillar[5]arene-based unidirectional rotary molecular motor"
     },
+    "10.1038/s41467-026-79915-6": {
+      "doi": "10.1038/s41467-026-79915-6",
+      "posted_at": "2026-12-06T23:55:08+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796601308.097889",
+      "summary_character_count": 114,
+      "summary_japanese": "閉殻から開殻へ変換するdithienylethene誘導体センサーにより、化学兵器剤模擬物質とHClを識別した。生成する安定発光ラジカルのKasha則・anti-Kasha則発光競合が、分析種ごとに異なる蛍光・呈色応答を与えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents"
+    },
     "10.1038/s41467-026-80212-5": {
       "doi": "10.1038/s41467-026-80212-5",
       "posted_at": "2026-12-04T03:54:19+00:00",
@@ -23730,6 +23769,19 @@
       "summary_used_fallback": true,
       "title": "Fluorination-chirality-directed assembly for balancing wide bandgap and nonlinear optical response in hybrid fluorides"
     },
+    "10.1039/d6cc06885e": {
+      "doi": "10.1039/d6cc06885e",
+      "posted_at": "2026-12-06T23:55:20+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796601320.516859",
+      "summary_character_count": 118,
+      "summary_japanese": "Pd触媒動的速度論分割で、窒素配位により立体配置が変化しやすいpalladacycleを用い、ラセミheterobiaryl triflateとsulfinateから軸不斉aza-aryl sulfoneを高エナンチオ選択的に合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Access to axially chiral aza-aryl sulfones via palladium-catalyzed asymmetric sulfonylation"
+    },
     "10.1039/d6cc07135j": {
       "doi": "10.1039/d6cc07135j",
       "posted_at": "2026-11-28T07:49:38+00:00",
@@ -24054,6 +24106,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Construction of Chiral Piperidine Scaffold through an Enantioselective (8+3)-Cycloaddition of Donor-Acceptor Cyclopropanes with Azaheptafulvenes"
+    },
+    "10.1039/d6qo01334a": {
+      "doi": "10.1039/d6qo01334a",
+      "posted_at": "2026-12-06T23:55:25+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796601325.696899",
+      "summary_character_count": 122,
+      "summary_japanese": "binaphtholおよびspirobisindane tetraols由来のキラルboronate ester cagesで、リンカーの柔軟性が自己集合とキラル自己選別を左右することを示し、配座適応性をケージ形成と立体選択性の設計要素とした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral boronate ester cages from binaphthol and spirobisindane tetraols: insights into chiral self-sorting"
     },
     "10.1039/d6qo01630h": {
       "doi": "10.1039/d6qo01630h",
