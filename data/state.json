@@ -31,7 +31,8 @@
     "2026-12-03": 5,
     "2026-12-04": 10,
     "2026-12-05": 15,
-    "2026-12-06": 25
+    "2026-12-06": 25,
+    "2026-12-07": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -16924,6 +16925,19 @@
       "summary_used_fallback": false,
       "title": "Supramolecular Chirality of Berberine Nanoscale Co-Assemblies Directed by Chiral Amino Acids for Methicillin-Resistant Staphylococcus Aureus-Infected Wound Healing"
     },
+    "10.1021/acsanm.6c04791": {
+      "doi": "10.1021/acsanm.6c04791",
+      "posted_at": "2026-12-06T15:14:57+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796570097.662469",
+      "summary_character_count": 107,
+      "summary_japanese": "銀インジウム硫化物量子ドットのキラリティ依存細胞毒性を調べ、キラル配位子の立体化学によるenantiomorph効果と、無機相・組成に依存するg-factorで定量したchiral strength効果を同定した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Dependent Cytotoxicity in Chiral Silver Indium Sulfide Quantum Dots"
+    },
     "10.1021/acsaom.6c00406": {
       "doi": "10.1021/acsaom.6c00406",
       "posted_at": "2026-09-17T16:14:22+00:00",
@@ -18113,6 +18127,19 @@
       "summary_used_fallback": false,
       "title": "Axially Chiral ( R )-BINOL-, ( R )-BINAM-, and ( R )-NOBIN-Stabilized Palladium Nanoparticles for Highly Enantioselective Asymmetric Suzuki-Miyaura Cross-Coupling Reactions"
     },
+    "10.1021/acsomega.6c08469": {
+      "doi": "10.1021/acsomega.6c08469",
+      "posted_at": "2026-12-06T15:15:10+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796570110.415209",
+      "summary_character_count": 120,
+      "summary_japanese": "R-(MBA)2PbI4薄膜の形態を制御してHall-bar横型デバイスを実現し、暗条件でp型伝導、Hall移動度約0.2 cm2 V-1 s-1、キャリア密度約3 × 1014 cm-2を同定した。粒界を横切る経路では磁気抵抗が増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Morphology Control and Low-Temperature Magnetotransport in Chiral 2D Perovskite R-(MBA)2PbI4"
+    },
     "10.1021/acsomega.6c08777": {
       "doi": "10.1021/acsomega.6c08777",
       "posted_at": "2026-11-04T23:40:57+00:00",
@@ -18164,6 +18191,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "What Makes Chiral Hydrogen-Bond Donor Species Successful in Promoting Enantioconvergent Nucleophilic Fluorination?"
+    },
+    "10.1021/acsorginorgau.6c00097": {
+      "doi": "10.1021/acsorginorgau.6c00097",
+      "posted_at": "2026-12-06T15:15:16+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796570116.595269",
+      "summary_character_count": 428,
+      "summary_japanese": "An intramolecular dynamic kinetic resolution–memory-of-chirality aldol cyclization of amino acid-derived diketides provided densely functionalized, nonracemic 4-hydroxy-2-pyrrolidinones with high enantioselectivity. Substrate scope identified structural factors affecting reactivity and selectivity, while DFT calculations and conformational analysis examined the origins of chemo- and diastereoselectivity and enantioretention.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Memory-of-Chirality-Enabled Intramolecular Aldol Cyclization of Amino Acid-Derived Diketides: Stereoretentive Access to 4-Hydroxy-2-pyrrolidinones"
     },
     "10.1021/acsphotonics.6c00778": {
       "doi": "10.1021/acsphotonics.6c00778",
@@ -22936,6 +22976,19 @@
       "summary_used_fallback": false,
       "title": "Bio-inspired helical metamaterials with tunable properties"
     },
+    "10.1038/s41467-026-80217-0": {
+      "doi": "10.1038/s41467-026-80217-0",
+      "posted_at": "2026-12-06T15:15:06+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796570106.536039",
+      "summary_character_count": 124,
+      "summary_japanese": "TPA-3Np系NCU-HOFで、溶媒極性を用いて非共有結合相互作用を制御し、緻密相、永久多孔性非相互貫入相、二重相互貫入woven (6,3)ネットワークを選択的に形成した。計算と分子動力学により、配座再配列障壁が構造選択を支配することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks"
+    },
     "10.1038/s41524-026-02311-7": {
       "doi": "10.1038/s41524-026-02311-7",
       "posted_at": "2026-09-06T20:00:27+00:00",
@@ -24417,6 +24470,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Conformation Preorganization of Hydrogen-Bonded Foldamers for Hierarchical Halogen-Bond-Driven Supramolecular Self-assembly"
+    },
+    "10.1055/a-3022-8162": {
+      "doi": "10.1055/a-3022-8162",
+      "posted_at": "2026-12-06T15:15:02+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796570102.393289",
+      "summary_character_count": 124,
+      "summary_japanese": "Hayashi-Miyauraアリール化の発展を概説し、不斉共役付加、脱対称化、動的速度論的分割により炭素・ヘテロ原子中心、軸性・平面キラリティーを構築する手法をまとめた。1,4-Rh移動や配位子制御の機構と、アルキンの位置選択的アリール化も扱う。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Recent Advances in Transition-Metal-Catalyzed Asymmetric Arylation for the Stereoselective Construction of Diverse Chiral Molecules"
     },
     "10.1061/jenmdt.emeng-9175": {
       "doi": "10.1061/jenmdt.emeng-9175",
