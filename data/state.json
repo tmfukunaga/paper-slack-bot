@@ -31,7 +31,7 @@
     "2026-12-03": 5,
     "2026-12-04": 10,
     "2026-12-05": 15,
-    "2026-12-06": 15
+    "2026-12-06": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -10608,6 +10608,19 @@
       "summary_used_fallback": false,
       "title": "Polarized Light Modulated Piezoelectric Hydrogen Generation Enhancement for Chiral α-Ni(OH) 2 NWs Film"
     },
+    "10.1002/smll.76897": {
+      "doi": "10.1002/smll.76897",
+      "posted_at": "2026-12-06T05:48:45+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796536125.790689",
+      "summary_character_count": 132,
+      "summary_japanese": "B–Pt transmetallationによる環化三量化を最適化し、(9,9)・アスペクト比1.41の窒素ドープphenine nanotubeを合成した。D3h対称性により六方充填バンドル結晶を形成し、直径1.3 nmに対する円筒度偏差は0.03 nmだった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Study on Bundle Formation by Nanotube Molecules with High Aspect Ratio and High Cylindricity"
+    },
     "10.1002/smm2.70121": {
       "doi": "10.1002/smm2.70121",
       "posted_at": "2026-11-26T03:34:42+00:00",
@@ -12212,6 +12225,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Sign-switchable circular dichroism in single-layer BaTiO3 metasurfaces via magnetic resonance"
+    },
+    "10.1016/j.rinp.2026.108802": {
+      "doi": "10.1016/j.rinp.2026.108802",
+      "posted_at": "2026-12-06T05:48:37+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796536117.098489",
+      "summary_character_count": 115,
+      "summary_japanese": "半径変化と位置オフセットを組み合わせたSiCキラルメタ表面で磁気双極子・トロイダル双極子協働共鳴を励起し、447.14 nmでCD 0.99、Q約7200、223.57 nmでSHG効率10^-4と非線形CD 0.99を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "High-Q and strong nonlinear chirality driven by magnetic dipole-toroidal dipole cooperative resonance in the deep ultraviolet"
     },
     "10.1016/j.saa.2026.129096": {
       "doi": "10.1016/j.saa.2026.129096",
@@ -24639,6 +24665,19 @@
       "summary_used_fallback": false,
       "title": "Self-alignment unwraps the spiraling of a chiral active Brownian polymer"
     },
+    "10.1063/5.0361132": {
+      "doi": "10.1063/5.0361132",
+      "posted_at": "2026-12-06T05:48:32+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796536112.916489",
+      "summary_character_count": 123,
+      "summary_japanese": "らせんtight-bindingモデルで、局所フォノン角運動量がスピン依存ホッピングを変調する有効結合を導入し、surface hoppingでCISSを計算した。鏡映対称性からSP=aC+bPHを導き、結合掃引で偏極符号が反転することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Phonon chirality as an additive control of CISS: A symmetry-protected law"
+    },
     "10.1073/pnas.2532158123": {
       "doi": "10.1073/pnas.2532158123",
       "posted_at": "2026-07-19T22:57:29+00:00",
@@ -30592,6 +30631,19 @@
       "summary_used_fallback": false,
       "title": "Positional Isomerism and Halogen Substitution Control Coordination Geometry and Chiroptical Properties in Chiral Cu(II) Hybrid Halides"
     },
+    "10.26434/chemrxiv.15013119/v1": {
+      "doi": "10.26434/chemrxiv.15013119/v1",
+      "posted_at": "2026-12-06T05:48:29+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796536109.079339",
+      "summary_character_count": 123,
+      "summary_japanese": "5種の部分グラフ同型エンジンを4化学ライブラリーと10プローブで比較し、100%の化学的再現率には非誘導モノモルフィズムが必須と示した。並列ビットマスク法はRDKit比3.67倍高速化したが、実行時間の平均72.8%は立体化学精密化に費やされた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Sensitivity of Modern Subgraph Isomorphism Algorithms to Chemical Constraints: A Benchmark Study"
+    },
     "10.26434/chemrxiv.15013346/v1": {
       "doi": "10.26434/chemrxiv.15013346/v1",
       "posted_at": "2026-12-06T00:06:08+00:00",
@@ -31891,6 +31943,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Optical Activity of Chiral Palladium Complexes [Si-O-PdMe(S-/R-BINAP)] Covalently Bound to Silica Through Grafting"
+    },
+    "10.3390/molecules31234395": {
+      "doi": "10.3390/molecules31234395",
+      "posted_at": "2026-12-06T05:48:40+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796536120.575849",
+      "summary_character_count": 114,
+      "summary_japanese": "キラルナノ材料を用いる診断・治療統合技術をレビューし、7種のキラリティ発現機構、CD/CPL評価法、治療機能を整理した。臨床応用を妨げる6つの構造的課題を特定し、MIRIBEL-chiralと機械学習設計を対応策として提案した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Advancing Precision Medicine Through Chiral Theranostics"
     },
     "10.3390/nano16171099": {
       "doi": "10.3390/nano16171099",
