@@ -31,7 +31,7 @@
     "2026-12-03": 5,
     "2026-12-04": 10,
     "2026-12-05": 15,
-    "2026-12-06": 20
+    "2026-12-06": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -657,6 +657,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Intrinsically Chiral MoS 2 Nanosheets Promote Sulfur Conversion in Li-S Batteries"
+    },
+    "10.1002/adfm.80033": {
+      "doi": "10.1002/adfm.80033",
+      "posted_at": "2026-12-06T07:34:00+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796542440.004799",
+      "summary_character_count": 126,
+      "summary_japanese": "キラルアミド選択子をpyrene-triazine COFへ共有結合導入し、認識・レドックス部位を空間共局在化した。外部coreactant不要の安定な陽極ECLにより、tyrosine鏡像異性体を逆方向に応答させ、検出限界0.137 μMを達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Chiral Covalent Organic Framework With Spatially Co-Localized Recognition and Redox Sites for Coreactant-Free Electrochemiluminescence and Enantioselective Sensing"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -5258,6 +5271,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Enantioselective Enyne Cyclization to Thermodynamically Favored Endocyclic Alkenes via a Rhodium-Migration Relay"
+    },
+    "10.1002/anie.4742023": {
+      "doi": "10.1002/anie.4742023",
+      "posted_at": "2026-12-06T07:34:08+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796542447.990809",
+      "summary_character_count": 130,
+      "summary_japanese": "Au(111)上で段階的単分子脱保護により最長の親azaaceneであるhexaazatridecaceneを合成し、STM/STS、nc-AFMと理論計算で解析した。非弾性一重項―三重項励起を観測し、azaaceneで初の開殻一重項基底状態の直接証拠を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "On-Surface Synthesis of Hexaazatridecacene with an Open-Shell Singlet Ground State"
     },
     "10.1002/anie.4748505": {
       "doi": "10.1002/anie.4748505",
@@ -16287,6 +16313,19 @@
       "summary_used_fallback": false,
       "title": "Synergistic Pd/Cu Catalysis for the Asymmetric Synthesis of Alkylidenecycloalkanes Bearing Axial and Central Chirality"
     },
+    "10.1021/acs.orglett.6c04507": {
+      "doi": "10.1021/acs.orglett.6c04507",
+      "posted_at": "2026-12-06T07:34:04+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796542444.015049",
+      "summary_character_count": 129,
+      "summary_japanese": "環状diaryliodonium塩とmercaptoheteroareneのCu触媒不斉S-arylation（最大99% ee）後、Pd触媒C–H環化を行い、軸性不斉を保持したヘテロアリール縮環型本質的キラルtribenzothiepinを初めて合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Sequential Copper/Palladium Catalysis for the Enantioselective Construction of Heteroaryl-Fused Inherently Chiral Tribenzothiepins"
+    },
     "10.1021/acs.orglett.6c04583": {
       "doi": "10.1021/acs.orglett.6c04583",
       "posted_at": "2026-12-05T23:50:46+00:00",
@@ -16741,6 +16780,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Intrinsically Chiral Gold Nanoparticles Induced by Dual Reductants for Electrochemical Enantiodiscrimination and Quantitative Detection of Tyrosine"
+    },
+    "10.1021/acsami.6c20363": {
+      "doi": "10.1021/acsami.6c20363",
+      "posted_at": "2026-12-06T07:33:56+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796542436.212659",
+      "summary_character_count": 114,
+      "summary_japanese": "Cu(111)上で二種の前駆体を表面支援共重合し、GQDを導入した二種のchGNRを合成した。STM、CuSe単層挿入とDFT計算により電子特性と近接電子効果を解析し、明確なバンド構造を持つ二つのchGNRセグメントを同定した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Experimental Realization of Graphene Quantum Dot-Doped Chiral Graphene Nanoribbons"
     },
     "10.1021/acsanm.6c00732": {
       "doi": "10.1021/acsanm.6c00732",
@@ -26913,6 +26965,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Optical Angular Momentum Oscillation in Effective Magnetic Field Modulated by Polarization Helicity"
+    },
+    "10.1364/oe.621383": {
+      "doi": "10.1364/oe.621383",
+      "posted_at": "2026-12-06T07:33:52+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796542432.550159",
+      "summary_character_count": 87,
+      "summary_japanese": "オフセット孔を有する金楕円ディスク配列で面内対称性を破り、狭帯域四重極モードを誘起した。回転角・偏光による広帯域変調と、面外ねじれ二層配列による最大CD 0.69を実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Narrowband mode induction and circular dichroism enhancement in elliptical disk arrays with offset holes"
     },
     "10.1364/ol.606684": {
       "doi": "10.1364/ol.606684",
