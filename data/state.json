@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-04": 18,
     "2026-11-05": 24,
     "2026-11-06": 21,
     "2026-11-07": 35,
@@ -32,7 +31,7 @@
     "2026-12-03": 5,
     "2026-12-04": 10,
     "2026-12-05": 15,
-    "2026-12-06": 10
+    "2026-12-06": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2245,6 +2244,19 @@
       "summary_used_fallback": false,
       "title": "Multipolar Coupling Engineered by Normalized Geometric Torsion for Enhanced Chiral Plasmonic Responses"
     },
+    "10.1002/ange-26-24876": {
+      "doi": "10.1002/ange-26-24876",
+      "posted_at": "2026-12-06T00:06:17+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796515577.960519",
+      "summary_character_count": 133,
+      "summary_japanese": "環状polyethylene glycolを反応媒体兼threading成分とするmacrocycle-rich環境で環化し、多重貫入catenaneを有用な収率で合成した。環サイズなどの系統的検討により、環状分子の高濃度がthreadingを強く増強すると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
+    },
     "10.1002/ange.1030078": {
       "doi": "10.1002/ange.1030078",
       "posted_at": "2026-07-31T09:16:41+00:00",
@@ -3862,6 +3874,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
+    },
+    "10.1002/anie-26-23076": {
+      "doi": "10.1002/anie-26-23076",
+      "posted_at": "2026-12-06T00:06:12+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796515572.129049",
+      "summary_character_count": 116,
+      "summary_japanese": "Zrクラスターと屈曲・直線dicarboxylateの幾何学的適合により、組成精密なV2B2L型ヘテロレプティックケージを選択的に構築した。MLC-1は芳香族相互作用によりbenzeneを優先吸着し、同族体より吸着量が一桁増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Geometry-Directed Engineering of Heteroleptic Zirconium Coordination Cages for Selective Benzene Capture"
     },
     "10.1002/anie-26-24876": {
       "doi": "10.1002/anie-26-24876",
@@ -8086,6 +8111,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Cage-Type 12-Dentate Macrocyclic Platform for Systematic Investigation of Magnetic Anisotropy Across Isostructural Lanthanide Complexes"
+    },
+    "10.1002/chem.71981": {
+      "doi": "10.1002/chem.71981",
+      "posted_at": "2026-12-06T00:06:00+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796515560.081319",
+      "summary_character_count": 118,
+      "summary_japanese": "PC-Phos配位Pd触媒により、N-(2-iodobenzoyl)tribenzo[b,d,f]azepinesの不斉分子内C-Hアリール化を行い、骨格キラリティーを持つボウル状縮環azepineを最大99%収率、99% eeで得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Pd/PC-Phos-Catalyzed Enantioselective Intramolecular C-H Arylation for the Construction of Framework-Chiral Fused Azepines"
     },
     "10.1002/chir.70122": {
       "doi": "10.1002/chir.70122",
@@ -23639,6 +23677,19 @@
       "summary_used_fallback": false,
       "title": "Photosensitive silicon-based optically switchable terahertz metasurface: linear and circular dichroism control and near- and far-field four-channel multiplexing"
     },
+    "10.1039/d6dt01942k": {
+      "doi": "10.1039/d6dt01942k",
+      "posted_at": "2026-12-06T00:06:04+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796515564.117659",
+      "summary_character_count": 111,
+      "summary_japanese": "アリル置換btp配位子1およびマンノース誘導体2を合成し、Eu(III)との自己集合を吸収・発光・CD滴定で解析した。両者は発光性[Eu·(btp)3]3+を形成したが、幾何・構造的制約によりカテナン形成には至らなかった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Europium-directed self-assembly of allyl bis(triazolyl)pyridine (btp) ligands"
+    },
     "10.1039/d6dt02260j": {
       "doi": "10.1039/d6dt02260j",
       "posted_at": "2026-11-28T23:41:30+00:00",
@@ -30540,6 +30591,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Positional Isomerism and Halogen Substitution Control Coordination Geometry and Chiroptical Properties in Chiral Cu(II) Hybrid Halides"
+    },
+    "10.26434/chemrxiv.15013346/v1": {
+      "doi": "10.26434/chemrxiv.15013346/v1",
+      "posted_at": "2026-12-06T00:06:08+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796515567.984729",
+      "summary_character_count": 125,
+      "summary_japanese": "Coumarin・benzothiazole系自己蛍光 supra-amphiphilesを設計し、蛍光分光・偏光・顕微鏡とNMR等を組み合わせて凝集経路を解析した。濃度依存的なoblique J-type凝集を含む準安定中間体を同定・特性評価した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways†"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
