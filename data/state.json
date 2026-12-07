@@ -31,7 +31,7 @@
     "2026-12-04": 10,
     "2026-12-05": 15,
     "2026-12-06": 25,
-    "2026-12-07": 15
+    "2026-12-07": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1802,6 +1802,19 @@
       "summary_used_fallback": false,
       "title": "Axially Chiral Sulfonic Acids for Atroposelective Synthesis of C-N Axially Chiral 1,2-Diarylbenzimidazoles"
     },
+    "10.1002/adsc.70935": {
+      "doi": "10.1002/adsc.70935",
+      "posted_at": "2026-12-07T06:11:52+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796623912.150359",
+      "summary_character_count": 99,
+      "summary_japanese": "キラルoxaziridineの効率的なエナンチオ富化体調製を目指し、触媒的不斉合成法と速度論的分割法を体系的に概観し、各変換の機構的基盤、触媒系の長所・限界・今後の機会を比較検討するレビューである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asymmetric Synthesis of Chiral Oxaziridines"
+    },
     "10.1002/advs.202522741": {
       "doi": "10.1002/advs.202522741",
       "posted_at": "2026-07-29T03:03:47+00:00",
@@ -2165,6 +2178,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "CLC-Templated Asymmetric Electropolymerization Enables Helical Polymers with Chirality-Stamped Imprinting for Circularly Polarized Electroluminescence"
+    },
+    "10.1002/advs.79067": {
+      "doi": "10.1002/advs.79067",
+      "posted_at": "2026-12-07T06:11:41+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796623901.051839",
+      "summary_character_count": 120,
+      "summary_japanese": "水素結合能の異なるchain extenderで階層的水素結合網を構築したpolyurethane elastomerは、46.52 MPaの引張強度と202.01 kJ m−2の破壊エネルギー、40°Cで93.8%の自己修復効率を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Tough, Self-Healing, and Processable Polyurethane Elastomers Based on Hierarchical Hydrogen Self-Assembly"
     },
     "10.1002/aenm.71428": {
       "doi": "10.1002/aenm.71428",
@@ -24184,6 +24210,19 @@
       "summary_used_fallback": false,
       "title": "Chiral boronate ester cages from binaphthol and spirobisindane tetraols: insights into chiral self-sorting"
     },
+    "10.1039/d6qo01457g": {
+      "doi": "10.1039/d6qo01457g",
+      "posted_at": "2026-12-07T06:11:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796623908.070719",
+      "summary_character_count": 85,
+      "summary_japanese": "ゲルマニウム由来の特異な物理化学的性質を有するキラル有機ゲルマニウム化合物について、医薬化学、材料科学、有機合成への応用可能性を背景に、不斉触媒合成の研究進展を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Research Progress on Catalytic Asymmetric Synthesis of Chiral Organogermanium Compounds"
+    },
     "10.1039/d6qo01630h": {
       "doi": "10.1039/d6qo01630h",
       "posted_at": "2026-12-04T22:19:37+00:00",
@@ -25236,6 +25275,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "VibeTube: a code for accurate extraction of CNTs’ chirality from TEM images"
+    },
+    "10.1080/14686996.2026.2762642": {
+      "doi": "10.1080/14686996.2026.2762642",
+      "posted_at": "2026-12-07T06:11:55+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796623915.821669",
+      "summary_character_count": 125,
+      "summary_japanese": "altermagnet α-Fe2O3で、磁場とDzyaloshinskii-Moriya相互作用由来の弱強磁性モーメントに垂直な[111]入射X線XMCDを測定し、吸収強度の約10%に達する信号とH∥[11ˉ0]・200 mTでのほぼ消失を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Unconventional magnetic field response of X-ray magnetic circular dichroism in α-Fe 2 O 3"
     },
     "10.1080/17415993.2026.2722417": {
       "doi": "10.1080/17415993.2026.2722417",
@@ -31072,6 +31124,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Spontaneous Symmetry Breaking and Chiral Self-Sorting in Achiral Anthracene Derivatives for Tailored Linear and Nonlinear Chiroptics"
+    },
+    "10.31635/ccschem.026.202608646": {
+      "doi": "10.31635/ccschem.026.202608646",
+      "posted_at": "2026-12-07T06:11:44+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796623904.857299",
+      "summary_character_count": 115,
+      "summary_japanese": "CB[8]とPMPBrの逐次的2:2包接により2PMPBr@2CB[8]を形成し、ΔESTを0.16 eVへ低減して667 nmの赤色TADFを実現した。リソソーム標的化能と遅延発光により生細胞の時間分解イメージングも可能とした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Cucurbit[8]uril-Mediated Two-Step Assembly Enables Red Thermally Activated Delayed Fluorescence"
     },
     "10.31635/ccschem.026.202608706": {
       "doi": "10.31635/ccschem.026.202608706",
