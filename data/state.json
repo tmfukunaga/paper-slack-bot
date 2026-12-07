@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-05": 24,
     "2026-11-06": 21,
     "2026-11-07": 35,
     "2026-11-08": 24,
@@ -32,7 +31,7 @@
     "2026-12-04": 10,
     "2026-12-05": 15,
     "2026-12-06": 25,
-    "2026-12-07": 10
+    "2026-12-07": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -3733,6 +3732,19 @@
       "summary_used_fallback": false,
       "title": "An X-Shaped Chiral Non-Fullerene n-Type Semiconductor: Application in Perovskite Solar Cells and Chirality-Induced Spin Selectivity"
     },
+    "10.1002/ange.9305962": {
+      "doi": "10.1002/ange.9305962",
+      "posted_at": "2026-12-07T00:14:37+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796602477.423659",
+      "summary_character_count": 127,
+      "summary_japanese": "furan系10-boracorroleとoxadiborepin縮環体を合成し、中性状態の大域的芳香族性をNICS・ACID計算と実験で支持した。両者は35–46%の赤色～近赤外蛍光を示し、B–O–B架橋はLUMOを安定化して吸収・発光を長波長化した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Globally Aromatic 10-Boratetraoxacorroles: Boron-Doped Macrocyclic Chromophores With Intense Red-to-Near-Infrared Emission"
+    },
     "10.1002/ange.9332776": {
       "doi": "10.1002/ange.9332776",
       "posted_at": "2026-08-29T01:46:13+00:00",
@@ -3914,6 +3926,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Geometry-Directed Engineering of Heteroleptic Zirconium Coordination Cages for Selective Benzene Capture"
+    },
+    "10.1002/anie-26-23254": {
+      "doi": "10.1002/anie-26-23254",
+      "posted_at": "2026-12-07T00:14:48+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796602488.215299",
+      "summary_character_count": 95,
+      "summary_japanese": "両親媒性DMQA+誘導体は自己集合によりAICSを示し、DMQA•およびDMQA•2+に対応する電荷分離種をミリ秒間持続させた。これにより細胞内酸化活性と単量体より高い光線力学活性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Aggregation-Induced Charge Separation in a Redox-Active Carbenium Dye Enhances Photodynamic Activity"
     },
     "10.1002/anie-26-24876": {
       "doi": "10.1002/anie-26-24876",
@@ -8152,6 +8177,19 @@
       "summary_used_fallback": false,
       "title": "A Cage-Type 12-Dentate Macrocyclic Platform for Systematic Investigation of Magnetic Anisotropy Across Isostructural Lanthanide Complexes"
     },
+    "10.1002/chem.71972": {
+      "doi": "10.1002/chem.71972",
+      "posted_at": "2026-12-07T00:14:41+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796602481.352449",
+      "summary_character_count": 135,
+      "summary_japanese": "phenanthroline-copper(I) iodide錯体を用いる分子内Sonogashira型環化で、pyreneまたはNDIを含むABB型およびABC型[3]catenaneを合成した。ABC型ではpyreneとNDI間の相互作用を観測し、光物性を評価した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis and Photophysical Properties of [3]Catenanes Composed of Two or Three Different Rings: Proximity Effect of the Chromophores"
+    },
     "10.1002/chem.71981": {
       "doi": "10.1002/chem.71981",
       "posted_at": "2026-12-06T00:06:00+00:00",
@@ -11219,6 +11257,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Thermodynamic characterization of chirality effects in dipalmitoylphosphatidylcholine bilayers"
+    },
+    "10.1016/j.carpta.2026.101303": {
+      "doi": "10.1016/j.carpta.2026.101303",
+      "posted_at": "2026-12-07T00:14:44+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796602484.645409",
+      "summary_character_count": 116,
+      "summary_japanese": "chiral cellulose nanocrystalsをPAA水素結合IPNに埋め込んだフォトニックフィルムを作製し、エタノール0～40%でphotonic bandgapが160 nm赤方移動し、20分以内に完全可逆応答した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Portable Colorimetric Sensor Based on Alcohol-Responsive Chiral Cellulose Nanocrystals Intertwined with a Hydrogen-Bonded Polymeric Network"
     },
     "10.1016/j.ccr.2026.218492": {
       "doi": "10.1016/j.ccr.2026.218492",
@@ -23859,6 +23910,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Photosensitive silicon-based optically switchable terahertz metasurface: linear and circular dichroism control and near- and far-field four-channel multiplexing"
+    },
+    "10.1039/d6cp03802f": {
+      "doi": "10.1039/d6cp03802f",
+      "posted_at": "2026-12-07T00:14:52+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796602492.049999",
+      "summary_character_count": 108,
+      "summary_japanese": "BICに基づく全誘電体キラルメタサーフェスを設計し、対称性破れと斜入射によるキラリティーを解析した。超高Q値とほぼ1の円二色性、ほぼ完全な円偏光変換を示し、屈折率感度337.4 nm RIU−1の線形赤方偏移を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "All-dielectric chiral metasurface based on bound states in the continuum for polarization conversion and sensing"
     },
     "10.1039/d6dt01942k": {
       "doi": "10.1039/d6dt01942k",
