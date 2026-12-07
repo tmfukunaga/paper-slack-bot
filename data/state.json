@@ -31,7 +31,8 @@
     "2026-12-04": 10,
     "2026-12-05": 15,
     "2026-12-06": 25,
-    "2026-12-07": 20
+    "2026-12-07": 20,
+    "2026-12-08": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -8762,6 +8763,19 @@
       "summary_used_fallback": true,
       "title": "Clip-Span Control Enables Topology-Selective Self-Assembly of Half-Sandwich Rhodium Linear [3]Catenanes and Borromean Rings"
     },
+    "10.1002/cjoc.70880": {
+      "doi": "10.1002/cjoc.70880",
+      "posted_at": "2026-12-07T22:29:35+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796682575.172439",
+      "summary_character_count": 129,
+      "summary_japanese": "剛直な共有結合固定型macrocycleにアルキル鎖とamide基を導入したTPE-MCは、広い温度域でhexagonal columnar液晶相を示し、filmで蛍光量子収率が7.5%から13.6%へ増加して可逆的発光と蛍光patterningを実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Shape-Persistent Covalent Macrocycle Affords Robust Columnar Liquid Crystals with AIE -Active and Processable Luminescence †"
+    },
     "10.1002/cphc.70451": {
       "doi": "10.1002/cphc.70451",
       "posted_at": "2026-07-21T21:03:34+00:00",
@@ -16469,6 +16483,19 @@
       "summary_used_fallback": false,
       "title": "“Fluorine Effect”-Promoted Cu-Catalyzed Asymmetric Radical Cyanofluoroalkylation of Fluoroalkenes to Access Chiral Quaternary α-Fluorinated Nitriles"
     },
+    "10.1021/acs.orglett.6c04757": {
+      "doi": "10.1021/acs.orglett.6c04757",
+      "posted_at": "2026-12-07T22:29:24+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796682564.501709",
+      "summary_character_count": 369,
+      "summary_japanese": "Chiral ammonium-hypoiodite catalysis with aqueous H2O2 enabled enantioselective oxidative dearomatization of arenols tethered to α-alkoxycarbonyl ketoximes through intramolecular oxime O-cyclization. The reaction afforded spirodihydro-1,2-oxazines in high yields and up to 97% ee, forming a six-membered oxime-ether ring and a stereogenic spiro center in one operation.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Chiral Ammonium Hypoiodite-Catalyzed Enantioselective Oxidative Dearomatization to Spirodihydro-1,2-oxazines"
+    },
     "10.1021/acsabm.6c00819": {
       "doi": "10.1021/acsabm.6c00819",
       "posted_at": "2026-08-15T19:01:46+00:00",
@@ -17716,6 +17743,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Tunable CPL Inversion Driven by Transition Dipole Moment Engineering of Achiral Dichroic Pyrenes in Cholesteric Liquid Crystals"
+    },
+    "10.1021/acsmacrolett.6c00524": {
+      "doi": "10.1021/acsmacrolett.6c00524",
+      "posted_at": "2026-12-07T22:29:14+00:00",
+      "score": 44,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796682554.164329",
+      "summary_character_count": 114,
+      "summary_japanese": "PSとPLLAの腕数・配置を変えたmiktoarm star polymerを設計し、複数PLLA腕はH*相を低PLLA分率へ移行させC相領域を縮小した。界面でのキラル腕の混雑が分子間相互作用を増幅し、らせん化障壁を低下させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Topology-Enhanced Chirality Transfer in Chiral Block Copolymer Self-Assembly"
     },
     "10.1021/acsmacrolett.6c00529": {
       "doi": "10.1021/acsmacrolett.6c00529",
@@ -23052,6 +23092,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Quantitative prediction model of FB-113-driven self-assembly nanopesticides"
+    },
+    "10.1038/s41467-026-79781-2": {
+      "doi": "10.1038/s41467-026-79781-2",
+      "posted_at": "2026-12-07T22:29:18+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796682558.215099",
+      "summary_character_count": 129,
+      "summary_japanese": "キラル補助基を末端に持つ段階的transamidation駆動分子ポンプで、非対称macrocycleの配向を制御し、分離可能なMPC [2]rotaxaneを合成した。共通中間体を用い、再装荷または薬物・nucleotide等を含むアミン断片で多様化した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes"
     },
     "10.1038/s41467-026-79844-4": {
       "doi": "10.1038/s41467-026-79844-4",
@@ -30955,6 +31008,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Sensitivity of Modern Subgraph Isomorphism Algorithms to Chemical Constraints: A Benchmark Study"
+    },
+    "10.26434/chemrxiv.15013290/v1": {
+      "doi": "10.26434/chemrxiv.15013290/v1",
+      "posted_at": "2026-12-07T22:29:30+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796682570.701099",
+      "summary_character_count": 120,
+      "summary_japanese": "Curcuma phaeocaulis由来phaeocauline HをGIAO NMR計算、NOE距離、TD-DFT ECDで再検討し、bicyclo[4.3.1]decanone骨格を支持して絶対配置を(4R,5S,10S)へ改訂した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Phaeocauline H revisited: computational NMR, NOE geometry and ECD support the bicyclo[4.3.1]decanone constitution and revise the configuration from (4R,5R,10S ) to (4R,5S,10S ); the carbon skeleton has precedent"
     },
     "10.26434/chemrxiv.15013346/v1": {
       "doi": "10.26434/chemrxiv.15013346/v1",
