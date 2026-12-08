@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-06": 21,
     "2026-11-07": 35,
     "2026-11-08": 24,
     "2026-11-09": 11,
@@ -32,7 +31,7 @@
     "2026-12-05": 15,
     "2026-12-06": 25,
     "2026-12-07": 20,
-    "2026-12-08": 5
+    "2026-12-08": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -14241,6 +14240,19 @@
       "summary_used_fallback": false,
       "title": "Naphthalimide-Naphthalene Diimide Dyads with a Hydrazinyl Linker: Amphoteric Multi-state Redox, Radical Ions, Self-assembly, and Intramolecular Carbonyl-Carbonyl Non-covalent Contacts"
     },
+    "10.1021/acs.joc.6c02058": {
+      "doi": "10.1021/acs.joc.6c02058",
+      "posted_at": "2026-12-08T09:48:34+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796723314.172819",
+      "summary_character_count": 135,
+      "summary_japanese": "β置換β,γ-不飽和pyrazoleamideとisatin由来α-ketoesterの有機触媒反応でキラルδ-lactone含有3-alkylidene oxindoleを合成し、NaBH4促進タンデム反応で3つの四置換不斉中心をもつspirooxindoleを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective Synthesis of Chiral α,β-Unsaturated δ-Lactones with a 3-Alkylidene Oxindole Motif and Further Transformation to Spirooxindoles Bearing a 2-Oxabicyclo[3.2.1]octane Scaffold"
+    },
     "10.1021/acs.joc.6c02112": {
       "doi": "10.1021/acs.joc.6c02112",
       "posted_at": "2026-11-12T21:43:21+00:00",
@@ -23093,6 +23105,19 @@
       "summary_used_fallback": false,
       "title": "Quantitative prediction model of FB-113-driven self-assembly nanopesticides"
     },
+    "10.1038/s41467-026-79759-0": {
+      "doi": "10.1038/s41467-026-79759-0",
+      "posted_at": "2026-12-08T09:48:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796723320.551359",
+      "summary_character_count": 113,
+      "summary_japanese": "Sr 2 IrO 4を円偏光mid-IRとnear-IRで励起し、0.5 THzコヒーレントマグノンを観測した。below-gap励起はone-photon-two-magnon結合と整合し、生成効率が少なくとも2桁高かった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nonresonant nonlinear magnonics in an antiferromagnet"
+    },
     "10.1038/s41467-026-79781-2": {
       "doi": "10.1038/s41467-026-79781-2",
       "posted_at": "2026-12-07T22:29:18+00:00",
@@ -23456,6 +23481,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Tunable chiral anomaly in electron magnetotransport in the Weyl semimetallic Pb$$_{1-x}$$Sn$$_{x}$$Te:Cr alloy"
+    },
+    "10.1038/s41598-026-81696-3": {
+      "doi": "10.1038/s41598-026-81696-3",
+      "posted_at": "2026-12-08T09:48:44+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796723324.532379",
+      "summary_character_count": 117,
+      "summary_japanese": "ポテンシャルエネルギー法とslice theoryで貫通・非貫通き裂を含むはすば歯車のTVMSモデルを構築し、FEMで検証した。き裂深さの増加がTVMS低下とLSTE増大に最も強く影響し、周波数域特徴は初期剛性低下の検出に有効だった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Impact of penetrating and non-penetrating cracks on TVMS and dynamic response of helical gears"
     },
     "10.1038/s41929-026-01643-3": {
       "doi": "10.1038/s41929-026-01643-3",
@@ -27525,6 +27563,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral metal/covalent-organic frameworks for enantiomer recognition: mechanistic insights, multi-scenario applications and device integration"
+    },
+    "10.15302/frontphys.2027.056201": {
+      "doi": "10.15302/frontphys.2027.056201",
+      "posted_at": "2026-12-08T09:48:54+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796723334.565849",
+      "summary_character_count": 111,
+      "summary_japanese": "light-cone QCD sum rulesで核子のchiral-odd form factorsをu・d別に算出し、テンソルモーメントを導出した。d成分のETとH~Tはchiral limitで等しく逆符号となった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Flavour decomposition of the chiral-odd form factors of the nucleon"
     },
     "10.15495/epub_ubt_00009527": {
       "doi": "10.15495/epub_ubt_00009527",
@@ -31918,6 +31969,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Site-Selective Coordination Controls Chirality Transfer in an Atomically Precise Au8 Cluster"
+    },
+    "10.3390/jcs10120659": {
+      "doi": "10.3390/jcs10120659",
+      "posted_at": "2026-12-08T09:48:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796723328.879879",
+      "summary_character_count": 116,
+      "summary_japanese": "らせんコイル潜熱蓄熱系で、純パラフィン実験により検証した3次元数値モデルを用い、0.5～6 wt% CuO添加PWの充放熱特性を評価した。CuOは熱伝導率と融解・凝固速度を高め、6 wt%で充熱時の昇温と放熱時の降温が最速となった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermal Performance Enhancement of a Helical-Coil Latent Heat Storage System Using CuO-Enhanced Paraffin: Experimental and Numerical Analysis"
     },
     "10.3390/jfb17100494": {
       "doi": "10.3390/jfb17100494",
