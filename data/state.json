@@ -31,7 +31,8 @@
     "2026-12-05": 15,
     "2026-12-06": 25,
     "2026-12-07": 20,
-    "2026-12-08": 10
+    "2026-12-08": 10,
+    "2026-12-09": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1697,6 +1698,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chemically Gated Multilevel Photonic Encryption Enabled by Multicolor Separation in Crosslink-Density-Programmed Chiral Photonic Elastomers"
+    },
+    "10.1002/adom.72149": {
+      "doi": "10.1002/adom.72149",
+      "posted_at": "2026-12-08T23:05:59+00:00",
+      "score": 44,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796771159.940609",
+      "summary_character_count": 133,
+      "summary_japanese": "phenylalanine由来側鎖を持つthiophene-azobenzene交互共重合体は、水中で蛍光性らせん繊維を形成し、E→Z異性化で秩序と伝導性を失った。Agナノ粒子とのin situ複合化は、光スイッチングを保ちつつキラリティ増幅と電荷輸送向上を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular Helical Ordering Controls Plasmon-Enhanced Chiral Optoelectronics in Photoresponsive Thiophene-Azobenzene Copolymers"
     },
     "10.1002/adom.72155": {
       "doi": "10.1002/adom.72155",
@@ -12889,6 +12903,19 @@
       "summary_used_fallback": false,
       "title": "A Fluorinated Cyclorhodium Probe Enables Separation-Free 19F NMR Enantiodifferentiation of Chiral Amines and Nitriles"
     },
+    "10.1021/acs.analchem.6c04272": {
+      "doi": "10.1021/acs.analchem.6c04272",
+      "posted_at": "2026-12-08T23:06:20+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796771180.316709",
+      "summary_character_count": 100,
+      "summary_japanese": "Zn配位超分子xerogel C8PhZnを自己集合で構築し、キラルポケットを固定化した。SERSではグルコースがL選択性を示し、他の分析物では集合化により立体選択応答が分析物依存的に変化・反転した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Assembly-Locked Chiral Pockets in Zn-Coordinated Supramolecular Xerogels Enable Enantioselective SERS Discrimination"
+    },
     "10.1021/acs.analchem.6c04475": {
       "doi": "10.1021/acs.analchem.6c04475",
       "posted_at": "2026-10-11T12:07:02+00:00",
@@ -23144,6 +23171,19 @@
       "summary_used_fallback": false,
       "title": "A pillar[5]arene-based unidirectional rotary molecular motor"
     },
+    "10.1038/s41467-026-79901-y": {
+      "doi": "10.1038/s41467-026-79901-y",
+      "posted_at": "2026-12-08T23:06:10+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796771170.158249",
+      "summary_character_count": 130,
+      "summary_japanese": "再利用可能なキラルketone templateを用い、光触媒的vinyl radical HATとvinyl migrationにより、silyl α-C(sp3)-H結合を高エナンチオ選択的にvinyl化して(E)-allyl silanolsへ変換した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective radical vinylation of silyl α-C(sp3)-H bonds enabled by a recyclable chiral ketone template"
+    },
     "10.1038/s41467-026-79915-6": {
       "doi": "10.1038/s41467-026-79915-6",
       "posted_at": "2026-12-06T23:55:08+00:00",
@@ -23156,6 +23196,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents"
+    },
+    "10.1038/s41467-026-80096-5": {
+      "doi": "10.1038/s41467-026-80096-5",
+      "posted_at": "2026-12-08T23:06:16+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796771176.254489",
+      "summary_character_count": 382,
+      "summary_japanese": "A plasmonic nanoantenna metasurface on an x-cut lithium niobate thin film was designed using orthogonal guided-mode resonances and anisotropic χ(2) response. Rotating a linearly polarized pump continuously tuned second-harmonic chirality, with the Stokes parameter S3 varying experimentally from 0.920 to −0.815 while retaining resonantly enhanced, relatively balanced SH intensity.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Continuous control of second-harmonic chirality through lithium niobate nonlocal metasurface"
     },
     "10.1038/s41467-026-80212-5": {
       "doi": "10.1038/s41467-026-80212-5",
@@ -26042,6 +26095,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Magnetic-proximity effect for molecular chiroptical modulation"
+    },
+    "10.1093/nsr/nwag756": {
+      "doi": "10.1093/nsr/nwag756",
+      "posted_at": "2026-12-08T23:06:04+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796771164.237839",
+      "summary_character_count": 114,
+      "summary_japanese": "UCNP増感PeQD発光層とN*LCフォトニック層から成る二層複合体を設計し、RETでアップコンバージョン発光を増強した。PBGと発光ピークの精密配置により、980 nm励起で全色UC-CPLと最大glum 1.86を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "NIR-triggered full-color upconversion circularly polarized luminescence in perovskite photonic bilayers"
     },
     "10.1093/pnasnexus/pgag248": {
       "doi": "10.1093/pnasnexus/pgag248",
