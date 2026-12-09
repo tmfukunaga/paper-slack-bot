@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-07": 35,
     "2026-11-08": 24,
     "2026-11-09": 11,
     "2026-11-10": 9,
@@ -32,7 +31,7 @@
     "2026-12-06": 25,
     "2026-12-07": 20,
     "2026-12-08": 10,
-    "2026-12-09": 5
+    "2026-12-09": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7358,6 +7357,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
+    },
+    "10.1002/anie.anie-26-25545": {
+      "doi": "10.1002/anie.anie-26-25545",
+      "posted_at": "2026-12-09T09:37:26+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796809046.851049",
+      "summary_character_count": 94,
+      "summary_japanese": "Regensburg大学の無機化学教授Henri Brunnerの逝去を悼み、キラル有機金属化合物合成と不斉遷移金属触媒の先駆者としての業績、研究者への影響、博士課程学生の育成を紹介する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Henri Brunner (1935-2026): A Luminary of Chirality in Organometallic Chemistry and Catalysis"
     },
     "10.1002/anse.70138": {
       "doi": "10.1002/anse.70138",
@@ -17107,6 +17119,19 @@
       "summary_used_fallback": false,
       "title": "Chirality-Dependent Cytotoxicity in Chiral Silver Indium Sulfide Quantum Dots"
     },
+    "10.1021/acsanm.6c05317": {
+      "doi": "10.1021/acsanm.6c05317",
+      "posted_at": "2026-12-09T09:37:32+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796809052.319419",
+      "summary_character_count": 113,
+      "summary_japanese": "l-およびd-cysteineをキラル前駆体とする1時間の水熱合成でキラル硫黄量子ドットを作製し、cysteine修飾により発光量子収率を最大約25倍向上させ、375 nm励起下で最大約±0.01の鏡像CPL異方性因子を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Green Chiral Sulfur Quantum Dots as Nanoscale Chiral Sources with High Dissymmetry in Luminescence"
+    },
     "10.1021/acsaom.6c00406": {
       "doi": "10.1021/acsaom.6c00406",
       "posted_at": "2026-09-17T16:14:22+00:00",
@@ -26369,6 +26394,19 @@
       "summary_used_fallback": false,
       "title": "Topological surface states in a deformed chiral photonic crystal"
     },
+    "10.1117/1.jnp.20.046002": {
+      "doi": "10.1117/1.jnp.20.046002",
+      "posted_at": "2026-12-09T09:37:38+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796809058.871039",
+      "summary_character_count": 135,
+      "summary_japanese": "回転角を調整できる同心split-ring resonator製サンドイッチ型平面キラルmetasurfaceを設計し、近赤外域の強い光学活性を示した。線形重ね合わせ法によりキラル信号を解析し、各リングの回転角、特に一部の角度がCD強度を強く制御することを明らかにした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamic tunability of circular dichroism in concentric split-ring resonator metasurfaces via external field coupling"
+    },
     "10.1126/sciadv.aeb0500": {
       "doi": "10.1126/sciadv.aeb0500",
       "posted_at": "2026-08-07T03:04:27+00:00",
@@ -27214,6 +27252,19 @@
       "summary_used_fallback": false,
       "title": "A retrospective comparison of two-dose and three-dose melarsomine, with doxycycline and a macrocyclic lactone, in 1246 shelter dogs"
     },
+    "10.1186/s13321-026-01348-6": {
+      "doi": "10.1186/s13321-026-01348-6",
+      "posted_at": "2026-12-09T09:37:42+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796809062.369629",
+      "summary_character_count": 123,
+      "summary_japanese": "分子・ナノ粒子のキラル光学データを保存・可視化・比較・解析する公開WebデータベースChiralDBを開発した。構造・分光データの登録と吸収・ECDスペクトル比較、Hausdorff Chirality Measureなどの自動算出を可能にする。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "ChiralDB: a working database for the storage, analysis, and comparison of chiroptical properties of molecules and nanoparticles"
+    },
     "10.1209/0295-5075/ae9008": {
       "doi": "10.1209/0295-5075/ae9008",
       "posted_at": "2026-07-26T03:03:04+00:00",
@@ -27369,6 +27420,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Optical Angular Momentum Oscillation in Effective Magnetic Field Modulated by Polarization Helicity"
+    },
+    "10.1364/oe.619863": {
+      "doi": "10.1364/oe.619863",
+      "posted_at": "2026-12-09T09:37:21+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796809041.014419",
+      "summary_character_count": 97,
+      "summary_japanese": "異方性・キラリティ・磁気光学応答を扱うkz基盤散乱行列法を開発し、Ce:YIG/SiO2多層膜でキラリティは直線偏光変換、Ce:YIGのgyrotropyは円偏光の透過差を主に支配すると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Layer-resolved electromagnetic modeling for controlling polarization in chiral and magneto-optical bianisotropic multilayers"
     },
     "10.1364/oe.621383": {
       "doi": "10.1364/oe.621383",
