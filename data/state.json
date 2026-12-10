@@ -32,7 +32,7 @@
     "2026-12-08": 10,
     "2026-12-09": 10,
     "2026-12-10": 10,
-    "2026-12-11": 5
+    "2026-12-11": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1738,6 +1738,32 @@
       "summary_used_fallback": false,
       "title": "Pathway-Controlled Supramolecular Assemblies Enable Coupled Chirality Emergence and Singlet-Triplet Emission Switching"
     },
+    "10.1002/adom.72165": {
+      "doi": "10.1002/adom.72165",
+      "posted_at": "2026-12-10T18:12:07+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796926327.261159",
+      "summary_character_count": 114,
+      "summary_japanese": "キラルTADF小分子PXZ-BPと高分子pPXZ-BPを設計し、凝縮状態CPLを比較した。pPXZ-BPは溶液でほぼ無発光性だが、非晶質膜で|gPL|=3.3×10−3を示し、CP-OLEDでも|gEL|が10−3程度に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Activating Circularly Polarized Luminescence of Chiral TADF Polymers in Condensed States for CP-OLEDs"
+    },
+    "10.1002/adom.72173": {
+      "doi": "10.1002/adom.72173",
+      "posted_at": "2026-12-10T18:12:11+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796926331.588399",
+      "summary_character_count": 96,
+      "summary_japanese": "超分子CPL材料を対象に、キラリティーの符号化・励起状態発現・刺激応答制御を軸として、FRETやAIE等がCPL出力を規定する機構と、高g_lum・高QY・適応性を統合する設計指針を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Adaptive Circularly Polarized Luminescent Materials Through Supramolecular Assemblies: Chirality Encoding, Excited-State Expression, and Stimuli-Responsive Regulation"
+    },
     "10.1002/adpr.70306": {
       "doi": "10.1002/adpr.70306",
       "posted_at": "2026-11-26T20:55:09+00:00",
@@ -2335,6 +2361,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
+    },
+    "10.1002/ange-26-25840": {
+      "doi": "10.1002/ange-26-25840",
+      "posted_at": "2026-12-10T18:11:55+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796926314.946929",
+      "summary_character_count": 330,
+      "summary_japanese": "A dynamic kinetic resolution under cooperative CPA/Bi(OTf)3 catalysis enabled asymmetric 1,8-addition of indole-based prochiral helicenes to in situ generated para-quinone methides. The method afforded five-membered heterohelicenes bearing both helical and axial allene chirality in high yields and excellent enantioselectivities.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Cooperative Catalysis-Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality"
     },
     "10.1002/ange.1030078": {
       "doi": "10.1002/ange.1030078",
@@ -3635,6 +3674,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Circularly Polarized Light Amplifies Spin Polarization for Efficient Photoredox Chemistry in a Chiral Magnetic Catalyst"
+    },
+    "10.1002/ange.8468333": {
+      "doi": "10.1002/ange.8468333",
+      "posted_at": "2026-12-10T18:12:15+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796926335.800009",
+      "summary_character_count": 99,
+      "summary_japanese": "R/S-PTZと蛍光受容体をPVAに導入し、PRETとキラリティー移動を協奏させたNIR-CPA膜を構築した。Cy5膜は寿命15.0 ms、|g_lum|=0.004の遅延NIR円偏光発光を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Near-Infrared Circularly Polarized Afterglow Enabled by Synergistic Energy and Chirality Transfer"
     },
     "10.1002/ange.8483841": {
       "doi": "10.1002/ange.8483841",
@@ -24587,6 +24639,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral bone repair materials"
+    },
+    "10.1039/d6ra09599b": {
+      "doi": "10.1039/d6ra09599b",
+      "posted_at": "2026-12-10T18:12:03+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796926323.022989",
+      "summary_character_count": 111,
+      "summary_japanese": "ESIPT活性bis-salicylaldimineとcholesterolからなる中心対称A-B-A型キラルトリマーを設計・合成し、広い温度域でTGBC*相を実現した。TGBC*相は二重ESIPT発光とCD応答を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "ESIPT fluorescence and chiroptical response in a hierarchical twist grain boundary frustrated phase of centrosymmetric chiral trimers"
     },
     "10.1039/d6ra09750b": {
       "doi": "10.1039/d6ra09750b",
