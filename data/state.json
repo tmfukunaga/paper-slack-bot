@@ -31,7 +31,8 @@
     "2026-12-07": 20,
     "2026-12-08": 10,
     "2026-12-09": 10,
-    "2026-12-10": 10
+    "2026-12-10": 10,
+    "2026-12-11": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -683,6 +684,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Intercalation-Induced Chiral Magnetic Domains in a van der Waals Ferromagnet"
+    },
+    "10.1002/adfm.80215": {
+      "doi": "10.1002/adfm.80215",
+      "posted_at": "2026-12-10T17:43:13+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796924593.806009",
+      "summary_character_count": 117,
+      "summary_japanese": "キラルSchiff-base biscarbazole CZZとTCNBからなるAIE活性CT共結晶は、分子間CT励起状態により639 nmの赤色発光・鏡像CPLを示し、(R,R)体では800–1000 nm励起の二光子蛍光も示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intermolecular Charge-Transfer-Mediated Red Circularly Polarized Luminescence and Two-Photon-Excited Fluorescence in Chiral AIE-Active Cocrystals"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -3992,6 +4006,19 @@
       "summary_used_fallback": false,
       "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
     },
+    "10.1002/anie-26-25840": {
+      "doi": "10.1002/anie-26-25840",
+      "posted_at": "2026-12-10T17:43:01+00:00",
+      "score": 45,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796924581.265109",
+      "summary_character_count": 135,
+      "summary_japanese": "CPA/Bi(OTf)3協働触媒下のDKRで、indole系prochiral heliceneとin situ生成para-quinone methideを不斉1,8付加させ、二重キラリティーをもつ五員環heteroheliceneを高収率・高エナンチオ選択的に得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Cooperative Catalysis-Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality"
+    },
     "10.1002/anie.1026671": {
       "doi": "10.1002/anie.1026671",
       "posted_at": "2026-08-12T15:31:24+00:00",
@@ -6785,6 +6812,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Circularly Polarized Light Amplifies Spin Polarization for Efficient Photoredox Chemistry in a Chiral Magnetic Catalyst"
+    },
+    "10.1002/anie.8468333": {
+      "doi": "10.1002/anie.8468333",
+      "posted_at": "2026-12-10T17:43:05+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796924585.653299",
+      "summary_character_count": 106,
+      "summary_japanese": "R/S-PTZと蛍光アクセプターをPVAへ導入し、PRETとキラリティー移動を協働させたNIR-CPAフィルムを構築した。Cy5含有膜は寿命15.0 ms、|glum|=0.004の遅延NIR円偏光発光を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Near-Infrared Circularly Polarized Afterglow Enabled by Synergistic Energy and Chirality Transfer"
     },
     "10.1002/anie.8483841": {
       "doi": "10.1002/anie.8483841",
@@ -13915,6 +13955,19 @@
       "summary_used_fallback": false,
       "title": "A Supramolecular Symmetry-Breaking Strategy for Enhanced Circularly Polarized Luminescence, High-Temperature Phase Transition, and Piezoelectric Response in Chiral Manganese(II) Halides"
     },
+    "10.1021/acs.inorgchem.6c05311": {
+      "doi": "10.1021/acs.inorgchem.6c05311",
+      "posted_at": "2026-12-10T17:43:09+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796924589.767239",
+      "summary_character_count": 114,
+      "summary_japanese": "グルタミン酸由来のH2(L/D-pyroGluBenz)から、鏡像関係の2D Cd(II) CMOFを合成した。単結晶X線解析で逆向きらせん構造を確認し、R/S-phenylethylamineに対する異なるキラル認識を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ligand-Directed Chirality Transfer in Enantiomeric Cd(II) Metal-Organic Frameworks: Synthesis, Structural Characterization, and Chiral Recognition"
+    },
     "10.1021/acs.jafc.6c03256": {
       "doi": "10.1021/acs.jafc.6c03256",
       "posted_at": "2026-07-17T21:11:29+00:00",
@@ -14902,6 +14955,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Enhanced Dual-Emissive Circularly Polarized Luminescence of Mn2+-Doped 2D Lead Halide Perovskite Nanosheets Via l -Cysteine Modification"
+    },
+    "10.1021/acs.jpclett.6c03050": {
+      "doi": "10.1021/acs.jpclett.6c03050",
+      "posted_at": "2026-12-10T17:43:20+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796924600.917719",
+      "summary_character_count": 109,
+      "summary_japanese": "cis-cisoid polyacetylene oligomersで、構造・熱運動・非断熱緩和・CPLを結ぶ原子論的枠組みを構築した。熱揺らぎでヘリシティーが低下しても、電子的掌性が保持され逆符号のCPLが持続した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "How Chirality Becomes Light: Mechanistic Pathway from Molecular Helicity to Circularly Polarized Luminescence"
     },
     "10.1021/acs.jpclett.6c03143": {
       "doi": "10.1021/acs.jpclett.6c03143",

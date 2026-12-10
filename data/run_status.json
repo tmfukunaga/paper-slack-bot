@@ -1,45 +1,19 @@
 {
-  "latest_slot": "2026-12-10T12:00:00+09:00",
+  "latest_slot": "2026-12-11T00:00:00+09:00",
   "latest_status": {
-    "eligible_count": 46,
-    "finished_at": "2026-12-10T03:02:20+00:00",
+    "eligible_count": 66,
+    "finished_at": "2026-12-10T17:43:22+00:00",
     "posted_count": 5,
     "reason": "posted",
     "return_code": 0,
     "run_cap": 5,
-    "scheduled_slot": "2026-12-10T12:00:00+09:00",
+    "scheduled_slot": "2026-12-11T00:00:00+09:00",
     "selected_count": 5,
-    "started_at": "2026-12-10T03:01:21+00:00",
+    "started_at": "2026-12-10T17:42:10+00:00",
     "status": "success",
     "summary_failure_count": 0
   },
   "slots": {
-    "2026-11-26T18:00:00+09:00": {
-      "eligible_count": 49,
-      "finished_at": "2026-11-26T11:53:57+00:00",
-      "posted_count": 5,
-      "reason": "posted",
-      "return_code": 0,
-      "run_cap": 5,
-      "scheduled_slot": "2026-11-26T18:00:00+09:00",
-      "selected_count": 5,
-      "started_at": "2026-11-26T11:52:43+00:00",
-      "status": "success",
-      "summary_failure_count": 0
-    },
-    "2026-11-27T00:00:00+09:00": {
-      "eligible_count": 46,
-      "finished_at": "2026-11-26T16:55:16+00:00",
-      "posted_count": 5,
-      "reason": "posted",
-      "return_code": 0,
-      "run_cap": 5,
-      "scheduled_slot": "2026-11-27T00:00:00+09:00",
-      "selected_count": 5,
-      "started_at": "2026-11-26T16:54:09+00:00",
-      "status": "success",
-      "summary_failure_count": 0
-    },
     "2026-11-27T03:00:00+09:00": {
       "eligible_count": 41,
       "finished_at": "2026-11-26T20:55:27+00:00",
@@ -583,6 +557,19 @@
       "scheduled_slot": "2026-12-10T12:00:00+09:00",
       "selected_count": 5,
       "started_at": "2026-12-10T03:01:21+00:00",
+      "status": "success",
+      "summary_failure_count": 0
+    },
+    "2026-12-11T00:00:00+09:00": {
+      "eligible_count": 66,
+      "finished_at": "2026-12-10T17:43:22+00:00",
+      "posted_count": 5,
+      "reason": "posted",
+      "return_code": 0,
+      "run_cap": 5,
+      "scheduled_slot": "2026-12-11T00:00:00+09:00",
+      "selected_count": 5,
+      "started_at": "2026-12-10T17:42:10+00:00",
       "status": "success",
       "summary_failure_count": 0
     }
