@@ -31,7 +31,7 @@
     "2026-12-07": 20,
     "2026-12-08": 10,
     "2026-12-09": 10,
-    "2026-12-10": 5
+    "2026-12-10": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -8229,6 +8229,19 @@
       "summary_used_fallback": false,
       "title": "A Cage-Type 12-Dentate Macrocyclic Platform for Systematic Investigation of Magnetic Anisotropy Across Isostructural Lanthanide Complexes"
     },
+    "10.1002/chem.71969": {
+      "doi": "10.1002/chem.71969",
+      "posted_at": "2026-12-10T03:02:06+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796871726.600209",
+      "summary_character_count": 105,
+      "summary_japanese": "R-Pt種を核にS-Ptmonoを緩徐添加するヘテロシード超分子重合により、二次核生成と表面限定成長を誘起し、逆キラル単量体から成る二層らせん繊維を構築した。SEM・AFMで異なる高さとピッチの領域を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Hetero-Seeded Supramolecular Polymerization Enables Double-Layered Helical Fibers From Enantiomeric Platinum(II) Complexes"
+    },
     "10.1002/chem.71972": {
       "doi": "10.1002/chem.71972",
       "posted_at": "2026-12-07T00:14:41+00:00",
@@ -8254,6 +8267,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Pd/PC-Phos-Catalyzed Enantioselective Intramolecular C-H Arylation for the Construction of Framework-Chiral Fused Azepines"
+    },
+    "10.1002/chem.71985": {
+      "doi": "10.1002/chem.71985",
+      "posted_at": "2026-12-10T03:02:02+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796871722.271979",
+      "summary_character_count": 127,
+      "summary_japanese": "共通骨格のPDI hexamerでキラル補助基を変え、溶媒応答を比較した。naphthyl体は電子豊富・電子不足芳香族溶媒で逆符号のCotton effectを示し、X線解析は補助基配向とM/P propeller helicityの対応を明らかにした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Structural Origin of Solvent-Responsive Propeller Chirality in PDI Hexamers"
     },
     "10.1002/chir.70122": {
       "doi": "10.1002/chir.70122",
@@ -21285,6 +21311,19 @@
       "summary_used_fallback": false,
       "title": "Supramolecular Hexaphyrin Cage: Cooperative Guest Binding and Reversible Aromaticity Switching by Proton-Coupled Electron Transfer"
     },
+    "10.1021/jacs.6c21739": {
+      "doi": "10.1021/jacs.6c21739",
+      "posted_at": "2026-12-10T03:02:10+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796871730.901849",
+      "summary_character_count": 115,
+      "summary_japanese": "Pd系正方晶プリズムナノケージの構成要素を選択的にフッ素化し、NMR、HRMS、分子動力学で空孔サイズを制御した。フッ素化部位に応じてC60、CPP類の包接選択性やZn···N協調結合による三元マトリョーシカ集合体形成を調節した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Selective Fluorine Decoration Programs Multiguest Encapsulation in Supramolecular Nanocages"
+    },
     "10.1021/jacs.6c22486": {
       "doi": "10.1021/jacs.6c22486",
       "posted_at": "2026-12-05T15:28:58+00:00",
@@ -26120,6 +26159,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Origin of Homochirality: Chiral Bias, Autocatalysis, Self-Replication, and Supramolecular Recognition"
+    },
+    "10.1093/epl/afdag030": {
+      "doi": "10.1093/epl/afdag030",
+      "posted_at": "2026-12-10T03:02:19+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796871739.539289",
+      "summary_character_count": 90,
+      "summary_japanese": "長時間DNSで強制安定成層乱流の密度界面粗大化を解析し、界面の鉛直移動・合体は鏡映対称性を破る一様な鉛直シアをもつヘリカル構造の出現と対応し、不在時には界面が減衰することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Drift of interfaces in forced stably-stratified turbulence and the role of vertically-sheared helical structures"
     },
     "10.1093/nsr/nwag448": {
       "doi": "10.1093/nsr/nwag448",
@@ -31449,6 +31501,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Cucurbit[8]uril-Mediated Two-Step Assembly Enables Red Thermally Activated Delayed Fluorescence"
+    },
+    "10.31635/ccschem.026.202608648": {
+      "doi": "10.31635/ccschem.026.202608648",
+      "posted_at": "2026-12-10T03:02:15+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796871735.373159",
+      "summary_character_count": 100,
+      "summary_japanese": "鞍型八員環dbCOTを、Rh触媒不斉付加と立体特異的脱水による点不斉から平面不斉への転写で初めて合成した。脱水剤によりcis脱離の選択性が変化し、dbCOTのキラルジエン配位子としての有用性も示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective Synthesis of Dibenzo[a, e]cyclooctenes through Point-to-Planar Chirality Transfer"
     },
     "10.31635/ccschem.026.202608706": {
       "doi": "10.31635/ccschem.026.202608706",
