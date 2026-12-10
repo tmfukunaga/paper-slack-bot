@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-08": 24,
     "2026-11-09": 11,
     "2026-11-10": 9,
     "2026-11-11": 20,
@@ -31,7 +30,8 @@
     "2026-12-06": 25,
     "2026-12-07": 20,
     "2026-12-08": 10,
-    "2026-12-09": 10
+    "2026-12-09": 10,
+    "2026-12-10": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -10777,6 +10777,32 @@
       "summary_used_fallback": false,
       "title": "A Study on Bundle Formation by Nanotube Molecules with High Aspect Ratio and High Cylindricity"
     },
+    "10.1002/smll.77077": {
+      "doi": "10.1002/smll.77077",
+      "posted_at": "2026-12-10T02:23:52+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796869432.502139",
+      "summary_character_count": 90,
+      "summary_japanese": "pyreneを組み込んだπ拡張borphyrinを、BBr3脱メチル化後の縮合で合成した。放射光単結晶X線解析で積層構造を示し、溶媒・凝集依存蛍光とC60添加による消光を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "An Expanded Borphyrin: A Fluorescent Pyrene-Containing Boronate Ester Macrocycle"
+    },
+    "10.1002/smll.77102": {
+      "doi": "10.1002/smll.77102",
+      "posted_at": "2026-12-10T02:23:38+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796869418.328269",
+      "summary_character_count": 101,
+      "summary_japanese": "phenylalanine修飾両親媒性CroA色素は、条件により形態・巻き方向を制御できるキラルらせんナノファイバーへ自己集合した。集合体はCPL選択的光熱応答を示し、照射下で約4°Cの温度差を生じた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Regulated Supramolecular Assemblies of Croconaine Dyes for Circularly Polarized Light-Selective Photothermal Heating"
+    },
     "10.1002/smm2.70121": {
       "doi": "10.1002/smm2.70121",
       "posted_at": "2026-11-26T03:34:42+00:00",
@@ -19400,6 +19426,19 @@
       "summary_used_fallback": false,
       "title": "Low-Symmetry Crown Ether Design for Coexisting Ferroelectricity and Ferromagnetism in a Two-Dimensional Molecular Crystal"
     },
+    "10.1021/jacs.6c10353": {
+      "doi": "10.1021/jacs.6c10353",
+      "posted_at": "2026-12-10T02:23:56+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796869436.833409",
+      "summary_character_count": 134,
+      "summary_japanese": "thiophene-incorporated [7]heliceneを反復単位とするP7H-EおよびP7H-BTを合成し、単一鏡像体も取得した。P7H-EはTHz分光で18 ± 1 cm2 V-1 s-1の短距離キャリア移動度と、P7H-BTより高い光伝導性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Conjugated Polymers Consisting of Laterally pi-Extended Helicenes"
+    },
     "10.1021/jacs.6c10614": {
       "doi": "10.1021/jacs.6c10614",
       "posted_at": "2026-09-13T22:52:35+00:00",
@@ -20907,6 +20946,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Local Structure and Dynamics of Three-Dimensional Covalent Organic Frameworks"
+    },
+    "10.1021/jacs.6c17580": {
+      "doi": "10.1021/jacs.6c17580",
+      "posted_at": "2026-12-10T02:23:44+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796869424.393559",
+      "summary_character_count": 327,
+      "summary_japanese": "Readily available bipyridine-crown ether macrocycles mediate both AT-CuAAC and AT-CEAF reactions, enabling rotaxane and catenane synthesis from a single platform. Modified bipyridine-crown motifs retained both activities and enabled the preparation of mechanically caged rotaxanes and stereoselective mechanical bond formation.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Bipyridine-Crown Ethers: A Dual Platform for Active Template CuAAC and Crown Ether-Mediated Synthesis of Rotaxanes and Catenanes"
     },
     "10.1021/jacs.6c17644": {
       "doi": "10.1021/jacs.6c17644",
@@ -24053,6 +24105,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Enantiomeric excess measurements in non-volatile biomolecules using laser-based desorption photoelectron circular dichroism"
+    },
+    "10.1039/d6cp03384a": {
+      "doi": "10.1039/d6cp03384a",
+      "posted_at": "2026-12-10T02:23:48+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796869428.621099",
+      "summary_character_count": 118,
+      "summary_japanese": "(R-4PyEA)PbI4を75～135 °CでSFG-VS、TA、CDにより解析し、120 °Cで非中心対称双極子配列と励起子結合・寿命が最大化した。135 °Cではバルク格子が安定なまま超分子再編成によりキラル応答が反転・減衰した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asynchronous evolution between bulk lattice strain and chiral supramolecular packing governs exciton dynamics in chiral 2D perovskites"
     },
     "10.1039/d6cp03527b": {
       "doi": "10.1039/d6cp03527b",
