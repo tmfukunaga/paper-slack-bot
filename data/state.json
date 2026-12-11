@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-09": 11,
     "2026-11-10": 9,
     "2026-11-11": 20,
     "2026-11-12": 23,
@@ -32,7 +31,7 @@
     "2026-12-08": 10,
     "2026-12-09": 10,
     "2026-12-10": 10,
-    "2026-12-11": 10
+    "2026-12-11": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -23431,6 +23430,19 @@
       "summary_used_fallback": false,
       "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents"
     },
+    "10.1038/s41467-026-79983-8": {
+      "doi": "10.1038/s41467-026-79983-8",
+      "posted_at": "2026-12-11T08:53:41+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796979221.171139",
+      "summary_character_count": 330,
+      "summary_japanese": "Copper(I)-catalyzed allylation of phosphoramidites with allyl bromides afforded P-chiral phosphonamidates with high linear/branched and diastereoselectivity. HRMS and 31P NMR detected a chiral phosphonium ion and its hydrate, while mechanistic studies established that residual water in THF is indispensable for product formation.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Asymmetric synthesis of P-chiral phosphonates through copper(I)-catalyzed allylation"
+    },
     "10.1038/s41467-026-80096-5": {
       "doi": "10.1038/s41467-026-80096-5",
       "posted_at": "2026-12-08T23:06:16+00:00",
@@ -27747,6 +27759,19 @@
       "summary_used_fallback": false,
       "title": "Highly efficient and completely controllable optical activity for cross-polarization conversion of arbitrary linear polarization"
     },
+    "10.1364/ol.618451": {
+      "doi": "10.1364/ol.618451",
+      "posted_at": "2026-12-11T08:53:25+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796979205.602209",
+      "summary_character_count": 97,
+      "summary_japanese": "準2DキラルペロブスカイトR-2n・R-3n膜で偏光分解フェムト秒過渡吸収とASEを測定し、同円偏光条件で利得寿命が延長した。ASEの円偏光非対称性は約5%・2%で、対掌体により符号が反転した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin-selective optical gain in quasi-2D chiral perovskite films"
+    },
     "10.1364/ol.619750": {
       "doi": "10.1364/ol.619750",
       "posted_at": "2026-11-19T19:57:23+00:00",
@@ -28188,6 +28213,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Water Cut Measurement of Oil-water Two-phase System Using Helical Uniform Sensing Structure"
+    },
+    "10.20517/microstructures.2026.193": {
+      "doi": "10.20517/microstructures.2026.193",
+      "posted_at": "2026-12-11T08:53:35+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796979215.004789",
+      "summary_character_count": 98,
+      "summary_japanese": "らせんピッチを制御したCNC/Glyフォトニック膜と2次元SnSeを分離統合し、980 nmで光応答度1.7×10-4 A W-1、光電流異方性因子g=0.24の柔軟な近赤外円偏光検出を実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Flexible near-infrared circularly polarized light photodetectors with SnSe and chiral nematic cellulose nanocrystal photonic filters"
     },
     "10.20944/preprints202607.1344.v1": {
       "doi": "10.20944/preprints202607.1344.v1",
@@ -31464,6 +31502,19 @@
       "summary_used_fallback": false,
       "title": "Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways†"
     },
+    "10.26434/chemrxiv.15013598/v1": {
+      "doi": "10.26434/chemrxiv.15013598/v1",
+      "posted_at": "2026-12-11T08:53:46+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796979225.938779",
+      "summary_character_count": 88,
+      "summary_japanese": "ラセミ体1,1'-binaphthylの溶液成膜で、垂直空間閉じ込めによりキラル相が結晶化し、逆手性ドメインのモザイクと確率的な正味偏りを示す局所的自発的対称性破れを観測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spontaneous Resolution of 1,1'-Binaphthyl in Thin Films"
+    },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
       "posted_at": "2026-08-12T05:46:22+00:00",
@@ -34154,6 +34205,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral Mirror Satellites in Embryo-Like Bodies as Morphogenetic Inductors for Tumor Cell Reprogramming and Polarity Restoration"
+    },
+    "10.64898/2026.12.06.771680": {
+      "doi": "10.64898/2026.12.06.771680",
+      "posted_at": "2026-12-11T08:53:30+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796979210.114389",
+      "summary_character_count": 104,
+      "summary_japanese": "Mg2+でD-/L-pA20とcyanuric acidを自己集合させ、鏡像M/Pらせん繊維を構築した。色素へのキラリティー移転、DOPA酸化のエナンチオ選択性、および混合比による光学・触媒機能制御を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Mirror-Image Synthetic DNA Helical Fibers for Chiroptical and Enantioselective Catalytic Applications"
     },
     "10.66977/xsci.2611.003t": {
       "doi": "10.66977/xsci.2611.003t",
