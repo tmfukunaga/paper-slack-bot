@@ -31,7 +31,7 @@
     "2026-12-08": 10,
     "2026-12-09": 10,
     "2026-12-10": 10,
-    "2026-12-11": 15
+    "2026-12-11": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -16664,6 +16664,19 @@
       "summary_used_fallback": false,
       "title": "Sequential Copper/Palladium Catalysis for the Enantioselective Construction of Heteroaryl-Fused Inherently Chiral Tribenzothiepins"
     },
+    "10.1021/acs.orglett.6c04568": {
+      "doi": "10.1021/acs.orglett.6c04568",
+      "posted_at": "2026-12-11T09:15:34+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796980534.429289",
+      "summary_character_count": 126,
+      "summary_japanese": "Lipase触媒によるマクロ環化でdiaryl ether、amine、sulfone型macrocycleを23例、10～99%収率で合成し、グラムスケール化とcross-couplingによるortho位Csp2/Csp3置換体への多様化を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Lipase-Catalyzed Synthesis of Macrocyclic Diaryl Ethers, Amines and Sulfones"
+    },
     "10.1021/acs.orglett.6c04583": {
       "doi": "10.1021/acs.orglett.6c04583",
       "posted_at": "2026-12-05T23:50:46+00:00",
@@ -16702,6 +16715,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "“Fluorine Effect”-Promoted Cu-Catalyzed Asymmetric Radical Cyanofluoroalkylation of Fluoroalkenes to Access Chiral Quaternary α-Fluorinated Nitriles"
+    },
+    "10.1021/acs.orglett.6c04748": {
+      "doi": "10.1021/acs.orglett.6c04748",
+      "posted_at": "2026-12-11T09:15:45+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796980545.895889",
+      "summary_character_count": 112,
+      "summary_japanese": "C4/C7置換でbenzotriazoleのN2選択的官能基化を実現し、bis-benzotriazoleを調製した。二官能性・三官能性リンカーにより、macrocycleと提案されたmolecular cageを構築した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "N2-Selective Functionalization of Benzotriazoles for Macrocycle and Cage Construction"
     },
     "10.1021/acs.orglett.6c04757": {
       "doi": "10.1021/acs.orglett.6c04757",
@@ -17911,6 +17937,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Alkylene Spacer Engineering for Boosting Circularly Polarized Luminescence in Homopolypeptide Self-Assembly"
+    },
+    "10.1021/acscentsci.6c01600": {
+      "doi": "10.1021/acscentsci.6c01600",
+      "posted_at": "2026-12-11T09:15:49+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796980549.419489",
+      "summary_character_count": 121,
+      "summary_japanese": "NovaChromは、10万件超の文献由来ChirSepDBと検索推論・分子表現学習を用い、SMILESからキラル固定相、移動相、操作条件を含む分離法を順位付けして提案する。独立ラボでの盲検検証では、上位5提案中4件が未報告化合物を分離した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction"
     },
     "10.1021/acsenergylett.6c01589": {
       "doi": "10.1021/acsenergylett.6c01589",
@@ -21298,6 +21337,19 @@
       "summary_used_fallback": true,
       "title": "Programming MOF Topology through Twelve-Connected Linker Isomerism"
     },
+    "10.1021/jacs.6c19455": {
+      "doi": "10.1021/jacs.6c19455",
+      "posted_at": "2026-12-11T09:15:40+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796980540.594809",
+      "summary_character_count": 135,
+      "summary_japanese": "可視光・キラルNi(II)触媒でP-stereogenic secondary phosphine oxidesを配位制御型に脱ラセミ化し、P-H機能を保持して最高96%収率、99% eeを得た。Ni-P錯体内の電荷移動とNi-P開裂を経るラジカル反転が機構を支持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Catalytic Deracemization of Phosphorus Stereocenters by Coordination-Gated Photochemical Reset"
+    },
     "10.1021/jacs.6c20273": {
       "doi": "10.1021/jacs.6c20273",
       "posted_at": "2026-12-02T01:11:29+00:00",
@@ -23481,6 +23533,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks"
+    },
+    "10.1038/s41467-026-80806-z": {
+      "doi": "10.1038/s41467-026-80806-z",
+      "posted_at": "2026-12-11T09:15:30+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1796980530.818199",
+      "summary_character_count": 130,
+      "summary_japanese": "多重フォトニックバンドギャップupconversion nanoparticle–chiral polymer filmとMoS2検出器を統合し、波長・旋光選択的変調と可視光変換により、単一コンパクト素子でマルチバンドNIR-CPLを異なる電気出力へ変換した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Compact multichannel near-infrared circularly polarized light detection enabled by upconversion photonic films"
     },
     "10.1038/s41524-026-02311-7": {
       "doi": "10.1038/s41524-026-02311-7",
