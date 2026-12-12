@@ -32,7 +32,7 @@
     "2026-12-10": 10,
     "2026-12-11": 20,
     "2026-12-12": 5,
-    "2026-12-13": 5
+    "2026-12-13": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4583,6 +4583,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral Supramolecular Templating Enables Tunable Second-Harmonic Generation in Hybrid Zinc Thiocyanates"
+    },
+    "10.1002/anie.2154972": {
+      "doi": "10.1002/anie.2154972",
+      "posted_at": "2026-12-12T18:14:03+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797099243.367529",
+      "summary_character_count": 113,
+      "summary_japanese": "cyclopropaneを含む二電子酸化Δ-calix[4]pyrrolato錯体で、In錯体のみが開殻一重項diradicalを経る[7,7]型σ結合転位を示した。InCl3配位は交換を抑制し、DMAPによる捕捉で回復した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Metal-Gated Long-Range σ-Bond Translocation via Macrocyclic Diradical Intermediate"
     },
     "10.1002/anie.2204400": {
       "doi": "10.1002/anie.2204400",
@@ -14058,6 +14071,19 @@
       "summary_model": "gpt-5.6-sol",
       "summary_used_fallback": false,
       "title": "Herbicide Recognition, Sensing, and Removal Enabled by Supramolecular Macrocyclic Chemistry"
+    },
+    "10.1021/acs.jafc.6c04088": {
+      "doi": "10.1021/acs.jafc.6c04088",
+      "posted_at": "2026-12-12T18:13:54+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797099234.868699",
+      "summary_character_count": 111,
+      "summary_japanese": "cyclodextrins、cucurbiturils、calixarenesの構造・物性・ホスト–ゲスト相互作用を概説し、農薬の溶解性・安定性・徐放性向上と、光学・電気化学・蛍光型残留農薬センサーへの応用をレビューした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Application of Supramolecular Macrocycles in Pesticide Delivery and Pesticide Detection Sensing"
     },
     "10.1021/acs.jafc.6c07006": {
       "doi": "10.1021/acs.jafc.6c07006",
@@ -24328,6 +24354,19 @@
       "summary_used_fallback": true,
       "title": "Fluorination-chirality-directed assembly for balancing wide bandgap and nonlinear optical response in hybrid fluorides"
     },
+    "10.1039/d6cc06737a": {
+      "doi": "10.1039/d6cc06737a",
+      "posted_at": "2026-12-12T18:13:51+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797099231.328319",
+      "summary_character_count": 313,
+      "summary_japanese": "Columnar liquid crystals composed of supramolecular assemblies of homochiral metallosalen complexes bearing two β-diketonate moieties were studied. The flexibility of ethylene glycol enabled the formation of helical columnar structures, and these materials exhibited the chirality-induced spin selectivity effect.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Helical columnar liquid crystals of metallomesogens exhibiting chirality-induced spin selectivity"
+    },
     "10.1039/d6cc06885e": {
       "doi": "10.1039/d6cc06885e",
       "posted_at": "2026-12-06T23:55:20+00:00",
@@ -24964,6 +25003,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Paving the way towards a compact complete chiroptical toolbox"
+    },
+    "10.1039/d6sc07149j": {
+      "doi": "10.1039/d6sc07149j",
+      "posted_at": "2026-12-12T18:13:45+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797099225.181029",
+      "summary_character_count": 102,
+      "summary_japanese": "carbo[n]helicene-ethynylene（n=4–9）配位子を持つ金(I)錯体を設計し、室温りん光と計算から、配位子局在3ππ*三重項のサイズ依存的励起子分布とCPF/CPPを明らかにした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Organic triplet excited states of gold(i) complexes with carbo[n]helicene-ethynylene (n = 4-9) ligands: exciton localization and chiroptical properties"
     },
     "10.1039/d6tb01980c": {
       "doi": "10.1039/d6tb01980c",
@@ -31684,6 +31736,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Spontaneous Resolution of 1,1'-Binaphthyl in Thin Films"
+    },
+    "10.26434/chemrxiv.15013731/v1": {
+      "doi": "10.26434/chemrxiv.15013731/v1",
+      "posted_at": "2026-12-12T18:13:59+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797099239.389959",
+      "summary_character_count": 105,
+      "summary_japanese": "アキラルTPEの結晶化で(P)/(M)らせんを生成し、CDで帰属した。微結晶種は同じ手性の結晶形成を再現した一方、大きな種の母液では反対の手性が優勢となり、AISBによる局所的手性生成・複製・自己選別を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Aggregation-Induced Symmetry Breaking (AISB): Chirality Generation, Amplified Replication and Self-Sorting through Simple Physical Processes"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
