@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-10": 9,
     "2026-11-11": 20,
     "2026-11-12": 23,
     "2026-11-13": 16,
@@ -31,7 +30,8 @@
     "2026-12-08": 10,
     "2026-12-09": 10,
     "2026-12-10": 10,
-    "2026-12-11": 20
+    "2026-12-11": 20,
+    "2026-12-12": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -12876,6 +12876,19 @@
       "summary_used_fallback": false,
       "title": "N-Heterocyclic Carbene (NHC)-Catalyzed Synthesis of Atropisomers Beyond C-C Axial Chirality"
     },
+    "10.1021/acs.accounts.6c00670": {
+      "doi": "10.1021/acs.accounts.6c00670",
+      "posted_at": "2026-12-12T02:09:16+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797041356.446719",
+      "summary_character_count": 122,
+      "summary_japanese": "achiral dichroic dyesをドープしたcholesteric liquid crystalsで、骨格屈曲角・π共役方向・置換基効果によりTDM配向を制御し、正負二色性に基づくCPLの可逆切替、光応答変調、多波長暗号化を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Transition Dipole Moment Engineering of Achiral Dichroic Dyes: New Strategies for Regulating Circularly Polarized Luminescence in Chiral Liquid Crystals"
+    },
     "10.1021/acs.accounts.6c00729": {
       "doi": "10.1021/acs.accounts.6c00729",
       "posted_at": "2026-11-04T19:21:17+00:00",
@@ -24548,6 +24561,19 @@
       "summary_used_fallback": true,
       "title": "Chiral induction in BiPO 4 nanorods by amino acids"
     },
+    "10.1039/d6nr04447f": {
+      "doi": "10.1039/d6nr04447f",
+      "posted_at": "2026-12-12T02:09:23+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797041363.193529",
+      "summary_character_count": 127,
+      "summary_japanese": "pyridine含有aspartic acid由来両親媒性分子PAAは、PhSeBr/Cl添加と超音波処理でSe–N動的共有結合を形成し、エタノール中のナノベルトからキラルねじれナノファイバーへ転移した。これに伴いキロプチカル特性と濡れ性が切り替わった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamic Se-N bond enables nanobelt-to-chiral twist conversion in pyridyl amphiphile assemblies"
+    },
     "10.1039/d6ob01020b": {
       "doi": "10.1039/d6ob01020b",
       "posted_at": "2026-11-17T03:54:40+00:00",
@@ -24769,6 +24795,19 @@
       "summary_used_fallback": false,
       "title": "Beyond the catalytic serine: selective protease engagement with covalent macrocyclic activity-based probes"
     },
+    "10.1039/d6sc04846c": {
+      "doi": "10.1039/d6sc04846c",
+      "posted_at": "2026-12-12T02:09:12+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797041352.510289",
+      "summary_character_count": 99,
+      "summary_japanese": "動的Δ/Λ平衡にある発光性Tb(III)錯体1TbをキラルPEA修飾SiO2に固定化し、CD/CPLを誘起した。低表面密度で応答が増大し、(R)表面ではΔ体、(S)表面ではΛ体が優先すると示された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Biasing the dynamic Δ / Λ equilibrium of a helical and luminescent Tb(iii) complex on chiral amine-functionalized silica surfaces"
+    },
     "10.1039/d6sc05870a": {
       "doi": "10.1039/d6sc05870a",
       "posted_at": "2026-11-23T23:23:39+00:00",
@@ -24833,6 +24872,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral coronene diimide assemblies with strong chiroptical properties in solution and thin-films"
+    },
+    "10.1039/d6sc06298a": {
+      "doi": "10.1039/d6sc06298a",
+      "posted_at": "2026-12-12T02:09:04+00:00",
+      "score": 44,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797041344.722079",
+      "summary_character_count": 123,
+      "summary_japanese": "分子内オレフィンメタセシスと水素化で平面キラル単・二重架橋PDI cyclophaneを合成し、二重架橋体は最大31.23°のねじれを固定しつつ高蛍光量子収率を保持し、|g lum|=1.4×10−3、B CPL=35 M−1 cm−1を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Conformationally locked planar-chiral single- and double-bridged perylene diimides with highly twisted structures: topology-controlled synthesis and chiroptical properties"
     },
     "10.1039/d6sc06418c": {
       "doi": "10.1039/d6sc06418c",
@@ -31722,6 +31774,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Molecular Zun: A Cycloparaphenylene-Derived Cavitand"
+    },
+    "10.31635/ccschem.026.202608553": {
+      "doi": "10.31635/ccschem.026.202608553",
+      "posted_at": "2026-12-12T02:09:08+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797041348.653579",
+      "summary_character_count": 117,
+      "summary_japanese": "協調的キラリティ誘起で合成した1次元( R / S -CHEA)GeI3は、有機カチオンと歪んだ無機骨格の双極子整列により、b軸でgCD=1.25×10−2、gSHG-CD=1.57を示した。SHG強度はKH2PO4の約5倍に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Robust Chiroptical Anisotropy in One-Dimensional Germanium Iodides Enabled by Cooperative Chirality Induction"
     },
     "10.31635/ccschem.026.202608616": {
       "doi": "10.31635/ccschem.026.202608616",
