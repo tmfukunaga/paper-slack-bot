@@ -31,7 +31,8 @@
     "2026-12-09": 10,
     "2026-12-10": 10,
     "2026-12-11": 20,
-    "2026-12-12": 5
+    "2026-12-12": 5,
+    "2026-12-13": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -8878,6 +8879,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Chiral Bifunctional Phosphoramide-Amine Controlled Enantiodivergent Conjugate Addition of Difluoroenoxysilanes to Isatylidene Malononitriles †"
+    },
+    "10.1002/cjoc.70858": {
+      "doi": "10.1002/cjoc.70858",
+      "posted_at": "2026-12-12T17:44:08+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797097448.872799",
+      "summary_character_count": 123,
+      "summary_japanese": "OEG側鎖とacylhydrazone結合アミノ酸側鎖をもつ水溶性polyisocyanideは、熱相転移で繊維束化し、15結合隔たるキラル部位から優先らせん性を獲得した。塩析・混雑で増強され、acylhydrazone異性化が伝達を可能にした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Remote Chirality Transmission through Thermal Phase Transition to Impart Polyisocyanide Aggregates Preferred Helicity"
     },
     "10.1002/cjoc.70861": {
       "doi": "10.1002/cjoc.70861",
@@ -24808,6 +24822,19 @@
       "summary_used_fallback": false,
       "title": "Biasing the dynamic Δ / Λ equilibrium of a helical and luminescent Tb(iii) complex on chiral amine-functionalized silica surfaces"
     },
+    "10.1039/d6sc05627j": {
+      "doi": "10.1039/d6sc05627j",
+      "posted_at": "2026-12-12T17:44:13+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797097453.532559",
+      "summary_character_count": 118,
+      "summary_japanese": "l-β-homoalanine由来配向性ligand (S)-L1と二核Rh/Ir錯体の自己集合により、C3対称Λ型トレフォイルノットを立体選択的に合成した。配位末端の方向性とアミノ酸中心不斉が、対称性低下とトポロジー的掌性を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ligand-directed symmetry reduction and stereoselective assembly of C 3 -symmetric topologically chiral trefoil knots"
+    },
     "10.1039/d6sc05870a": {
       "doi": "10.1039/d6sc05870a",
       "posted_at": "2026-11-23T23:23:39+00:00",
@@ -24911,6 +24938,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Unlocking catalytic asymmetric transformations of sulfilimidoyl fluorides toward chiral sulfinimidate esters"
+    },
+    "10.1039/d6sc06974f": {
+      "doi": "10.1039/d6sc06974f",
+      "posted_at": "2026-12-12T17:44:17+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797097457.597929",
+      "summary_character_count": 122,
+      "summary_japanese": "単置換[2.2]paracyclophane由来の面不斉をsquare-planar Pt(ii)錯体へ導入し、光学純粋体はgPL=2.2–2.5×10−3のCPLと共反応剤存在下でのECLを示し、初のCP-ECL活性Pt(ii)錯体となった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Platinum(ii) [2.2]-paracyclophane complexes with planar chirality as circularly polarized electrochemiluminescence emitters"
+    },
+    "10.1039/d6sc07080a": {
+      "doi": "10.1039/d6sc07080a",
+      "posted_at": "2026-12-12T17:44:21+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797097461.600339",
+      "summary_character_count": 112,
+      "summary_japanese": "直交配置した色消し1/4波長板を圧電駆動し左右円偏光を交互測定する小型単一チャネルCPL分光計を開発した。PEM-CPLとの比較で高感度かつ桁違いに高速な微細CPL分解能を再現し、寿命の異なる発光体の測定モードにも対応した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Paving the way towards a compact complete chiroptical toolbox"
     },
     "10.1039/d6tb01980c": {
       "doi": "10.1039/d6tb01980c",
@@ -31774,6 +31827,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Molecular Zun: A Cycloparaphenylene-Derived Cavitand"
+    },
+    "10.31635/ccschem.026.202608494": {
+      "doi": "10.31635/ccschem.026.202608494",
+      "posted_at": "2026-12-12T17:44:04+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797097444.310889",
+      "summary_character_count": 321,
+      "summary_japanese": "Organophosphonate ligands were used to exploit the mechanical mismatch between rigid molybdate nodes and flexible linkers, enabling the reduction-free assembly of hollow {Co 12 Mo 60} and {Co 10 Mo 50} macrocycles. The materials showed proton conductivities up to 9.04 × 10−2 S cm−1 at 343.15 K and 90% relative humidity.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Curvature-Controlled Self-Assembly of All-Hexavalent {Co 12 Mo 60 } and {Co 10 Mo 50 } Macrocycles for Human-Machine Interfaces"
     },
     "10.31635/ccschem.026.202608553": {
       "doi": "10.31635/ccschem.026.202608553",
