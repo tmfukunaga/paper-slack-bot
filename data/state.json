@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-11": 20,
     "2026-11-12": 23,
     "2026-11-13": 16,
     "2026-11-14": 17,
@@ -32,7 +31,7 @@
     "2026-12-10": 10,
     "2026-12-11": 20,
     "2026-12-12": 5,
-    "2026-12-13": 10
+    "2026-12-13": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -18426,6 +18425,19 @@
       "summary_used_fallback": false,
       "title": "Efficient Membrane Separation of Rare Earth Ions in Engineered Macrocycle Channels"
     },
+    "10.1021/acsnano.6c16580": {
+      "doi": "10.1021/acsnano.6c16580",
+      "posted_at": "2026-12-13T07:19:20+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797146360.441249",
+      "summary_character_count": 96,
+      "summary_japanese": "キラルCdS量子ドットにTb、Eu、Gdをドープし、磁性導電AFMでCISS応答を評価した。Tbは濃度依存的にスピン偏極電流の非対称性を増大させた一方、EuとGdは未ドープ系と同程度であった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Amplifying Chirality-Induced Spin Selectivity in Quantum Dots through Lanthanide Doping"
+    },
     "10.1021/acsnano.6c16760": {
       "doi": "10.1021/acsnano.6c16760",
       "posted_at": "2026-11-07T05:58:58+00:00",
@@ -23977,6 +23989,19 @@
       "summary_used_fallback": false,
       "title": "MEGPNM as a multiscale edge-aware GAT network with hybrid pooling predicting permeability of non-peptidic macrocycles"
     },
+    "10.1038/s42004-026-02278-y": {
+      "doi": "10.1038/s42004-026-02278-y",
+      "posted_at": "2026-12-13T07:19:11+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797146351.616029",
+      "summary_character_count": 109,
+      "summary_japanese": "キラルEu(III)錯体とCoumarin 102を含む透明発光膜を作製し、|g_CPL|=1.54、B_CPL=299 M−1 cm−1を達成した。偏光子下で光ヘリシティを異なる発光色へ変換し、肉眼識別を可能にした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Naked-eye color visualization of light helicity in luminescent films for advanced security inks"
+    },
     "10.1038/s42004-026-02285-z": {
       "doi": "10.1038/s42004-026-02285-z",
       "posted_at": "2026-11-29T07:28:40+00:00",
@@ -24874,6 +24899,19 @@
       "summary_used_fallback": false,
       "title": "Ligand-directed symmetry reduction and stereoselective assembly of C 3 -symmetric topologically chiral trefoil knots"
     },
+    "10.1039/d6sc05797g": {
+      "doi": "10.1039/d6sc05797g",
+      "posted_at": "2026-12-13T07:19:07+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797146347.352149",
+      "summary_character_count": 102,
+      "summary_japanese": "cucurbit[7]uril（CB7）とSe表面の非共有結合を利用し、水系自己集合で形態制御したCB7-Seナノ複合体を作製した。表面CB7への薬物包接により、抗菌・細胞毒性が増強したナノ凝集体を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Cucurbit[7]uril-mediated aqueous self-assembly and supramolecular functionalisation of selenium nanoparticles"
+    },
     "10.1039/d6sc05870a": {
       "doi": "10.1039/d6sc05870a",
       "posted_at": "2026-11-23T23:23:39+00:00",
@@ -24977,6 +25015,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Unlocking catalytic asymmetric transformations of sulfilimidoyl fluorides toward chiral sulfinimidate esters"
+    },
+    "10.1039/d6sc06780h": {
+      "doi": "10.1039/d6sc06780h",
+      "posted_at": "2026-12-13T07:19:24+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797146364.928889",
+      "summary_character_count": 124,
+      "summary_japanese": "pillar[5]arene埋込COFに3種のイオン対有機触媒を非共有結合で導入し、CO2環化付加を促進した。15% CO2下でイオン対分離により収率を31–59%向上させ、aziridine環化付加とアミンN-formylationにも適用した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Plug-and-play upgrading of ion-paired organocatalysts in a pillar[5]arene-embedded covalent organic framework"
     },
     "10.1039/d6sc06974f": {
       "doi": "10.1039/d6sc06974f",
@@ -31732,6 +31783,19 @@
       "slack_ts": "1796979225.938779",
       "summary_character_count": 88,
       "summary_japanese": "ラセミ体1,1'-binaphthylの溶液成膜で、垂直空間閉じ込めによりキラル相が結晶化し、逆手性ドメインのモザイクと確率的な正味偏りを示す局所的自発的対称性破れを観測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spontaneous Resolution of 1,1'-Binaphthyl in Thin Films"
+    },
+    "10.26434/chemrxiv.15013699/v1": {
+      "doi": "10.26434/chemrxiv.15013699/v1",
+      "posted_at": "2026-12-13T07:19:16+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797146356.449479",
+      "summary_character_count": 135,
+      "summary_japanese": "溶液プロセスで作製したracemic 1,1'-binaphthyl薄膜で、垂直空間閉じ込めによりキラル相が結晶化した。Mueller matrix polarimetryは、膜ごとに確率的に偏る逆手性ドメインのモザイクを示し、局所的自発的キラル対称性の破れを実証した。",
       "summary_language": "ja",
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
