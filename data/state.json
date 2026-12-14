@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-12": 23,
     "2026-11-13": 16,
     "2026-11-14": 17,
     "2026-11-15": 22,
@@ -31,7 +30,8 @@
     "2026-12-10": 10,
     "2026-12-11": 20,
     "2026-12-12": 5,
-    "2026-12-13": 15
+    "2026-12-13": 15,
+    "2026-12-14": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4881,6 +4881,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Metal-Templated Dynamic Reorganization of Macrocyclic Gold Complexes Toward an N -Doped Cycloparaphenylene Catenane"
+    },
+    "10.1002/anie.3050517": {
+      "doi": "10.1002/anie.3050517",
+      "posted_at": "2026-12-14T00:34:11+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797208451.548949",
+      "summary_character_count": 114,
+      "summary_japanese": "triptycene系ダンベル錯体とcrown etherのmetallorotaxaneで、非錯体・非threaded錯体・threaded錯体の三状態平衡を解明した。柔軟な環は多重水素結合によりthreadingを促進した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Rotaxane vs. Non-Threaded Complex: Precise Control of Threading Efficiency of Metallorotaxanes by Structural Modification of Wheel Components"
     },
     "10.1002/anie.3092581": {
       "doi": "10.1002/anie.3092581",
@@ -23612,6 +23625,19 @@
       "summary_used_fallback": false,
       "title": "Compact multichannel near-infrared circularly polarized light detection enabled by upconversion photonic films"
     },
+    "10.1038/s41467-026-80827-8": {
+      "doi": "10.1038/s41467-026-80827-8",
+      "posted_at": "2026-12-14T00:33:53+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797208433.119319",
+      "summary_character_count": 123,
+      "summary_japanese": "アップコンバージョンナノ粒子を共振器内に埋め込むメタサーフェスを単一ナノインプリントで作製し、面内二回回転対称性の破れにより逆方向へ左右円偏光を増強放射した。quasi-BIC結合で発光は最大53倍増強され、最適放射Q値はモード場分布に依存した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission"
+    },
     "10.1038/s41524-026-02311-7": {
       "doi": "10.1038/s41524-026-02311-7",
       "posted_at": "2026-09-06T20:00:27+00:00",
@@ -24899,6 +24925,19 @@
       "summary_used_fallback": false,
       "title": "Ligand-directed symmetry reduction and stereoselective assembly of C 3 -symmetric topologically chiral trefoil knots"
     },
+    "10.1039/d6sc05787j": {
+      "doi": "10.1039/d6sc05787j",
+      "posted_at": "2026-12-14T00:34:02+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797208442.305989",
+      "summary_character_count": 90,
+      "summary_japanese": "構造修飾guanine-carbazoleは金属イオン非存在下で水素結合G-quartetを形成し、老化ゲル化によりJ型会合・剛直化して、室温下で寿命170 μsのりん光を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Bioinspired metal-free carbazole-guanine quadruplex gel for ambient room-temperature phosphorescence"
+    },
     "10.1039/d6sc05797g": {
       "doi": "10.1039/d6sc05797g",
       "posted_at": "2026-12-13T07:19:07+00:00",
@@ -25067,6 +25106,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Organic triplet excited states of gold(i) complexes with carbo[n]helicene-ethynylene (n = 4-9) ligands: exciton localization and chiroptical properties"
+    },
+    "10.1039/d6sc07424c": {
+      "doi": "10.1039/d6sc07424c",
+      "posted_at": "2026-12-14T00:34:05+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797208445.339999",
+      "summary_character_count": 102,
+      "summary_japanese": "urea指向性 chiral phosphoric acid（CPA）触媒により、ラセミ体 allylic alcoholsのformal deracemizationを高度なエナンチオ選択性で実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Urea-Directed Chiral Phosphoric Acid Catalysis Enables Highly Enantioselective Deracemization of Allylic Alcohols"
+    },
+    "10.1039/d6sm01070a": {
+      "doi": "10.1039/d6sm01070a",
+      "posted_at": "2026-12-14T00:33:57+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797208437.318889",
+      "summary_character_count": 98,
+      "summary_japanese": "Barbituric acid donorとHamilton receptorをもつ分子Dの水素結合様式に基づく集合経路を検討し、動的キラリティーを実現する刺激応答性超分子集合体の構築を目指した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Construction of Stimuli-responsive Chiral Supramolecular Assemblies from Molecules with Barbituric Acid Donor and Hamilton Receptor"
     },
     "10.1039/d6tb01980c": {
       "doi": "10.1039/d6tb01980c",
