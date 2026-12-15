@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-13": 16,
     "2026-11-14": 17,
     "2026-11-15": 22,
     "2026-11-16": 16,
@@ -32,7 +31,8 @@
     "2026-12-12": 5,
     "2026-12-13": 15,
     "2026-12-14": 5,
-    "2026-12-15": 5
+    "2026-12-15": 5,
+    "2026-12-16": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4148,6 +4148,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Stereoselective Semireduction of Allenes to Chiral β,γ-Unsaturated Carbonyl Compounds by Ene Reductases"
+    },
+    "10.1002/anie.1312836": {
+      "doi": "10.1002/anie.1312836",
+      "posted_at": "2026-12-15T15:16:12+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797347772.043489",
+      "summary_character_count": 119,
+      "summary_japanese": "Wallach則に基づくラセミ・擬似ラセミ結晶化により、キラルRu錯体と遊離phosphine ligandの構造を解明し、既知Pd・Ni precatalystの構造曖昧性を解消した。配位ligandの金属中心での幾何適応性も評価した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Racemic and Quasi-Racemic Crystallization for Structural Elucidation and Ligand Flexibility Analysis in Chiral Complexes"
     },
     "10.1002/anie.1388948": {
       "doi": "10.1002/anie.1388948",
@@ -15086,6 +15099,19 @@
       "summary_used_fallback": false,
       "title": "Enhanced Dual-Emissive Circularly Polarized Luminescence of Mn2+-Doped 2D Lead Halide Perovskite Nanosheets Via l -Cysteine Modification"
     },
+    "10.1021/acs.jpclett.6c02990": {
+      "doi": "10.1021/acs.jpclett.6c02990",
+      "posted_at": "2026-12-15T15:15:50+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797347750.294419",
+      "summary_character_count": 104,
+      "summary_japanese": "1Dキラルペロブスカイト(R/S)-TMPPbI3で励起子閉じ込めを利用し、CDとMCDの起源を分離した。第1励起子ピークはX∥とX⊥の交換相互作用に由来し、X⊥は両エナンチオマーで同一のA項MCDを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Disentangling Magnetic and Natural Optical Activity in a 1D Chiral Perovskite"
+    },
     "10.1021/acs.jpclett.6c03050": {
       "doi": "10.1021/acs.jpclett.6c03050",
       "posted_at": "2026-12-10T17:43:20+00:00",
@@ -24484,6 +24510,32 @@
       "summary_used_fallback": false,
       "title": "Access to axially chiral aza-aryl sulfones via palladium-catalyzed asymmetric sulfonylation"
     },
+    "10.1039/d6cc06988f": {
+      "doi": "10.1039/d6cc06988f",
+      "posted_at": "2026-12-15T15:16:06+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797347766.351939",
+      "summary_character_count": 95,
+      "summary_japanese": "N-confused expanded porphyrinoidsの合成、環変換、金属配位、二量化に関する近年の進展を概説し、NIR吸収、可変芳香族性、安定なキラリティーの実現を取り上げる。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Syntheses, macrocycle transformation, coordination and dimerization of N-confused expanded porphyrinoids to achieve distinctive properties"
+    },
+    "10.1039/d6cc07075b": {
+      "doi": "10.1039/d6cc07075b",
+      "posted_at": "2026-12-15T15:15:55+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797347755.742379",
+      "summary_character_count": 91,
+      "summary_japanese": "結晶性macrocyclic host-guest集合体を対象に、溶液系との比較を通じて、選択性、分子組織化、結晶中のguest閉じ込めと溶液中解離に伴う機能スイッチングを総説した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Macrocyclic host-guest co-crystals: from molecular recognition to functional materials"
+    },
     "10.1039/d6cc07135j": {
       "doi": "10.1039/d6cc07135j",
       "posted_at": "2026-11-28T07:49:38+00:00",
@@ -24496,6 +24548,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Self-assembly of indolocarbazole Pt 2 L 4 cages for red light photocatalytic reduction of sulfonylazides to sulfonamides"
+    },
+    "10.1039/d6cp03286a": {
+      "doi": "10.1039/d6cp03286a",
+      "posted_at": "2026-12-15T15:16:01+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797347761.807839",
+      "summary_character_count": 97,
+      "summary_japanese": "キラルSCO polymer [Fe(NH2trz)3](X-CSA)2（X＝L/D）は、両エナンチオマーで低スピン状態に顕著な光学円二色性を示し、高スピン状態ではそのシグナルが大幅に消光した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The contrast of chiral anion charge transport and anion mediated spin state sensitive circular dichroism, in a chiral spin crossover polymer"
     },
     "10.1039/d6cp03319a": {
       "doi": "10.1039/d6cp03319a",
