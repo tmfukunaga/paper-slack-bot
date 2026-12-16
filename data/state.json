@@ -31,7 +31,8 @@
     "2026-12-13": 15,
     "2026-12-14": 5,
     "2026-12-15": 5,
-    "2026-12-16": 10
+    "2026-12-16": 10,
+    "2026-12-17": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4725,6 +4726,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Dual-Color Two-Photon-Active Cavitand for Guest-Responsive Sensing of Benzene and Pyridine Vapors"
+    },
+    "10.1002/anie.2636458": {
+      "doi": "10.1002/anie.2636458",
+      "posted_at": "2026-12-16T19:17:42+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797448662.301379",
+      "summary_character_count": 338,
+      "summary_japanese": "An engineered hemoprotein enables enantioselective Mukaiyama-type hydration of olefins through a tandem oxidation/reduction cascade. Via an M-HAT mechanism, it catalyzes Wacker-type alkene oxidation followed by reduction of the ketone intermediate, converting a broad range of olefins into chiral alcohols in up to 96% yield and 97:3 e.r.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Enantioselective Synthesis of Chiral Alcohols by Enzymatic Mukaiyama-Type Hydration of Alkenes"
     },
     "10.1002/anie.2653602": {
       "doi": "10.1002/anie.2653602",
@@ -9983,6 +9997,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Theoretical and Experimental Demonstration of Trace Enantiomer Sensing via Chiral Flux in Aperture Tetramers Metasurfaces"
+    },
+    "10.1002/lpor.72358": {
+      "doi": "10.1002/lpor.72358",
+      "posted_at": "2026-12-16T19:17:36+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797448656.109819",
+      "summary_character_count": 106,
+      "summary_japanese": "(R/S-MBA)2PbI4の2次元[PbI6]4−格子で、光誘起Jahn–Teller歪みによるP212121からP21への対称性変化を利用し、405 nmでgIph=8×10−2、gCD比533倍を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Excited-State Distortion Boosts Chiral Discrimination via Amplified Dissymmetry Factor in a Self-Powered Electrochemical Detection Platform"
     },
     "10.1002/maco.70299": {
       "doi": "10.1002/maco.70299",
@@ -16885,6 +16912,19 @@
       "summary_used_fallback": true,
       "title": "Chiral Ammonium Hypoiodite-Catalyzed Enantioselective Oxidative Dearomatization to Spirodihydro-1,2-oxazines"
     },
+    "10.1021/acs.orglett.6c04814": {
+      "doi": "10.1021/acs.orglett.6c04814",
+      "posted_at": "2026-12-16T19:17:21+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797448641.673999",
+      "summary_character_count": 117,
+      "summary_japanese": "キラルリン酸触媒により、α-(3-isoindolinonyl)propargylic alcoholsとbenzo[c]phenanthren-2-olsを環化し、中心・ヘリカルキラリティーを併せ持つspiro複素環を不斉構築した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Organocatalytic Asymmetric Construction of Spiro[isoindoline-1,3′-phenanthro[4,3- f]chromen]-3-ones Bearing Central and Helical Chirality from α-(3-Isoindolinonyl)propargylic Alcohols"
+    },
     "10.1021/acsabm.6c00819": {
       "doi": "10.1021/acsabm.6c00819",
       "posted_at": "2026-08-15T19:01:46+00:00",
@@ -18093,6 +18133,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction"
+    },
+    "10.1021/acscentsci.6c02067": {
+      "doi": "10.1021/acscentsci.6c02067",
+      "posted_at": "2026-12-16T19:17:26+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797448646.455719",
+      "summary_character_count": 121,
+      "summary_japanese": "chiral gold nanorods合成で、cysteineが水溶液中でcystineへ酸化され、このdisulfide-linked dimerが成長中の金表面への分子キラリティー転写にcysteineより著しく有効であることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "When Cysteine Ages, Gold Finds a Better Path to Chirality"
     },
     "10.1021/acsenergylett.6c01589": {
       "doi": "10.1021/acsenergylett.6c01589",
@@ -28980,6 +29033,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Light-Induced Out-of-Equilibrium Chiral Thermoelectric Hall Effect, Dynamic Tunable Chiral Thomson Effect and Periodic Oscillating Magnetoresistance via the Inverse Faraday Effect"
+    },
+    "10.20944/preprints202612.1525.v1": {
+      "doi": "10.20944/preprints202612.1525.v1",
+      "posted_at": "2026-12-16T19:17:30+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797448650.878369",
+      "summary_character_count": 98,
+      "summary_japanese": "磁気転移近傍のGd回転円盤をレーザー加熱し、遅延磁化に起因する熱電磁気メモリーを解析した。ヘリカル熱波は整流されたdc周方向リング電流を生み、接触不要で検出可能な約0.16 nTの磁場を予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nonlinear Out-of-Equilibrium Thermoelectric Effects in Laser-Driven Rotating Ferromagnets: Magnetic Memory and Chiral Rectification"
     },
     "10.21203/rs.3.rs-8639072/v1": {
       "doi": "10.21203/rs.3.rs-8639072/v1",
