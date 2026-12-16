@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-14": 17,
     "2026-11-15": 22,
     "2026-11-16": 16,
     "2026-11-17": 16,
@@ -32,7 +31,7 @@
     "2026-12-13": 15,
     "2026-12-14": 5,
     "2026-12-15": 5,
-    "2026-12-16": 5
+    "2026-12-16": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13475,6 +13474,19 @@
       "summary_used_fallback": false,
       "title": "Nonclassical Dihydrogen Bond-Directed Assembly of o -Carborane-Based Molecules into Macroscopic Architectures with Circularly Polarized Luminescence"
     },
+    "10.1021/acs.chemmater.6c02722": {
+      "doi": "10.1021/acs.chemmater.6c02722",
+      "posted_at": "2026-12-16T08:22:39+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797409359.016849",
+      "summary_character_count": 90,
+      "summary_japanese": "RFスパッタリングと熱蒸着を組み合わせ、アニール不要でR/S-MBA2PbI4薄膜を気相成膜した。最適膜は高い結晶秩序と配向性を示し、スピンコート膜より著しく強い円二色性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Vapor-Phase Engineering of Chiral 2D Perovskite Thin Films with Enhanced Chiroptical Response"
+    },
     "10.1021/acs.chemrev.6c00011": {
       "doi": "10.1021/acs.chemrev.6c00011",
       "posted_at": "2026-07-25T18:11:05+00:00",
@@ -14643,6 +14655,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Proton Transferand Chirality of Ammonia-HX (X = F,Cl, Br) Complexes Confined in Carbon Nanotubes"
+    },
+    "10.1021/acs.jpca.6c04718": {
+      "doi": "10.1021/acs.jpca.6c04718",
+      "posted_at": "2026-12-16T08:22:54+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797409374.036719",
+      "summary_character_count": 114,
+      "summary_japanese": "1,558種の一般化Möbius carbon nanobeltをClar型共鳴構造による定量的共鳴解析で調べ、閉殻系ではsextet数が多い構造ほど重みが大きく相対エネルギーが低いことを示し、Clarモデルの妥当性を検証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Does the Clar Sextet Model Remain Valid for Möbius Polycyclic Systems? A Case Study of Möbius Carbon Nanobelts Using Quantitative Resonance Theory"
     },
     "10.1021/acs.jpca.6c04767": {
       "doi": "10.1021/acs.jpca.6c04767",
@@ -24263,6 +24288,19 @@
       "summary_used_fallback": false,
       "title": "Continuous-flow supramolecular photochirogenesis enabled by substoichiometric chiral hosts in porous monolithic microreactors"
     },
+    "10.1039/d6cc05771c": {
+      "doi": "10.1039/d6cc05771c",
+      "posted_at": "2026-12-16T08:22:49+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797409369.701949",
+      "summary_character_count": 85,
+      "summary_japanese": "らせん高分子を基盤とするπ共役ブロック共重合体を総説し、光電子・キラル特性を統合するone-potリビング重合と、キロプチカル・CPL応用に向けた自己集合制御を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Review on helical polymer-based pi-conjugated block copolymers"
+    },
     "10.1039/d6cc05862k": {
       "doi": "10.1039/d6cc05862k",
       "posted_at": "2026-11-16T19:37:24+00:00",
@@ -24782,6 +24820,19 @@
       "summary_model": "extractive-abstract-fallback",
       "summary_used_fallback": true,
       "title": "Chiral induction in BiPO 4 nanorods by amino acids"
+    },
+    "10.1039/d6nr03867k": {
+      "doi": "10.1039/d6nr03867k",
+      "posted_at": "2026-12-16T08:22:45+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797409365.819359",
+      "summary_character_count": 312,
+      "summary_japanese": "Achiral terpyridine coordination to Zn2+ or Cd2+ complexes of the glutamide-based terpyridine derivative G-tpy inverted CD and CPL signs while enhancing luminescence. Cd2+ complexes reached |glum| values up to 3.4 × 10−2, and sequential coordination changed the assembly morphology from nanofibres to nanosheets.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Achiral ligand-induced circularly polarized luminescence inversion in metal-coordinated supramolecular assemblies"
     },
     "10.1039/d6nr04447f": {
       "doi": "10.1039/d6nr04447f",
@@ -31996,6 +32047,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Aggregation-Induced Symmetry Breaking (AISB): Chirality Generation, Amplified Replication and Self-Sorting through Simple Physical Processes"
+    },
+    "10.26434/chemrxiv.15014035/v1": {
+      "doi": "10.26434/chemrxiv.15014035/v1",
+      "posted_at": "2026-12-16T08:22:34+00:00",
+      "score": 44,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797409354.418269",
+      "summary_character_count": 99,
+      "summary_japanese": "BINOL系ポルフィリン4種で配列と剛直性を比較し、同組成二量体では6,6′結合から7,7′結合への変更により強い二符号性CD（gabs=1.1×10−2）と速い励起状態緩和（18 ps）が生じた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Small Structural Changes, Large Chiroptical Responses: Topology-Dependent Excitonic Coupling in Chiral Porphyrin Nanorings"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
