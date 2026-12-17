@@ -31,7 +31,7 @@
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 10,
-    "2026-12-17": 10
+    "2026-12-17": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4031,6 +4031,19 @@
       "summary_used_fallback": false,
       "title": "Geometry-Directed Engineering of Heteroleptic Zirconium Coordination Cages for Selective Benzene Capture"
     },
+    "10.1002/anie-26-23238": {
+      "doi": "10.1002/anie-26-23238",
+      "posted_at": "2026-12-17T09:16:17+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797498977.161139",
+      "summary_character_count": 119,
+      "summary_japanese": "キラルCsPbBr3 NCsは最大196.3 cm−1の光学利得と低しきい値CP増幅自然放出を示し、CsPbBr3 microplatesとの混次元ヘテロ構造化で界面エネルギー移動により|glas|≈1.28のCPレーザー発振を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Circularly Polarized Lasing From Chiral Nanocrystals/Microplate Mixed-Dimensional Heterostructures"
+    },
     "10.1002/anie-26-23254": {
       "doi": "10.1002/anie-26-23254",
       "posted_at": "2026-12-07T00:14:48+00:00",
@@ -5180,6 +5193,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Halogen Substitution as a “Chirality Editor” for Amplifying Spin-Selective Transport in Lead-Free Metal-Halide Hybrids"
+    },
+    "10.1002/anie.3833444": {
+      "doi": "10.1002/anie.3833444",
+      "posted_at": "2026-12-17T09:16:00+00:00",
+      "score": 47,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797498960.069539",
+      "summary_character_count": 112,
+      "summary_japanese": "NaClO3・NaBrO3キラル結晶の固体ROAを50–4550 cm−1で測定し、周期・クラスター模型を組み合わせた第一原理計算と比較した。ROA強度は結晶方位に強く依存し、X線結晶構造解析で方位とキラリティーを検証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Solid-State Raman Optical Activity Reveals Structure and Orientation of Chiral Isotropic Crystals"
     },
     "10.1002/anie.3848538": {
       "doi": "10.1002/anie.3848538",
@@ -8774,6 +8800,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Absolute Configuration Determination by Vibrational Circular Dichroism (VCD) Spectroscopy. A Primer With Best Practices"
+    },
+    "10.1002/chir.70187": {
+      "doi": "10.1002/chir.70187",
+      "posted_at": "2026-12-17T09:16:23+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797498983.432449",
+      "summary_character_count": 94,
+      "summary_japanese": "直線偏光UVでPVMC配向層を作製し、F8BT薄膜のキラル光学応答をMüller行列、LD/CD顕微鏡、超高速TrCDで解析した。LD由来信号を定量し、薄膜分光での識別・低減指針を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Investigation of Chiral Copolymer Thin Films With Photoaligned Layers Using Müller Matrix and Circular Dichroism Spectroscopy"
     },
     "10.1002/cjoc.70674": {
       "doi": "10.1002/cjoc.70674",
@@ -26979,6 +27018,19 @@
       "summary_used_fallback": false,
       "title": "NIR-triggered full-color upconversion circularly polarized luminescence in perovskite photonic bilayers"
     },
+    "10.1093/nsr/nwag770": {
+      "doi": "10.1093/nsr/nwag770",
+      "posted_at": "2026-12-17T09:16:05+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797498965.485519",
+      "summary_character_count": 102,
+      "summary_japanese": "二重ピラミッド型[Eu9(OH)10]クラスター対を合成し、f-f遷移CPLを比較した。キラルシェル配位子に結合したEu3+だけでは、キラルな金属中心配位環境なしに測定可能なCPLを生じないことを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Circularly polarized luminescence of f-f transitions governed by chiral coordination sphere in Eu9(OH)10 clusters"
+    },
     "10.1093/pnasnexus/pgag248": {
       "doi": "10.1093/pnasnexus/pgag248",
       "posted_at": "2026-08-04T21:18:06+00:00",
@@ -32190,6 +32242,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Paired and unpaired odd rings: locality of the fermion sign problem in nanographenes, with machine-checked proofs in Lean 4"
+    },
+    "10.26434/chemrxiv.15014074/v1": {
+      "doi": "10.26434/chemrxiv.15014074/v1",
+      "posted_at": "2026-12-17T09:16:11+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797498971.765849",
+      "summary_character_count": 122,
+      "summary_japanese": "silica nanohelices上のAuナノ粒子集合体で、ホットスポットの光電子によりAu3+、Ag+、Pd2+を間隙選択的に還元した。粒子を連結する螺旋状金属殻を形成し、キラル応答を双極子間相互作用から連続キラルプラズモンへ制御変換した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light-Driven Transformation of Chiral Plasmonic Assemblies into Helical Metal Nanostructures: from Dipole-Dipole Regime to Continuous Chiral Plasmons"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
