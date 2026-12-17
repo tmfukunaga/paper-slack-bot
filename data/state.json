@@ -32,7 +32,7 @@
     "2026-12-15": 5,
     "2026-12-16": 10,
     "2026-12-17": 15,
-    "2026-12-18": 5
+    "2026-12-18": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1763,6 +1763,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Adaptive Circularly Polarized Luminescent Materials Through Supramolecular Assemblies: Chirality Encoding, Excited-State Expression, and Stimuli-Responsive Regulation"
+    },
+    "10.1002/adom.72220": {
+      "doi": "10.1002/adom.72220",
+      "posted_at": "2026-12-17T21:46:47+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797544007.748419",
+      "summary_character_count": 106,
+      "summary_japanese": "金属グレーティング上のねじれα-MoO 3 slabで、LSPRと異方性Fabry-Pérot共鳴の強結合により角度で符号切替可能な巨大円二色性を実現し、BD-R由来グレーティングでも逆符号の増強CDを確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Giant Intrinsic Chirality in a Twist α-MoO 3 Slab Assisted by a Metal Grating"
     },
     "10.1002/adpr.70306": {
       "doi": "10.1002/adpr.70306",
@@ -11297,6 +11310,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Interligand interactions control narcissistic chiral self-sorting in the self-assembly of Pd6L8 octahedral cages for chiral sensing"
+    },
+    "10.1007/s11814-026-00909-7": {
+      "doi": "10.1007/s11814-026-00909-7",
+      "posted_at": "2026-12-17T21:46:52+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797544012.126629",
+      "summary_character_count": 99,
+      "summary_japanese": "半導体量子ドットのキラリティ導入を、直接合成、表面修飾、形態・高次構造制御の観点から概説し、特にペロブスカイトでの電子・励起子・スピン状態へのキラリティ移行と円偏光発光・検出デバイスの進展を論じる。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality Engineering and Spin-Selective Optoelectronic Applications of Colloidal Quantum Dots"
     },
     "10.1007/s13139-026-01067-8": {
       "doi": "10.1007/s13139-026-01067-8",
@@ -24601,6 +24627,19 @@
       "summary_used_fallback": false,
       "title": "Synthesis of C 3 -symmetric BN-embedded nanographene with 60 pi-electrons and 32% BN content through a regioselective hexa-annulation reaction"
     },
+    "10.1039/d6cc06568f": {
+      "doi": "10.1039/d6cc06568f",
+      "posted_at": "2026-12-17T21:47:04+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797544024.631859",
+      "summary_character_count": 133,
+      "summary_japanese": "溶液相retro-Diels–Alder反応でin situ生成した水素結合性tetrabenzoporphyrinは、濃度依存的にtwisted nanoribbonとhelical nanotubeへ超分子重合し、各形態は異なるCD応答とp型半導体挙動を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Concentration-dependent morphology of supramolecular polymers of a semiconducting tetrabenzoporphyrin derivative"
+    },
     "10.1039/d6cc06607k": {
       "doi": "10.1039/d6cc06607k",
       "posted_at": "2026-11-24T23:54:37+00:00",
@@ -27616,6 +27655,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dual- q chirality from chirality-polarity coupling in polar nematic fluids"
+    },
+    "10.1126/sciadv.aej9976": {
+      "doi": "10.1126/sciadv.aej9976",
+      "posted_at": "2026-12-17T21:47:09+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797544029.680309",
+      "summary_character_count": 135,
+      "summary_japanese": "2-methyloxiraneの両エナンチオマーで、フェムト秒パルス対による一方向コヒーレント回転を誘起し、時間分解Coulomb explosion imagingで配向動力学を直接観測した。回転は同一だが面外配向は鏡像関係であり、シミュレーションと定量的に一致した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Direct imaging of enantiomer-specific orientation dynamics in unidirectionally rotating chiral molecules"
     },
     "10.1126/sciadv.aek5594": {
       "doi": "10.1126/sciadv.aek5594",
@@ -32308,6 +32360,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Bidirectional On-Demand Photo-Inversion of [5]Carbohelicene Helicity"
+    },
+    "10.26434/chemrxiv.15014118/v1": {
+      "doi": "10.26434/chemrxiv.15014118/v1",
+      "posted_at": "2026-12-17T21:46:58+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797544018.464639",
+      "summary_character_count": 126,
+      "summary_japanese": "Empty Ring Rule（ERR）はgraphene-derived π-networkを芳香族full ringと非芳香族empty ringに分類し、後者がSW変換、Si置換、ring eliminationの有利な部位となることを予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The Empty Ring Rule: An Aromaticity-Based Framework for Predictive pi-Network Engineering"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
