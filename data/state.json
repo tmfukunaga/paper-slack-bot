@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-15": 22,
     "2026-11-16": 16,
     "2026-11-17": 16,
     "2026-11-18": 20,
@@ -32,7 +31,7 @@
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 10,
-    "2026-12-17": 5
+    "2026-12-17": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -15827,6 +15826,19 @@
       "summary_used_fallback": false,
       "title": "Helicity-Resolved Photocurrent with Distinct Dominant Mechanisms at Electrode-Contact Boundaries in Few-Layer MoS2 and WTe2"
     },
+    "10.1021/acs.nanolett.6c04594": {
+      "doi": "10.1021/acs.nanolett.6c04594",
+      "posted_at": "2026-12-17T01:42:42+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797471762.282619",
+      "summary_character_count": 86,
+      "summary_japanese": "光の偏光条件で制御した金属表面変換により、プラズモニック共鳴器の鏡映対称性を破り、回折限界以下のキラル形状を形成するボトムアップ手法の文献を概説し、主要特性と限界を論じる。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Photoinduced Chirality on Achiral Plasmonic Nanostructures under the Diffraction Limit"
+    },
     "10.1021/acs.nanolett.6c04776": {
       "doi": "10.1021/acs.nanolett.6c04776",
       "posted_at": "2026-10-30T18:00:54+00:00",
@@ -24991,6 +25003,19 @@
       "summary_used_fallback": true,
       "title": "Rational Design and Controllable Assembly of Supramolecular Isomeric DyIII Nano-macrocycles with Varying Numbers of Building Blocks"
     },
+    "10.1039/d6qi02059c": {
+      "doi": "10.1039/d6qi02059c",
+      "posted_at": "2026-12-17T01:42:51+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797471771.594039",
+      "summary_character_count": 330,
+      "summary_japanese": "This work examines dynamic chirality inversion in metal complexes induced by chemical, solvent, thermal, light, and redox stimuli. It discusses the relationship between crystal structures and stereochemical behavior in solution, focusing on how solid-state structural information correlates with solution-state chirality dynamics.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Dynamic chirality inversion in metal complexes: correlating crystal structures with solution-state stereochemical behavior"
+    },
     "10.1039/d6qi02239a": {
       "doi": "10.1039/d6qi02239a",
       "posted_at": "2026-11-25T03:57:05+00:00",
@@ -29034,6 +29059,19 @@
       "summary_used_fallback": false,
       "title": "Light-Induced Out-of-Equilibrium Chiral Thermoelectric Hall Effect, Dynamic Tunable Chiral Thomson Effect and Periodic Oscillating Magnetoresistance via the Inverse Faraday Effect"
     },
+    "10.20944/preprints202612.1336.v1": {
+      "doi": "10.20944/preprints202612.1336.v1",
+      "posted_at": "2026-12-17T01:42:46+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797471766.371229",
+      "summary_character_count": 87,
+      "summary_japanese": "Brownの最大対称性原理を群・部分群還元として定式化し、キラリティー、擬似対称性、双晶による対称性破れを定量化する指標と解析手順を、calciteや各種結晶構造で例示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The Maximum Symmetry Principle and Broken Symmetry in Crystal Structures: Chirality, Pseudosymmetry and Twinning"
+    },
     "10.20944/preprints202612.1525.v1": {
       "doi": "10.20944/preprints202612.1525.v1",
       "posted_at": "2026-12-16T19:17:30+00:00",
@@ -32114,6 +32152,19 @@
       "summary_used_fallback": false,
       "title": "Aggregation-Induced Symmetry Breaking (AISB): Chirality Generation, Amplified Replication and Self-Sorting through Simple Physical Processes"
     },
+    "10.26434/chemrxiv.15013923/v1": {
+      "doi": "10.26434/chemrxiv.15013923/v1",
+      "posted_at": "2026-12-17T01:42:59+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797471779.389499",
+      "summary_character_count": 130,
+      "summary_japanese": "lectin-like macrocyclesの分子選好と機能応答を区別して評価するCHIRALINKを提案した。glycan密度を制御し、D/Lの親和性と機能の立体化学的差を方向保存・反転・実用的ゼロ同等性・未解決に分類する不確実性考慮型の判断枠組みである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Testing molecular preference against function in lectin-like macrocycles"
+    },
     "10.26434/chemrxiv.15014035/v1": {
       "doi": "10.26434/chemrxiv.15014035/v1",
       "posted_at": "2026-12-16T08:22:34+00:00",
@@ -32126,6 +32177,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Small Structural Changes, Large Chiroptical Responses: Topology-Dependent Excitonic Coupling in Chiral Porphyrin Nanorings"
+    },
+    "10.26434/chemrxiv.15014047/v1": {
+      "doi": "10.26434/chemrxiv.15014047/v1",
+      "posted_at": "2026-12-17T01:42:55+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797471775.693489",
+      "summary_character_count": 130,
+      "summary_japanese": "半充填Hubbard modelのπ共役分子・nanographeneで、Lean 4証明とDQMCにより奇数員環由来の符号問題を解析した。Stone-Wales欠陥では符号減衰が局在しサイズ非依存だが、孤立pentagonでは系サイズ・欠陥間距離に依存した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Paired and unpaired odd rings: locality of the fermion sign problem in nanographenes, with machine-checked proofs in Lean 4"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
