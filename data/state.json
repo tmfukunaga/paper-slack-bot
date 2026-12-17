@@ -31,7 +31,8 @@
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 10,
-    "2026-12-17": 15
+    "2026-12-17": 15,
+    "2026-12-18": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4056,6 +4057,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Aggregation-Induced Charge Separation in a Redox-Active Carbenium Dye Enhances Photodynamic Activity"
+    },
+    "10.1002/anie-26-23660": {
+      "doi": "10.1002/anie-26-23660",
+      "posted_at": "2026-12-17T17:39:37+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797529177.181609",
+      "summary_character_count": 134,
+      "summary_japanese": "Ni触媒不斉還元的付加を用いるDKRにより、aryl iodidesとo-hydroxy aryl-vinyl aldehydesから軸性・中心性キラルvinylarenesを合成した。in situ生成Zn(II)塩がLewis酸としてジアステレオ選択性を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel-Catalyzed Reductive Addition Reaction"
     },
     "10.1002/anie-26-24876": {
       "doi": "10.1002/anie-26-24876",
@@ -24691,6 +24705,19 @@
       "summary_used_fallback": false,
       "title": "Self-assembly of indolocarbazole Pt 2 L 4 cages for red light photocatalytic reduction of sulfonylazides to sulfonamides"
     },
+    "10.1039/d6ce00600k": {
+      "doi": "10.1039/d6ce00600k",
+      "posted_at": "2026-12-17T17:39:49+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797529189.488259",
+      "summary_character_count": 88,
+      "summary_japanese": "N5O4供与性acylhydrazone macrocyclesの環サイズ系列を対象に、構造的特徴と酸化還元挙動を比較し、環サイズにわたる系統的な構造―物性相関を明らかにした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Influence of macrocyclic ring size on the structural features and redox behaviour of N 5 O 4 -donor acylhydrazone macrocycles"
+    },
     "10.1039/d6cp03286a": {
       "doi": "10.1039/d6cp03286a",
       "posted_at": "2026-12-15T15:16:01+00:00",
@@ -24846,6 +24873,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality transfer from molecularly dispersed versus supramolecularly assembled chiral inducers to achiral conjugated polymer semiconductors"
+    },
+    "10.1039/d6mh01818a": {
+      "doi": "10.1039/d6mh01818a",
+      "posted_at": "2026-12-17T17:39:22+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797529162.639709",
+      "summary_character_count": 110,
+      "summary_japanese": "拡張π共役pyrene有機カチオンを用いた2D chiral hybrid perovskite薄膜を設計し、CD活性を維持したまま76%RHで100日超の安定性と、MBA系より60–80 °C高い熱分解閾値を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Twist and resist: enhancing the stability of chiral hybrid perovskites through organic cations with extended conjugation while maintaining optical activity"
     },
     "10.1039/d6mh02135b": {
       "doi": "10.1039/d6mh02135b",
@@ -32256,6 +32296,19 @@
       "summary_used_fallback": false,
       "title": "Light-Driven Transformation of Chiral Plasmonic Assemblies into Helical Metal Nanostructures: from Dipole-Dipole Regime to Continuous Chiral Plasmons"
     },
+    "10.26434/chemrxiv.15014083/v1": {
+      "doi": "10.26434/chemrxiv.15014083/v1",
+      "posted_at": "2026-12-17T17:39:28+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797529168.779019",
+      "summary_character_count": 111,
+      "summary_japanese": "点不斉中心をもつovercrowded alkeneと[5]carboheliceneを融合し、光化学・熱的ラチェット4段階機構で(P)/(M)ヘリシティを波長選択的にほぼ定量的かつ可逆に反転するP型光スイッチを開発した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Bidirectional On-Demand Photo-Inversion of [5]Carbohelicene Helicity"
+    },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
       "posted_at": "2026-08-12T05:46:22+00:00",
@@ -32593,6 +32646,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Impact of CPPs on primary human NK cell CQAs during cell expansion - an experimental study using design of experiments"
+    },
+    "10.3389/fchem.2026.1868257": {
+      "doi": "10.3389/fchem.2026.1868257",
+      "posted_at": "2026-12-17T17:39:43+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797529183.119129",
+      "summary_character_count": 126,
+      "summary_japanese": "超分子化学用macrocycleの合成負荷を、総工程数と総収率で定量化し、55件の合成例からGreen（1–4工程）、Yellow（5–9工程）、Red（≥10工程）および市販品のBlue分類を提案した。約5・10工程で平均総収率の顕著な低下も示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthetic complexity of macrocycles for supramolecular chemistry: the practicality dimension"
     },
     "10.3389/fchem.2026.1924748": {
       "doi": "10.3389/fchem.2026.1924748",
