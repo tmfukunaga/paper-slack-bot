@@ -31,7 +31,7 @@
     "2026-12-15": 5,
     "2026-12-16": 10,
     "2026-12-17": 15,
-    "2026-12-18": 20
+    "2026-12-18": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -21844,6 +21844,19 @@
       "summary_used_fallback": false,
       "title": "Supramolecular Hexaphyrin Cage: Cooperative Guest Binding and Reversible Aromaticity Switching by Proton-Coupled Electron Transfer"
     },
+    "10.1021/jacs.6c21657": {
+      "doi": "10.1021/jacs.6c21657",
+      "posted_at": "2026-12-18T12:46:46+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797598006.595999",
+      "summary_character_count": 85,
+      "summary_japanese": "完全キラル共重合体において、2種のキラルコモノマーの配座組成を独立かつ直交的に変調し、配座情報の伝達方向とsergeant-and-soldier効果を相互に切り替えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Bidirectional Sergeant-Soldier Effects in Fully Chiral Copolymers"
+    },
     "10.1021/jacs.6c21739": {
       "doi": "10.1021/jacs.6c21739",
       "posted_at": "2026-12-10T03:02:10+00:00",
@@ -21856,6 +21869,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Selective Fluorine Decoration Programs Multiguest Encapsulation in Supramolecular Nanocages"
+    },
+    "10.1021/jacs.6c22307": {
+      "doi": "10.1021/jacs.6c22307",
+      "posted_at": "2026-12-18T12:46:24+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797597984.892379",
+      "summary_character_count": 112,
+      "summary_japanese": "嵩高いキラル空間をもつロジウム触媒で、無置換[2.2]PCPのdirecting-group-free不斉aryl C-H carbene insertionを達成し、高収率・高エナンチオ選択性で平面キラル誘導体を合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective Aryl C-H Functionalization of [2.2]Paracyclophanes"
     },
     "10.1021/jacs.6c22486": {
       "doi": "10.1021/jacs.6c22486",
@@ -24249,6 +24275,19 @@
       "summary_used_fallback": false,
       "title": "Impact of penetrating and non-penetrating cracks on TVMS and dynamic response of helical gears"
     },
+    "10.1038/s41598-026-84463-6": {
+      "doi": "10.1038/s41598-026-84463-6",
+      "posted_at": "2026-12-18T12:46:33+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797597993.501599",
+      "summary_character_count": 292,
+      "summary_japanese": "A Ca2+-selective triazole-crown ether, [DBC][OTf], cooperated with CaI2 to enhance CO2/epoxide cycloaddition at substoichiometric ligand loading. At 0.25 mol% ligand and 2.5 mol% CaI2, propylene oxide achieved at least 99% conversion within 10 h, with 98% selectivity for propylene carbonate.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "A Ca2+-selective triazole-crown ether enhances CaI2-catalyzed CO2/epoxide cycloaddition at substoichiometric ligand loading"
+    },
     "10.1038/s41929-026-01643-3": {
       "doi": "10.1038/s41929-026-01643-3",
       "posted_at": "2026-11-26T03:34:47+00:00",
@@ -25392,6 +25431,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Solvent-programmable organocatalyzed group transfer copolymerization (O-GTcP) of muconate esters: from statistical control to copolymerization-induced self-assembly"
+    },
+    "10.1039/d6sc05991k": {
+      "doi": "10.1039/d6sc05991k",
+      "posted_at": "2026-12-18T12:46:38+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797597998.799829",
+      "summary_character_count": 89,
+      "summary_japanese": "単純な多価イミダゾリウム大環状分子は、PFOSのスルホン酸基を包蔵して凝集体を形成し、ろ過1回で99.8%を除去した。色素との組合せでLOD ≤48 nMの選択的検出も実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Perfluorooctanesulfonate detection and removal with simple imidazolium macrocycles"
     },
     "10.1039/d6sc06038b": {
       "doi": "10.1039/d6sc06038b",
@@ -35401,6 +35453,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Helical-to-Fan Transitions under Magnetic Fields in the Noncentrosymmetric Tetragonal Magnet EuRhGe 3"
+    },
+    "10.7566/jpsj.96.013705": {
+      "doi": "10.7566/jpsj.96.013705",
+      "posted_at": "2026-12-18T12:46:15+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797597975.880379",
+      "summary_character_count": 106,
+      "summary_japanese": "局所原子電荷分布のキラリティーを電気多極子Qlmで判定し、11の結晶学的キラル点群の左右を識別する最低ランク成分を同定した。s-p-d-f基底の電荷密度はrank 6までで、C6、D6、Oの掌性を符号化できない。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Atomic Charge Chirality from Electric Multipoles"
     },
     "10.7759/cureus.114278": {
       "doi": "10.7759/cureus.114278",
