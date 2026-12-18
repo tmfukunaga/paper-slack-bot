@@ -31,7 +31,7 @@
     "2026-12-15": 5,
     "2026-12-16": 10,
     "2026-12-17": 15,
-    "2026-12-18": 15
+    "2026-12-18": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13058,6 +13058,19 @@
       "summary_used_fallback": false,
       "title": "Transition Dipole Moment Engineering of Achiral Dichroic Dyes: New Strategies for Regulating Circularly Polarized Luminescence in Chiral Liquid Crystals"
     },
+    "10.1021/acs.accounts.6c00698": {
+      "doi": "10.1021/acs.accounts.6c00698",
+      "posted_at": "2026-12-18T11:59:08+00:00",
+      "score": 37,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797595147.977569",
+      "summary_character_count": 102,
+      "summary_japanese": "軸性キラルbiarylから構築した共役分子corralは、深さ1.0 nm超の管状芳香族空孔とπ共役骨格を統合し、高親和性分子認識、キロプティカル・レドックス・磁気特性を示す。設計、合成、機能を概説する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Biaryl-Based Molecular Corrals: Integrating Chiral Electronic Functions with High-Affinity Molecular Recognition"
+    },
     "10.1021/acs.accounts.6c00729": {
       "doi": "10.1021/acs.accounts.6c00729",
       "posted_at": "2026-11-04T19:21:17+00:00",
@@ -17027,6 +17040,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Organocatalytic Asymmetric Construction of Spiro[isoindoline-1,3′-phenanthro[4,3- f]chromen]-3-ones Bearing Central and Helical Chirality from α-(3-Isoindolinonyl)propargylic Alcohols"
+    },
+    "10.1021/acs.orglett.6c04867": {
+      "doi": "10.1021/acs.orglett.6c04867",
+      "posted_at": "2026-12-18T11:59:28+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797595168.325699",
+      "summary_character_count": 357,
+      "summary_japanese": "CPA-catalyzed asymmetric condensation of 1,2-dicarbonyl compounds with arylhydrazines afforded conformationally rigid, inherently chiral hydrazones in excellent yields and high enantioselectivity. Subsequent reduction, condensation, and oxidation converted a representative product into oxazole analogues of tetraphenylene bearing solely inherent chirality.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Synthesis of Inherently Chiral Oxazole Analogues of Tetraphenylene through Asymmetric Condensation and Diversification of 1,2-Dicarbonyl Compounds"
     },
     "10.1021/acsabm.6c00819": {
       "doi": "10.1021/acsabm.6c00819",
@@ -25484,6 +25510,19 @@
       "summary_used_fallback": false,
       "title": "Paving the way towards a compact complete chiroptical toolbox"
     },
+    "10.1039/d6sc07093k": {
+      "doi": "10.1039/d6sc07093k",
+      "posted_at": "2026-12-18T11:59:32+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797595172.702829",
+      "summary_character_count": 92,
+      "summary_japanese": "六員環cyclic iodonium saltsの室温開環二重カルボニル化により、高い立体・位置選択性と優れた収率で軸不斉α-ketoamide diaryl ethersを合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective synthesis of axially chiral α-ketoamide diaryl ethers via asymmetric double carbonylation of cyclic iodonium salts"
+    },
     "10.1039/d6sc07149j": {
       "doi": "10.1039/d6sc07149j",
       "posted_at": "2026-12-12T18:13:45+00:00",
@@ -25535,6 +25574,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Programming complex pathway-driven self-assemblies in a minimal supramolecular biopolymer model"
+    },
+    "10.1039/d6tc03460h": {
+      "doi": "10.1039/d6tc03460h",
+      "posted_at": "2026-12-18T11:59:18+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797595158.667689",
+      "summary_character_count": 99,
+      "summary_japanese": "キラル超分子ゲルをキラリティーの起源別に分類し、調製法と自己集合がキロプティカル特性を制御する機構を概説するとともに、バイオメディシンおよびオプトエレクトロニクスへの応用を取り上げるレビューである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Progress in the preparation, performance regulation and applications of chiral gels"
     },
     "10.1051/e3sconf/202672802001/pdf": {
       "doi": "10.1051/e3sconf/202672802001/pdf",
@@ -32424,6 +32476,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Empty Ring Rule: An Aromaticity-Based Framework for Predictive pi-Network Engineering"
+    },
+    "10.26434/chemrxiv.15014171/v1": {
+      "doi": "10.26434/chemrxiv.15014171/v1",
+      "posted_at": "2026-12-18T11:59:13+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797595153.510969",
+      "summary_character_count": 109,
+      "summary_japanese": "phenolic分子結晶のO-H⋯O鎖とπ⋯π相互作用異方性、超分子キラリティを統合したスクリーニングで、3種の柔軟性結晶を含む4種の圧電結晶を発見し、d33は4–12 pm/V、開放電圧は1.5–5.5 Vを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Rational discovery of flexible molecular piezoelectrics by integrating interaction anisotropy with supramolecular chirality"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
