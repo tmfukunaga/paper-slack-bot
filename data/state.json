@@ -32,7 +32,7 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 5
+    "2026-12-19": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -18121,6 +18121,19 @@
       "summary_used_fallback": false,
       "title": "Rhodium-Catalyzed Asymmetric Hydroformylation of Vinyl Ethers as a Key Step in the Synthesis of Chiral Fine Chemicals"
     },
+    "10.1021/acscatal.6c07268": {
+      "doi": "10.1021/acscatal.6c07268",
+      "posted_at": "2026-12-18T19:46:11+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797623171.379169",
+      "summary_character_count": 124,
+      "summary_japanese": "saddle-shaped非芳香族tribenzo[b,d,f]azocinesへのEDA複合体媒介Minisci型反応により、DKRと不斉ラジカル付加を一段階で行い、最大98%収率、99:1 erで固有キラルazaheterocyclesを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synergistic Photoredox/Chiral Brønsted Acid Catalysis Enables Enantioselective Radical Access to Inherently Chiral Azaheterocycles"
+    },
     "10.1021/acscatal.6c07270": {
       "doi": "10.1021/acscatal.6c07270",
       "posted_at": "2026-10-18T04:35:14+00:00",
@@ -24081,6 +24094,19 @@
       "summary_used_fallback": false,
       "title": "Nonlinear circular dichroism reveals the local Berry curvature"
     },
+    "10.1038/s41566-026-02071-2": {
+      "doi": "10.1038/s41566-026-02071-2",
+      "posted_at": "2026-12-18T19:46:21+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797623181.694709",
+      "summary_character_count": 112,
+      "summary_japanese": "chiral ferroelectric nematicsのヘリカル非線形光学流体でピッチを設計し、準位相整合SPDCを実現した。明るさ5,801.6 Hz∙mW−1と最大22.6 dBの双光子生成アイソレーションを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Non-reciprocal quantum photon-pair source with chiral ferroelectric nematics"
+    },
     "10.1038/s41586-026-10845-5": {
       "doi": "10.1038/s41586-026-10845-5",
       "posted_at": "2026-07-31T06:06:23+00:00",
@@ -26252,6 +26278,19 @@
       "summary_used_fallback": false,
       "title": "Self-alignment unwraps the spiraling of a chiral active Brownian polymer"
     },
+    "10.1063/5.0359957": {
+      "doi": "10.1063/5.0359957",
+      "posted_at": "2026-12-18T19:46:25+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797623185.602559",
+      "summary_character_count": 100,
+      "summary_japanese": "α-MoO3/VO2/Ag三層膜で、α-MoO3の面内異方性とVO2相転移を利用し、形状変更なしに中赤外の円二色性を波長選択的に切替えた。VO2金属分率の調整でCDを0.06～0.97に連続制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Lithography-free wavelength-selective chiral thermal emission via α -MoO3/VO2/Ag trilayer with phase-change switching"
+    },
     "10.1063/5.0361132": {
       "doi": "10.1063/5.0361132",
       "posted_at": "2026-12-06T05:48:32+00:00",
@@ -27942,6 +27981,19 @@
       "summary_used_fallback": false,
       "title": "Altermagnetism revealed by polarized neutrons in MnF 2"
     },
+    "10.1126/science.aec6639": {
+      "doi": "10.1126/science.aec6639",
+      "posted_at": "2026-12-18T19:46:05+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797623165.059049",
+      "summary_character_count": 98,
+      "summary_japanese": "前処理系と三次元電子回折を統合した吸着結晶学により、DNL-6とSTI型ゼオライトの圧力依存構造・吸着種位置を解析し、DNL-6のカチオン支配的二相共存とSTI型のカチオン可変骨格柔軟性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites"
+    },
     "10.1126/science.aeh1429": {
       "doi": "10.1126/science.aeh1429",
       "posted_at": "2026-07-19T09:12:25+00:00",
@@ -29423,6 +29475,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Nonlinear Out-of-Equilibrium Thermoelectric Effects in Laser-Driven Rotating Ferromagnets: Magnetic Memory and Chiral Rectification"
+    },
+    "10.20944/preprints202612.1773.v1": {
+      "doi": "10.20944/preprints202612.1773.v1",
+      "posted_at": "2026-12-18T19:46:18+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797623178.029189",
+      "summary_character_count": 131,
+      "summary_japanese": "分子長スケール変調を示すネマチック相は局所的に二軸性・極性をもち、形状キラリティーを生じる。理論・シミュレーションは、nanoscale polar-twisted orderが連続体弾性変形でなく分子充填に由来し、NPT modelで記述されることを支持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Polar Order and Chiral Modulations in Nematics"
     },
     "10.21203/rs.3.rs-8639072/v1": {
       "doi": "10.21203/rs.3.rs-8639072/v1",

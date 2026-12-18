@@ -1,15 +1,15 @@
 {
-  "latest_slot": "2026-12-19T00:00:00+09:00",
+  "latest_slot": "2026-12-19T03:00:00+09:00",
   "latest_status": {
-    "eligible_count": 85,
-    "finished_at": "2026-12-18T17:35:24+00:00",
+    "eligible_count": 80,
+    "finished_at": "2026-12-18T19:46:26+00:00",
     "posted_count": 5,
     "reason": "posted",
     "return_code": 0,
     "run_cap": 5,
-    "scheduled_slot": "2026-12-19T00:00:00+09:00",
+    "scheduled_slot": "2026-12-19T03:00:00+09:00",
     "selected_count": 5,
-    "started_at": "2026-12-18T17:34:07+00:00",
+    "started_at": "2026-12-18T19:45:27+00:00",
     "status": "success",
     "summary_failure_count": 0
   },
@@ -518,6 +518,19 @@
       "scheduled_slot": "2026-12-19T00:00:00+09:00",
       "selected_count": 5,
       "started_at": "2026-12-18T17:34:07+00:00",
+      "status": "success",
+      "summary_failure_count": 0
+    },
+    "2026-12-19T03:00:00+09:00": {
+      "eligible_count": 80,
+      "finished_at": "2026-12-18T19:46:26+00:00",
+      "posted_count": 5,
+      "reason": "posted",
+      "return_code": 0,
+      "run_cap": 5,
+      "scheduled_slot": "2026-12-19T03:00:00+09:00",
+      "selected_count": 5,
+      "started_at": "2026-12-18T19:45:27+00:00",
       "status": "success",
       "summary_failure_count": 0
     }
