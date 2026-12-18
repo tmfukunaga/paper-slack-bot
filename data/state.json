@@ -31,7 +31,8 @@
     "2026-12-15": 5,
     "2026-12-16": 10,
     "2026-12-17": 15,
-    "2026-12-18": 25
+    "2026-12-18": 25,
+    "2026-12-19": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -24990,6 +24991,19 @@
       "summary_used_fallback": true,
       "title": "Universal in situ strategy for chiral/achiral perovskite bulk heterojunctions via hydrophilic chemical environment sculpting"
     },
+    "10.1039/d6mh01612j": {
+      "doi": "10.1039/d6mh01612j",
+      "posted_at": "2026-12-18T17:35:02+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797615302.404419",
+      "summary_character_count": 123,
+      "summary_japanese": "キラルbinaphthyl organoboron発光体とPVAの相互作用を水素結合・動的borate esterで強化し、R-BBOH-PVAは寿命967.51 ms、量子収率5.73%、円偏光RTPを示し、可逆的アンモニア・熱応答も発現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synergistically enhancing room-temperature phosphorescence, circularly polarized luminescence, and stimuli responsiveness through luminogen-polymer interaction engineering"
+    },
     "10.1039/d6mh01646d": {
       "doi": "10.1039/d6mh01646d",
       "posted_at": "2026-11-16T21:38:58+00:00",
@@ -25002,6 +25016,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality transfer from molecularly dispersed versus supramolecularly assembled chiral inducers to achiral conjugated polymer semiconductors"
+    },
+    "10.1039/d6mh01697a": {
+      "doi": "10.1039/d6mh01697a",
+      "posted_at": "2026-12-18T17:35:14+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797615314.593129",
+      "summary_character_count": 103,
+      "summary_japanese": "force map mc-AFMを導入し、強いキロプト光学効果を示すキラルポリマーブレンド薄膜のスピン偏極をナノスケールで測定した。キラルペロブスカイトとの比較で、両系は45–50%のMRCISSを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nanoscale mapping of spin dependent charge transport in chiral semiconductors"
     },
     "10.1039/d6mh01818a": {
       "doi": "10.1039/d6mh01818a",
@@ -25119,6 +25146,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dynamic Se-N bond enables nanobelt-to-chiral twist conversion in pyridyl amphiphile assemblies"
+    },
+    "10.1039/d6nr04685a": {
+      "doi": "10.1039/d6nr04685a",
+      "posted_at": "2026-12-18T17:35:23+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797615323.120299",
+      "summary_character_count": 370,
+      "summary_japanese": "This work addresses design strategies for reconfigurable structural handedness in chiral inorganic nanostructures, whose resonantly enhanced chiroptical responses can exceed those of chiral molecules by orders of magnitude. It aims to enable dynamic control of these enhanced chiroptical properties, overcoming the typically fixed handedness of inorganic nanostructures.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Beyond Static Chirality: Reconfigurable Chirality in Inorganic Nanostructures"
     },
     "10.1039/d6ob01020b": {
       "doi": "10.1039/d6ob01020b",
@@ -25301,6 +25341,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral bone repair materials"
+    },
+    "10.1039/d6ra07234h": {
+      "doi": "10.1039/d6ra07234h",
+      "posted_at": "2026-12-18T17:35:08+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797615308.439439",
+      "summary_character_count": 122,
+      "summary_japanese": "キラル2次元ハイブリッドペロブスカイトをスピン軌道結合DFTで解析し、P21系のRashba結合は強い方向異方性を示す一方、P21/cラセミ体ではPT縮退により消失した。大域的反転対称性が応答の許容性を決め、ΔβinはαextRと強く関連した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Separating global symmetry and local octahedral distortion in Rashba spin textures of chiral two-dimensional hybrid perovskites"
     },
     "10.1039/d6ra09599b": {
       "doi": "10.1039/d6ra09599b",
@@ -26263,6 +26316,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Imaging real-space chiral rotation of flat-band states in helical trilayer graphene"
+    },
+    "10.1073/pnas.2622173123": {
+      "doi": "10.1073/pnas.2622173123",
+      "posted_at": "2026-12-18T17:34:56+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797615296.011329",
+      "summary_character_count": 118,
+      "summary_japanese": "水中でTPEの動的らせん性とペプチド点不斉を組み合わせ、pH誘起重合では異なるらせん性のnanofiberとnano-springを形成した。異性体共重合では約50% eeで全体らせん性を決めるmajority-rules効果を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "When chirality collides: From pathway complexity to emergent supramolecular asymmetry in peptide assemblies"
     },
     "10.1080/00107514.2026.2756790": {
       "doi": "10.1080/00107514.2026.2756790",
