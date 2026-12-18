@@ -32,7 +32,7 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 10
+    "2026-12-19": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2362,6 +2362,19 @@
       "summary_used_fallback": false,
       "title": "Multipolar Coupling Engineered by Normalized Geometric Torsion for Enhanced Chiral Plasmonic Responses"
     },
+    "10.1002/ange-26-23660": {
+      "doi": "10.1002/ange-26-23660",
+      "posted_at": "2026-12-18T21:36:09+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797629769.799089",
+      "summary_character_count": 363,
+      "summary_japanese": "A dynamic kinetic resolution based on Ni-catalyzed asymmetric reductive addition of aryl iodides to o-hydroxy aryl-vinyl aldehydes afforded axially and centrally chiral vinylarenes with high diastereo- and enantioselectivity. Mechanistic studies and DFT calculations showed that in situ generated Zn(II) salts act as Lewis acids that control diastereoselectivity.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel-Catalyzed Reductive Addition Reaction"
+    },
     "10.1002/ange-26-24876": {
       "doi": "10.1002/ange-26-24876",
       "posted_at": "2026-12-06T00:06:17+00:00",
@@ -4122,6 +4135,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Cooperative Catalysis-Enabled Asymmetric Synthesis of Heterohelicenes Bearing Dual Helical and Axial Allene Chirality"
+    },
+    "10.1002/anie-26-26015": {
+      "doi": "10.1002/anie-26-26015",
+      "posted_at": "2026-12-18T21:36:19+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797629779.137739",
+      "summary_character_count": 115,
+      "summary_japanese": "bisoxazoline配位Cu触媒により、racemic α-substituted 1,2-diketonesのbenzilic ester rearrangementを動的速度論的不斉化し、連続不斉中心を高選択的に構築した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamic Kinetic Asymmetric 1,2-Rearrangement Enabled the Construction of Contiguous Stereocenters"
     },
     "10.1002/anie.1026671": {
       "doi": "10.1002/anie.1026671",
@@ -12239,6 +12265,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Superior flexible Zn-ion battery using vanadium oxide nanobelts cathode enables medium temperature range and ultrafast Zn2+ intercalation"
+    },
+    "10.1016/j.jpowsour.2026.242233": {
+      "doi": "10.1016/j.jpowsour.2026.242233",
+      "posted_at": "2026-12-18T21:36:00+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797629759.973749",
+      "summary_character_count": 115,
+      "summary_japanese": "エレクトロスピニングと熱処理で、graphene含有Mn置換CoFe2O4 nanodotsをdual-carbon nanobeltsに担持した負極を作製し、lithium-free LIHCで163 Wh kg−1を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Medium-entropy Mn-substituted CoFe2O4@dual-carbon ultrathin nanobelts as high-performance negative electrodes for lithium-ion hybrid capacitors"
     },
     "10.1016/j.marstruc.2026.104255": {
       "doi": "10.1016/j.marstruc.2026.104255",
@@ -28878,6 +28917,19 @@
       "summary_used_fallback": true,
       "title": "Quantum Interference Amplifies Weak Chirality into Giant Quantum Nonreciprocity"
     },
+    "10.1364/prj.615051": {
+      "doi": "10.1364/prj.615051",
+      "posted_at": "2026-12-18T21:35:48+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797629748.270139",
+      "summary_character_count": 118,
+      "summary_japanese": "液晶統合非Hermitianメタサーフェスで、液晶分子の回転角を電気制御し、共鳴周波数・結合強度・損失率を連続変調した。散乱Jones行列理論と固有状態解析により、単一・二重EPの生成消滅と逆キラリティ固有状態の可逆制御を数値実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dynamic exceptional point evolution and chirality inversion via liquid-crystal-integrated topological metasurfaces"
+    },
     "10.1364/prj.616823": {
       "doi": "10.1364/prj.616823",
       "posted_at": "2026-11-21T18:41:45+00:00",
@@ -33504,6 +33556,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Why Homochirality in Biology? Coherent Water as a Morphogenetic Dynamic Mold Down to the Molecular Level: A QED Perspective"
+    },
+    "10.3390/e28121394": {
+      "doi": "10.3390/e28121394",
+      "posted_at": "2026-12-18T21:35:54+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797629754.139679",
+      "summary_character_count": 125,
+      "summary_japanese": "実ハミルトニアンで磁束のない相互作用系において、散逸トンネルで生じる軌道擬スピンを非共線Lamb場が歳差運動させ、scalar spin chiralityと循環電流を生成・バイアス反転する機構を示した。HEOM計算で低バイアス反転の存続を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Scalar Spin Chirality from Dissipative Pumping and Lamb-Shift Precession"
     },
     "10.3390/eng7080423": {
       "doi": "10.3390/eng7080423",
