@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-16": 16,
     "2026-11-17": 16,
     "2026-11-18": 20,
     "2026-11-19": 15,
@@ -32,7 +31,7 @@
     "2026-12-15": 5,
     "2026-12-16": 10,
     "2026-12-17": 15,
-    "2026-12-18": 10
+    "2026-12-18": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4031,6 +4030,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "From Molecular Recognition to Selective Separation: How Do Macrocyclic Hosts Work?"
+    },
+    "10.1002/anie-26-23009": {
+      "doi": "10.1002/anie-26-23009",
+      "posted_at": "2026-12-18T03:55:27+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797566127.743669",
+      "summary_character_count": 98,
+      "summary_japanese": "中心骨格を一定にしたC2～C18側鎖をもつπ拡張Pt(II)錯体群を設計し、非極性媒体で側鎖長が分子充填と会合経路を制御することを示した。短鎖はAgg1、中鎖はAgg2、長鎖はAgg3を形成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Side Chain Length-Regulated Supramolecular Polymerization"
     },
     "10.1002/anie-26-23076": {
       "doi": "10.1002/anie-26-23076",
@@ -21455,6 +21467,19 @@
       "summary_used_fallback": true,
       "title": "Bipyridine-Crown Ethers: A Dual Platform for Active Template CuAAC and Crown Ether-Mediated Synthesis of Rotaxanes and Catenanes"
     },
+    "10.1021/jacs.6c17612": {
+      "doi": "10.1021/jacs.6c17612",
+      "posted_at": "2026-12-18T03:55:32+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797566132.154529",
+      "summary_character_count": 97,
+      "summary_japanese": "エナンチオマー純粋SWCNTドナーとPDIアクセプター間のDNA架橋ヘテロ接合を系統的に改変し、DNAの巻き方向とSWCNT上のキラル構造が光誘起電荷移動のCISSに大きく寄与することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin-Selective Photoinduced Charge Transfer across Chiral-Chiral Donor/Acceptor Heterojunctions"
+    },
     "10.1021/jacs.6c17644": {
       "doi": "10.1021/jacs.6c17644",
       "posted_at": "2026-09-24T03:08:19+00:00",
@@ -32309,6 +32334,32 @@
       "summary_used_fallback": false,
       "title": "Testing molecular preference against function in lectin-like macrocycles"
     },
+    "10.26434/chemrxiv.15014009/v1": {
+      "doi": "10.26434/chemrxiv.15014009/v1",
+      "posted_at": "2026-12-18T03:55:36+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797566136.195029",
+      "summary_character_count": 118,
+      "summary_japanese": "キラル吸着ドメインの分光・顕微鏡回復性をモデル化し、異方性輸送、スペクトル識別性、トポロジーの影響を解析した。輸送による局所eeの平滑化や増強ホットスポットの偽像を示し、cysteine/Au(110)-(1×2)の観測条件を提示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Recoverability of chiral adsorption domains in surface spectroscopy and microscopy: Anisotropic transport, spectral identifiability, and topology"
+    },
+    "10.26434/chemrxiv.15014010/v1": {
+      "doi": "10.26434/chemrxiv.15014010/v1",
+      "posted_at": "2026-12-18T03:55:40+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797566140.429669",
+      "summary_character_count": 104,
+      "summary_japanese": "前生物的分子進化における構造遺伝を、混合・ラセミ化・協同的複製のモデルで解析した。幾何は混合への耐性を与えるが、遺伝にはJ≳1.25 kTの協同的コピーと正味の繁殖優位が必要で、生命のキラリティーは選べない。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Physical Limits of Structural Heredity in Prebiotic Molecular Evolution: Geometry, Cooperative Copying, and Chiral Order"
+    },
     "10.26434/chemrxiv.15014035/v1": {
       "doi": "10.26434/chemrxiv.15014035/v1",
       "posted_at": "2026-12-16T08:22:34+00:00",
@@ -33790,6 +33841,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Vancomycin-Stabilized Copper Nanoclusters: Isolation by Solid-Phase Extraction and Application in Chiral Capillary Electrophoresis"
+    },
+    "10.3390/nano16241647": {
+      "doi": "10.3390/nano16241647",
+      "posted_at": "2026-12-18T03:55:46+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797566146.579569",
+      "summary_character_count": 371,
+      "summary_japanese": "Dendronized pillar[5]arenes bearing thioether, amide, and amine groups were used to synthesize and passivate sulfur quantum dots, yielding blue-fluorescent particles with hydrodynamic diameters of 5.6–8.7 nm. The diethylenetriamine derivative gave the best properties, and AP[5]A 4-SQDs showed selective optical recognition of 5-fluorouracil through apparent 1:1 binding.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Dendronized Pillar[5]arenes for the Passivation of Sulfur Quantum Dots: Synthesis and Supramolecular Binding of Fluorouracil"
     },
     "10.3390/opt7060079": {
       "doi": "10.3390/opt7060079",
