@@ -31,7 +31,7 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 25
+    "2026-12-19": 30
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4121,6 +4121,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel-Catalyzed Reductive Addition Reaction"
+    },
+    "10.1002/anie-26-24663": {
+      "doi": "10.1002/anie-26-24663",
+      "posted_at": "2026-12-19T09:14:16+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797671656.030949",
+      "summary_character_count": 129,
+      "summary_japanese": "相補的ArF-Ar基をもつ角型カルコゲニドtectonから、溶媒・置換基・カルコゲンで3種のNAC相を選択的に設計した。DFT/QTAIM解析により、CHCl3吸着で協同的なcross-shaped→herringbone開孔と細孔容積6.8倍増大を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From Serendipity to Design: Three-State Nonporous Adaptive Molecular Crystals From a Single Ar F -Ar Chalcogenide Tecton"
     },
     "10.1002/anie-26-24876": {
       "doi": "10.1002/anie-26-24876",
@@ -11518,6 +11531,19 @@
       "summary_used_fallback": false,
       "title": "Hierarchical chiral core-shell FM/CNF@P-CoFe composite fibers for broadband microwave absorption via guide-capture-dissipate"
     },
+    "10.1007/s42114-026-02224-5": {
+      "doi": "10.1007/s42114-026-02224-5",
+      "posted_at": "2026-12-19T09:14:21+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797671661.628789",
+      "summary_character_count": 85,
+      "summary_japanese": "セルロース・リグニン・tannic acidの水素結合自己集合で竹由来CTL filmを作製し、強度103 MPa、破断伸び44%と、再生後も91 MPaの強度を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Constructing high-strength biodegradable bamboo-based films through tannic acid-mediated hydrogen-bond-driven supramolecular self-assembly"
+    },
     "10.1007/s42452-026-09900-7": {
       "doi": "10.1007/s42452-026-09900-7",
       "posted_at": "2026-11-25T16:47:28+00:00",
@@ -18854,6 +18880,19 @@
       "summary_used_fallback": false,
       "title": "Unusual CD-ee Dependence in Self-Assembled Chiral Nanocomposites through Nanoparticle-Mediated Interactions"
     },
+    "10.1021/acsnano.6c19669": {
+      "doi": "10.1021/acsnano.6c19669",
+      "posted_at": "2026-12-19T09:14:32+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797671671.963469",
+      "summary_character_count": 411,
+      "summary_japanese": "A nanocatalytic assembly of Nitrogen-rich Carbon Dots and a fixed-handedness chiral phosphoric acid enabled enantiodivergent asymmetric transfer hydrogenation of α,β-unsaturated aldehydes. A subtle structural modification of the Hantzsch ester completely inverted enantioselectivity. Experiments and MD simulations indicated that London dispersion forces at the nanointerface control the face of hydride attack.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "A Subtle Twist: Supramolecular-Controlled Enantiodivergence Driven by Nano-Catalytic Assemblies"
+    },
     "10.1021/acsnanoscienceau.6c00082": {
       "doi": "10.1021/acsnanoscienceau.6c00082",
       "posted_at": "2026-07-20T21:14:53+00:00",
@@ -25718,6 +25757,19 @@
       "summary_used_fallback": false,
       "title": "Conformationally locked planar-chiral single- and double-bridged perylene diimides with highly twisted structures: topology-controlled synthesis and chiroptical properties"
     },
+    "10.1039/d6sc06414k": {
+      "doi": "10.1039/d6sc06414k",
+      "posted_at": "2026-12-19T09:14:38+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797671678.092589",
+      "summary_character_count": 134,
+      "summary_japanese": "可視光・有機光触媒でα-bromo N-acyl sulfinamidesを還元し、α-carbonyl radicalの分子内aryl移動により四級炭素中心を主とするα-aryl amidesを合成した。キラル基質では最大99:1 erの硫黄‐炭素不斉転写を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Reductive sulfinyl Smiles-Truce rearrangement of α-bromoamides to α-aryl quaternary centers"
+    },
     "10.1039/d6sc06418c": {
       "doi": "10.1039/d6sc06418c",
       "posted_at": "2026-12-04T14:20:07+00:00",
@@ -25821,6 +25873,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Urea-Directed Chiral Phosphoric Acid Catalysis Enables Highly Enantioselective Deracemization of Allylic Alcohols"
+    },
+    "10.1039/d6sc07607f": {
+      "doi": "10.1039/d6sc07607f",
+      "posted_at": "2026-12-19T09:14:48+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797671688.520309",
+      "summary_character_count": 125,
+      "summary_japanese": "嵩高いキラルNHC配位子を用いる銅触媒で、末端alleneをone-pot cyanoborylation-hydroborationにより三官能基化し、隣接2立体中心をもつ2-alkyl-3,4-diborylbutanenitrilesを与えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation"
     },
     "10.1039/d6sm01070a": {
       "doi": "10.1039/d6sm01070a",
