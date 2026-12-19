@@ -32,7 +32,7 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 10
+    "2026-12-20": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -15437,6 +15437,19 @@
       "summary_used_fallback": false,
       "title": "Tracking Chirality during Molecular Motor Photoisomerization via Simulated Time-Resolved Circular Dichroism"
     },
+    "10.1021/acs.jpclett.6c03586": {
+      "doi": "10.1021/acs.jpclett.6c03586",
+      "posted_at": "2026-12-19T23:44:01+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797723841.268799",
+      "summary_character_count": 118,
+      "summary_japanese": "MD、MSM、量子化学計算でdinuclear Pt(II) metallofoldamersを解析し、剛直なPt-(mPE)5は複数の折り畳み経路により遅い速度と青方偏移吸収を示し、n-Bu除去体は秩序スタックでECD強度が増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Rigidity Modulates Folding Kinetics and Structure-Property Relationships in Dinuclear Pt(II) Metallofoldamers"
+    },
     "10.1021/acs.langmuir.6c01158": {
       "doi": "10.1021/acs.langmuir.6c01158",
       "posted_at": "2026-07-23T03:04:22+00:00",
@@ -19153,6 +19166,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Memory-of-Chirality-Enabled Intramolecular Aldol Cyclization of Amino Acid-Derived Diketides: Stereoretentive Access to 4-Hydroxy-2-pyrrolidinones"
+    },
+    "10.1021/acsorginorgau.6c00111": {
+      "doi": "10.1021/acsorginorgau.6c00111",
+      "posted_at": "2026-12-19T23:43:50+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797723830.890629",
+      "summary_character_count": 131,
+      "summary_japanese": "inosineと2′-deoxyinosineをdiaryliodonium saltsでN-arylationし、Cu(OAc)2/Cs2CO3存在下でN置換が優先することを示した。一部生成物では新生N–C結合に由来するatropisomerismを観測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "N -Arylation of Inosine and 2′-Deoxyinosine with Diaryliodonium Salts and Atropisomerism of the Products"
     },
     "10.1021/acsphotonics.6c00778": {
       "doi": "10.1021/acsphotonics.6c00778",
@@ -25992,6 +26018,19 @@
       "summary_used_fallback": false,
       "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation"
     },
+    "10.1039/d6sc07826e": {
+      "doi": "10.1039/d6sc07826e",
+      "posted_at": "2026-12-19T23:43:56+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797723836.135909",
+      "summary_character_count": 131,
+      "summary_japanese": "mesityl基を持つ反芳香族[n]cyclodibenzopentalene（n=3–8）をPt/Au環化で合成し、狭い光学バンドギャップと多段可逆酸化還元を示した。［3］体は還元でradical anionとclosed-shell dianionを与えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Sterically overcrowded antiaromatic [n]cyclodibenzopentalenes and their radical anion and dianion"
+    },
     "10.1039/d6sm00681g": {
       "doi": "10.1039/d6sm00681g",
       "posted_at": "2026-12-19T19:07:48+00:00",
@@ -26459,6 +26498,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Enabling coherence of polarized spin and photon in chiral nanoclusters through chirality-mediated magnetization control"
+    },
+    "10.1063/5.0345616": {
+      "doi": "10.1063/5.0345616",
+      "posted_at": "2026-12-19T23:44:05+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797723845.894589",
+      "summary_character_count": 123,
+      "summary_japanese": "開殻ナノグラフェン二量体で、選択的なtip誘起脱水素化により交換結合Jを精密制御した。EOM-CCSDとHubbard模型解析により、triangulene二量体の脱水素化位置が一重項―三重項分裂を数meVから数十meVまで変調することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Controlling spin-12 antiferromagnetic interaction strength in nanographene dimers"
     },
     "10.1063/5.0346143": {
       "doi": "10.1063/5.0346143",
@@ -33049,6 +33101,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Rational discovery of flexible molecular piezoelectrics by integrating interaction anisotropy with supramolecular chirality"
+    },
+    "10.26434/chemrxiv.15014360/v1": {
+      "doi": "10.26434/chemrxiv.15014360/v1",
+      "posted_at": "2026-12-19T23:44:12+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797723852.794739",
+      "summary_character_count": 125,
+      "summary_japanese": "Ag(111)上でtetrachlorinated angular [3]phenyleneを環化二量化し、antikekuleneを合成・STM同定した。DFTはClar sextetを許さない大域的反磁性環電流がkekuleneの約3倍と示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Closing the (Antiaromatic) Cycle: On-Surface Synthesis and Imaging of Antikekulene"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
