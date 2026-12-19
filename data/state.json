@@ -31,7 +31,8 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 30
+    "2026-12-19": 30,
+    "2026-12-20": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -8905,6 +8906,19 @@
       "summary_used_fallback": false,
       "title": "Investigation of Chiral Copolymer Thin Films With Photoaligned Layers Using Müller Matrix and Circular Dichroism Spectroscopy"
     },
+    "10.1002/chir.70188": {
+      "doi": "10.1002/chir.70188",
+      "posted_at": "2026-12-19T15:02:22+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797692542.653119",
+      "summary_character_count": 97,
+      "summary_japanese": "キラルナノフィルムの調製法、キラリティ起源、光電・光磁気・イオン輸送特性を総説し、円二色性・SERSやナノチャネルイオン電流による核酸マーカー、キラル薬、アミノ酸などの検出応用と課題を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Nanofilms for Biosensing"
+    },
     "10.1002/cjoc.70674": {
       "doi": "10.1002/cjoc.70674",
       "posted_at": "2026-08-10T10:41:00+00:00",
@@ -17158,6 +17172,19 @@
       "summary_used_fallback": true,
       "title": "Synthesis of Inherently Chiral Oxazole Analogues of Tetraphenylene through Asymmetric Condensation and Diversification of 1,2-Dicarbonyl Compounds"
     },
+    "10.1021/acs.orglett.6c05022": {
+      "doi": "10.1021/acs.orglett.6c05022",
+      "posted_at": "2026-12-19T15:02:14+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797692534.674359",
+      "summary_character_count": 122,
+      "summary_japanese": "異なるBINOLモノマーのone-pot環化で不均一キラル大環状分子RR'・SS'を合成し、キラルアンモニウムゲストに最大7.94のエナンチオ選択性を示した。メチル化と均一系RRとの比較から、空孔幾何と結合部位配置・形状相補性の重要性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of Heterogeneous Chiral Macrocycles for Enantioselective Recognition"
+    },
     "10.1021/acsabm.6c00819": {
       "doi": "10.1021/acsabm.6c00819",
       "posted_at": "2026-08-15T19:01:46+00:00",
@@ -22039,6 +22066,19 @@
       "summary_used_fallback": false,
       "title": "Ion-Pairing-Induced Chirality Control in Dynamic Helical Pyrylium Salts: Molecular Design and Photophysical Properties"
     },
+    "10.1021/jacs.6c24239": {
+      "doi": "10.1021/jacs.6c24239",
+      "posted_at": "2026-12-19T15:01:57+00:00",
+      "score": 54,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797692517.374979",
+      "summary_character_count": 98,
+      "summary_japanese": "キラル有機カチオンと[NH4I6]5−骨格を幾何学的に整合させた二重固定超分子ネットワークで、3D金属フリーキラルペロブスカイトを構築し、PLQY 85.62%とglum −0.049を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Double-Locked Supramolecular Networking for Highly Efficient Circularly Polarized Luminescence in 3D Metal-Free Chiral Perovskite"
+    },
     "10.1021/jacsau.6c00661": {
       "doi": "10.1021/jacsau.6c00661",
       "posted_at": "2026-08-05T21:16:15+00:00",
@@ -25041,6 +25081,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Self-assembly of indolocarbazole Pt 2 L 4 cages for red light photocatalytic reduction of sulfonylazides to sulfonamides"
+    },
+    "10.1039/d6cc07304b": {
+      "doi": "10.1039/d6cc07304b",
+      "posted_at": "2026-12-19T15:02:10+00:00",
+      "score": 34,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797692529.970329",
+      "summary_character_count": 93,
+      "summary_japanese": "キラリティー誘起・センシングに用いるmacrocyclic arenesを対象に、複数の様式における動的キラル特性とその制御機構を概説し、代表的な分子系での最近の進展と今後の展望を示す。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Macrocyclic arenes for chirality induction and sensing: recent advances and perspectives"
     },
     "10.1039/d6ce00600k": {
       "doi": "10.1039/d6ce00600k",
@@ -29799,6 +29852,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Yang-Baxter equation for the chiral Potts model and integrable parafermions"
+    },
+    "10.2174/0115680266538762261209114215": {
+      "doi": "10.2174/0115680266538762261209114215",
+      "posted_at": "2026-12-19T15:02:02+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797692522.921709",
+      "summary_character_count": 120,
+      "summary_japanese": "軸性・平面キラリティーを持つ天然・合成化合物57種を概説し、atropisomer間で活性が10倍超異なる例やMOR作用が拮抗・作動で切り替わる例、atroposelective catalysisによる高エナンチオ富化足場合成を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Atropisomerism as a Drug Design Lever: Axially and Planarly Chiral Scaffolds from Natural Products to Clinical Candidates"
     },
     "10.2174/0118722121512330260923103526": {
       "doi": "10.2174/0118722121512330260923103526",
