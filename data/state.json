@@ -31,7 +31,7 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 20
+    "2026-12-19": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1268,6 +1268,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Hierarchical Chiral Spindle Microbeads for Full-Color Circularly Polarized Luminescence"
+    },
+    "10.1002/adma.76091": {
+      "doi": "10.1002/adma.76091",
+      "posted_at": "2026-12-19T03:51:58+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797652318.629729",
+      "summary_character_count": 91,
+      "summary_japanese": "キラル圧縮回転骨格と分割磁気リングを統合し、磁気トポロジーで正・準零・負剛性を選択、初期配向角で応答域を連続調整するメタユニットを開発した。非線形結合モデルは実験と定量的に一致した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Magnetic Programming of Chiral Mechanical Metamaterials"
     },
     "10.1002/adom.71455": {
       "doi": "10.1002/adom.71455",
@@ -14760,6 +14773,19 @@
       "summary_used_fallback": false,
       "title": "A Plug-and-Play Photoenzymatic Platform for the Asymmetric Synthesis of Chiral γ -Aryl Esters"
     },
+    "10.1021/acs.joc.6c02658": {
+      "doi": "10.1021/acs.joc.6c02658",
+      "posted_at": "2026-12-19T03:51:54+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797652314.606819",
+      "summary_character_count": 109,
+      "summary_japanese": "末端アルキンを可視光・金属フリーのトリフルオロメチル化ケトン化とRu触媒不斉移動水素化で直結し、中間体を単離せずキラルβ-trifluoromethyl alcoholsを53–82%収率、80～>99% eeで得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Telescoping Photochemical Trifluoromethylation and Asymmetric Transfer Hydrogenation for Synthesis of Chiral β-Trifluoromethyl Alcohols"
+    },
     "10.1021/acs.jpca.6c01773": {
       "doi": "10.1021/acs.jpca.6c01773",
       "posted_at": "2026-09-05T12:22:41+00:00",
@@ -24015,6 +24041,32 @@
       "summary_used_fallback": false,
       "title": "Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks"
     },
+    "10.1038/s41467-026-80226-z": {
+      "doi": "10.1038/s41467-026-80226-z",
+      "posted_at": "2026-12-19T03:52:04+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797652324.041789",
+      "summary_character_count": 131,
+      "summary_japanese": "His-NiNTAとDOPCを用い、可動な受容体・リガンドの協同的濃縮と超選択的結合により小胞自己集合の化学量論を制御した。FRET、Job plot、cryo-EM、ナノフローサイトメトリーで主に小胞二量体の形成を示し、熱力学計算で正の協同性の重要性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Cooperative receptor-ligand recruitment and superselectivity as control parameters in vesicle self-assembly"
+    },
+    "10.1038/s41467-026-80625-2": {
+      "doi": "10.1038/s41467-026-80625-2",
+      "posted_at": "2026-12-19T03:51:50+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797652310.026589",
+      "summary_character_count": 127,
+      "summary_japanese": "柔軟なtriphenylamine coreとimidazole／pyridine配位子を設計し、3-ravel、Solomon cage、organometallic cageを構築した。各集合体をSC-XRD、NMR、ESI-TOF-MSで解析した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis of molecular 3-ravel and Solomon cage"
+    },
     "10.1038/s41467-026-80806-z": {
       "doi": "10.1038/s41467-026-80806-z",
       "posted_at": "2026-12-11T09:15:30+00:00",
@@ -24638,6 +24690,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "The role of amide connectivity in the assembly and supramolecular stereomutation of truxenone triamides"
+    },
+    "10.1039/d6cc05886h": {
+      "doi": "10.1039/d6cc05886h",
+      "posted_at": "2026-12-19T03:52:11+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797652331.615299",
+      "summary_character_count": 112,
+      "summary_japanese": "cationic tribridged誘導体とcucurbit[8]urilから配座可変な2D超分子有機フレームワークを構築し、多相で寿命1.62 msのりん光と3-nitrotyrosineの選択的・超高感度検出を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Tunable conformations of supramolecular organic frameworks for multiphase phosphorescent 3-nitrotyrosine sensing"
     },
     "10.1039/d6cc05911b": {
       "doi": "10.1039/d6cc05911b",
