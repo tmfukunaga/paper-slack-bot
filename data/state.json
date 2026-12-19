@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-17": 16,
     "2026-11-18": 20,
     "2026-11-19": 15,
     "2026-11-20": 15,
@@ -32,7 +31,7 @@
     "2026-12-16": 10,
     "2026-12-17": 15,
     "2026-12-18": 25,
-    "2026-12-19": 15
+    "2026-12-19": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13761,6 +13760,19 @@
       "summary_used_fallback": false,
       "title": "Dual-Selector Biphasic Recognition Chiral Extraction for Naproxen Enantiomers: Experimental Evaluation and Molecular-Level Mechanism"
     },
+    "10.1021/acs.iecr.6c05298": {
+      "doi": "10.1021/acs.iecr.6c05298",
+      "posted_at": "2026-12-19T00:30:33+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797640233.730319",
+      "summary_character_count": 125,
+      "summary_japanese": "d-proline/ethylene glycol系CDESをibuprofenamideのCIDTに導入し、液相の(S,R)選択的相互作用とエピマー化・結晶化の連続連結により(S,S)を濃縮した。固体収率78.36%、de 95.12%を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Deep Eutectic Solvents Enable Crystallization-Induced Diastereomer Transformation of Racemic Ibuprofen"
+    },
     "10.1021/acs.inorgchem.6c01416": {
       "doi": "10.1021/acs.inorgchem.6c01416",
       "posted_at": "2026-08-08T04:19:06+00:00",
@@ -20428,6 +20440,19 @@
       "summary_used_fallback": false,
       "title": "Macrocycle Screening against the C-Terminal Region of CHD4 Uncovers Its Role as an Interaction Hub in the Formation of the Nucleosome Remodeling and Deacetylase Complex"
     },
+    "10.1021/jacs.6c11797": {
+      "doi": "10.1021/jacs.6c11797",
+      "posted_at": "2026-12-19T00:30:57+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797640257.906699",
+      "summary_character_count": 106,
+      "summary_japanese": "Yb(Lx)3Phen-Rは、1O2増感用LxとNIR-II発光増感用Phen-RをYb3+へ配位させ、水中でJ会合体ナノ粒子を形成する。剛直な環境が三重項寿命を延長し、1O2生成とYb3+発光を相乗的に高めた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Killing Two Birds with One Stone: Supramolecular Assembly Synergistically Enhances 1O2 Generation and NIR-II Luminescence in Yb3+ Complexes"
+    },
     "10.1021/jacs.6c11855": {
       "doi": "10.1021/jacs.6c11855",
       "posted_at": "2026-10-09T22:26:29+00:00",
@@ -24874,6 +24899,19 @@
       "summary_used_fallback": false,
       "title": "Syntheses, macrocycle transformation, coordination and dimerization of N-confused expanded porphyrinoids to achieve distinctive properties"
     },
+    "10.1039/d6cc07025f": {
+      "doi": "10.1039/d6cc07025f",
+      "posted_at": "2026-12-19T00:30:46+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797640246.348129",
+      "summary_character_count": 128,
+      "summary_japanese": "azulene導入はT1 acenes・phenacenesの電子構造を再編し、三重項反芳香族性を局在化してazuphenacenesのベンゼノイド骨格の芳香族性を維持し、親phenacenesよりT1状態を安定化して一重項―三重項エネルギー差を低減した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Aromaticity redistribution in azuacenes and azuphenacenes in their T 1 states: azulene as an antiaromaticity sink"
+    },
     "10.1039/d6cc07075b": {
       "doi": "10.1039/d6cc07075b",
       "posted_at": "2026-12-15T15:15:55+00:00",
@@ -26499,6 +26537,19 @@
       "summary_used_fallback": false,
       "title": "Tensorial model of chiral smectic C liquid crystals"
     },
+    "10.1080/07366299.2026.2774180": {
+      "doi": "10.1080/07366299.2026.2774180",
+      "posted_at": "2026-12-19T00:30:38+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797640238.075869",
+      "summary_character_count": 128,
+      "summary_japanese": "Na+とK+の精密分離について、crown etherによるhost–guest認識、sub-nanometerチャネルのion sieving、電場補助錯形成による拡散制御、熱力学平衡駆動の4戦略を、機構・材料設計・プロセス最適化の観点からレビューした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Toward the Precise Separation of Na + and K +: Four Strategies from Molecular Recognition to Thermodynamic Equilibrium"
+    },
     "10.1080/0889311x.2026.2759002": {
       "doi": "10.1080/0889311x.2026.2759002",
       "posted_at": "2026-11-29T19:55:52+00:00",
@@ -28032,6 +28083,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites"
+    },
+    "10.1126/science.aeg3072": {
+      "doi": "10.1126/science.aeg3072",
+      "posted_at": "2026-12-19T00:30:52+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797640252.706439",
+      "summary_character_count": 132,
+      "summary_japanese": "多点アミンとグアニジンで純CO2および空気中の希薄CO2を捕捉し、常温下数秒で塩橋型guanidinium carbamate超分子ポリマーを形成した。組成により軟質から高弾性率の熱可塑性材料を得て、Ca(OH)2鉱化でCO2をCaCO3へ変換し原料を再利用した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular plastics from carbon dioxide"
     },
     "10.1126/science.aeh1429": {
       "doi": "10.1126/science.aeh1429",
