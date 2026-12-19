@@ -32,7 +32,7 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 5
+    "2026-12-20": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2374,6 +2374,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Multipolar Coupling Engineered by Normalized Geometric Torsion for Enhanced Chiral Plasmonic Responses"
+    },
+    "10.1002/ange-26-23238": {
+      "doi": "10.1002/ange-26-23238",
+      "posted_at": "2026-12-19T19:07:36+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797707256.229979",
+      "summary_character_count": 114,
+      "summary_japanese": "キラルCsPbBr3 nanocubesの光利得と、CsPbBr3 microplatesとの混成ヘテロ構造によるCPレーザーを実証した。界面エネルギー移動により|glas|は約1.28、しきい値は4.2 μJ/cm2に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Circularly Polarized Lasing From Chiral Nanocrystals/Microplate Mixed-Dimensional Heterostructures"
     },
     "10.1002/ange-26-23660": {
       "doi": "10.1002/ange-26-23660",
@@ -17107,6 +17120,19 @@
       "summary_used_fallback": false,
       "title": "Palladium-Catalyzed Desymmetrizing Endo-Cyclization for the Construction of P-Stereogenic Centers"
     },
+    "10.1021/acs.orglett.6c04706": {
+      "doi": "10.1021/acs.orglett.6c04706",
+      "posted_at": "2026-12-19T19:07:32+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797707252.403679",
+      "summary_character_count": 130,
+      "summary_japanese": "ortho-官能基化芳香族ビルディングブロックをpillar型大環状骨格に組み込み、新規ortho-functionalized pillar[n]arenesを合成・特性評価した。構成単位、骨格構造、host-guest認識挙動の関係を探る足掛かりを与える。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ortho-Functionalized Pillar[n]arenes: Synthesis, Structures, and Host-Guest Recognition"
+    },
     "10.1021/acs.orglett.6c04717": {
       "doi": "10.1021/acs.orglett.6c04717",
       "posted_at": "2026-11-26T20:55:26+00:00",
@@ -19218,6 +19244,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Double Circular Dichroism High Harmonic Spectroscopy: An Ultrafast Probe for Topological Photocurrents"
+    },
+    "10.1021/acsphotonics.6c01945": {
+      "doi": "10.1021/acsphotonics.6c01945",
+      "posted_at": "2026-12-19T19:07:40+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797707260.687789",
+      "summary_character_count": 100,
+      "summary_japanese": "面内対称性を破った単層誘電体膜メタサーフェスで、回転対称性の解除と面内鏡映対称性の破れにより共鳴的円偏光変換二色性が増強されることを示し、カイラル結合モード理論で選択則と固有モード干渉の起源を導いた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Optical Chirality of Membrane Metasurfaces with a Broken In-Plane Symmetry"
     },
     "10.1021/acsphotonics.6c01956": {
       "doi": "10.1021/acsphotonics.6c01956",
@@ -25108,6 +25147,19 @@
       "summary_used_fallback": false,
       "title": "Influence of macrocyclic ring size on the structural features and redox behaviour of N 5 O 4 -donor acylhydrazone macrocycles"
     },
+    "10.1039/d6cp02521h": {
+      "doi": "10.1039/d6cp02521h",
+      "posted_at": "2026-12-19T19:07:52+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797707272.360339",
+      "summary_character_count": 123,
+      "summary_japanese": "3-methylcyclopentanoneの1+1+1イオン化における円二色性を、量子化学計算と有効モデルを組み合わせた時間依存Schrödinger方程式計算で解析し、異方性のchirp依存性は第1・第2吸収段階の相互作用に起因すると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Elucidating the control of circular dichroism in ion yield via chirped pulses with tailored models"
+    },
     "10.1039/d6cp03286a": {
       "doi": "10.1039/d6cp03286a",
       "posted_at": "2026-12-15T15:16:01+00:00",
@@ -25939,6 +25991,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation"
+    },
+    "10.1039/d6sm00681g": {
+      "doi": "10.1039/d6sm00681g",
+      "posted_at": "2026-12-19T19:07:48+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797707268.016199",
+      "summary_character_count": 89,
+      "summary_japanese": "Anthracene含有valine系擬似ペプチドL1–L3と鏡像体D1–D3を用い、キラルな蛍光材料・超分子ソフトマターの構築に向けたキラリティー、構造、物性の関係を検討した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Structure-Property Relationships in Anthracene-based Pseudopeptidic Supramolecular Architectures"
     },
     "10.1039/d6sm01070a": {
       "doi": "10.1039/d6sm01070a",
