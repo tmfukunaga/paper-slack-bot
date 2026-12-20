@@ -31,7 +31,8 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 30
+    "2026-12-20": 30,
+    "2026-12-21": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -25419,6 +25420,19 @@
       "summary_used_fallback": false,
       "title": "Axial coordination of chiral ligands affords polar Ni(ii) crystals with piezoelectric and second-harmonic generation responses"
     },
+    "10.1039/d6ma01461e": {
+      "doi": "10.1039/d6ma01461e",
+      "posted_at": "2026-12-20T16:49:50+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797785390.138119",
+      "summary_character_count": 108,
+      "summary_japanese": "超微細相互作用で結合した核スピンをchirality-induced spin selectivityのプローブとして提案し、NMRおよびDavies-ENDORスペクトルのシミュレーションで識別可能な特徴を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Nuclear spins as probes of chirality-induced spin selectivity: theoretical insights and experimental perspectives"
+    },
     "10.1039/d6me00121a": {
       "doi": "10.1039/d6me00121a",
       "posted_at": "2026-12-20T12:17:47+00:00",
@@ -25731,6 +25745,19 @@
       "summary_used_fallback": true,
       "title": "Structural Order Boosts Spin Polarization and Chiral Enhancement in MOF Catalysts for Oxygen Evolution Reaction"
     },
+    "10.1039/d6qm00923a": {
+      "doi": "10.1039/d6qm00923a",
+      "posted_at": "2026-12-20T16:49:54+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797785394.435689",
+      "summary_character_count": 94,
+      "summary_japanese": "並列エレクトロスピニングにより、広い温度耐性、サーモクロミズムおよび抗菌性を備える高異方性導電性Janus nanobelt hydrogelを作製し、柔軟センシング用途への適用を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Highly anisotropic conductive Janus nanobelt hydrogels with wide-temperature tolerance for flexible sensing applications"
+    },
     "10.1039/d6qo01091a": {
       "doi": "10.1039/d6qo01091a",
       "posted_at": "2026-11-22T10:42:22+00:00",
@@ -25769,6 +25796,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Research Progress on Catalytic Asymmetric Synthesis of Chiral Organogermanium Compounds"
+    },
+    "10.1039/d6qo01580h": {
+      "doi": "10.1039/d6qo01580h",
+      "posted_at": "2026-12-20T16:49:46+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797785386.535019",
+      "summary_character_count": 87,
+      "summary_japanese": "キラルsulfilimine合成の近年の触媒的手法を、遷移金属触媒、organocatalysis、photocatalysisの触媒戦略別に整理して概説するレビューである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Progress in asymmetric catalysis for the synthesis of chiral sulfilimines"
     },
     "10.1039/d6qo01630h": {
       "doi": "10.1039/d6qo01630h",
@@ -27993,6 +28033,19 @@
       "summary_used_fallback": false,
       "title": "Magnetar field dynamics driven by chiral anomalies without magnetic helicity"
     },
+    "10.1107/s2056989026012752": {
+      "doi": "10.1107/s2056989026012752",
+      "posted_at": "2026-12-20T16:49:42+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797785382.712899",
+      "summary_character_count": 133,
+      "summary_japanese": "gallic acidとhydrazine hydrateを水中で等モル還流し、1:1塩hydrazinium 3,4,5-trihydroxybenzoateを合成した。結晶はP21/cに属し、N–H···O水素結合とπ–π相互作用で三次元ネットワークを形成する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular 1:1 synthesis and crystal structure of hydrazinium gallate"
+    },
     "10.1108/ijdrbe-09-2024-0104": {
       "doi": "10.1108/ijdrbe-09-2024-0104",
       "posted_at": "2026-09-07T18:59:36+00:00",
@@ -29682,6 +29735,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synthesis and systematic evaluation of four stereoisomers of BMS compound A enabled by a diastereoselective cyclopropanation on a chiral ketal intermediate"
+    },
+    "10.17654/73581125": {
+      "doi": "10.17654/73581125",
+      "posted_at": "2026-12-20T16:49:59+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797785399.000509",
+      "summary_character_count": 132,
+      "summary_japanese": "互いに素なa,bに対し、向きの異なるT_{a,b}を含むm個のトーラス結び目の連結和を、有限群への準同型数でP_m(a,b)と区別した。符号付きlongitude障害とwreath productのcycleごとの根解析により、条件をrad(ab)∤nへ緩和した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "FINITE HOMOMORPHISM COUNTS DISTINGUISH MIXED CHIRALITY IN ITERATED TORUS-KNOT SUMS"
     },
     "10.17863/cam.134593": {
       "doi": "10.17863/cam.134593",
