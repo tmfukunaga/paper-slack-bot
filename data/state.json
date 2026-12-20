@@ -32,7 +32,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 5
+    "2026-12-21": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -24809,6 +24809,19 @@
       "summary_used_fallback": false,
       "title": "Dual resonant transmissive circular dichroism in a rotationally transformed chiral metasurface"
     },
+    "10.1039/d5cp04353k": {
+      "doi": "10.1039/d5cp04353k",
+      "posted_at": "2026-12-20T19:20:43+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797794443.302509",
+      "summary_character_count": 93,
+      "summary_japanese": "PDAをAu電極に被覆しglucosamineで官能化したキラル層を作製し、EISとCVでcetirizineを識別した。L-Ctzはラセミ体より低い電荷移動抵抗と強いCV応答を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral polydopamine layers for stereoselective recognition of cetirizine by electrochemical impedance spectroscopy"
+    },
     "10.1039/d6ay02210c": {
       "doi": "10.1039/d6ay02210c",
       "posted_at": "2026-11-21T18:41:49+00:00",
@@ -25394,6 +25407,19 @@
       "summary_used_fallback": false,
       "title": "All-dielectric chiral metasurface based on bound states in the continuum for polarization conversion and sensing"
     },
+    "10.1039/d6cp03966a": {
+      "doi": "10.1039/d6cp03966a",
+      "posted_at": "2026-12-20T19:20:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797794448.312039",
+      "summary_character_count": 122,
+      "summary_japanese": "低温下の結晶性propylene oxideをPXRD、透過IR、周期DFTで解析し、105–130 Kでラセミ混合の斜方晶が安定と示した。最安定isomorphは実測スペクトルを再現し、約115 cm-1の分子間librationを帰属した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral molecule crystallisation - structure and infrared spectroscopy of astrochemical propylene oxide"
+    },
     "10.1039/d6dt01942k": {
       "doi": "10.1039/d6dt01942k",
       "posted_at": "2026-12-06T00:06:04+00:00",
@@ -25419,6 +25445,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Axial coordination of chiral ligands affords polar Ni(ii) crystals with piezoelectric and second-harmonic generation responses"
+    },
+    "10.1039/d6im00074f": {
+      "doi": "10.1039/d6im00074f",
+      "posted_at": "2026-12-20T19:20:38+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797794438.851029",
+      "summary_character_count": 263,
+      "summary_japanese": "l-Lactic acid was purified with high enantioselectivity through diastereomeric crystallization using a chiral aromatic amine. The study developed an integrated process that incorporates efficient recovery and recycling of both the solvent and the resolving agent.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Chiral recognition and efficient enantiopurification of l -lactic acid by diastereomeric crystallization"
     },
     "10.1039/d6ma01461e": {
       "doi": "10.1039/d6ma01461e",
@@ -25536,6 +25575,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "From the determination of relative to absolute configuration: an integrated NMR, chiroptical, and computational approach to the stereochemical assignment of natural products"
+    },
+    "10.1039/d6nr02730j": {
+      "doi": "10.1039/d6nr02730j",
+      "posted_at": "2026-12-20T19:20:32+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797794432.202089",
+      "summary_character_count": 105,
+      "summary_japanese": "n-triangulene–AGNR接合の実空間理論により、ゼロモードと端状態が三腕接合の局在node orbitalへ進化する機構と計数則を示し、Fermi準位近傍の平坦サブバンドと異方的量子輸送を設計した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "End-state-controlled quantum transport in armchair graphene nanoribbon artificial quantum materials"
     },
     "10.1039/d6nr02949c": {
       "doi": "10.1039/d6nr02949c",
@@ -25705,6 +25757,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Covalent-template synthesis, divergent functionalisation, and electrochemistry of quinone macrocycle [2]rotaxanes"
+    },
+    "10.1039/d6ob01773h": {
+      "doi": "10.1039/d6ob01773h",
+      "posted_at": "2026-12-20T19:20:27+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797794427.722519",
+      "summary_character_count": 119,
+      "summary_japanese": "窒素含有[10]cyclophaneのrope-skipping racemisationをキラルHPLC速度論とDFT計算で解析し、基底状態配座集団がエントロピー障壁に寄与し、diyne系では変形のエンタルピー負担が大きいことを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Entropy-enthalpy contributions to rope-skipping racemisation barriers in planar chiral cyclophanes"
     },
     "10.1039/d6qi01395c": {
       "doi": "10.1039/d6qi01395c",
