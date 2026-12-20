@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-18": 20,
     "2026-11-19": 15,
     "2026-11-20": 15,
     "2026-11-21": 15,
@@ -32,7 +31,7 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 15
+    "2026-12-20": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -14293,6 +14292,19 @@
       "summary_used_fallback": false,
       "title": "Multi-Emission Regulated by Coordination Bonding and Protonation in Chiral Hybrid Zinc(II) Halides for Circularly Polarized Luminescence and Anticounterfeiting"
     },
+    "10.1021/acs.inorgchem.6c04990": {
+      "doi": "10.1021/acs.inorgchem.6c04990",
+      "posted_at": "2026-12-20T03:39:55+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797737995.381269",
+      "summary_character_count": 111,
+      "summary_japanese": "benzo-15-crown-5、naphtho-15-crown-5と臭素化体の抽出・計算を比較し、臭素化による配位構造変化がLi同位体感受性振動を高周波側へ再配分し、抽出効率と6/7Li選択性を低下させることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spectral Distribution of Isotope-Sensitive Vibrations Governs Lithium Isotope Separation by Crown Ether Extractants"
+    },
     "10.1021/acs.inorgchem.6c05114": {
       "doi": "10.1021/acs.inorgchem.6c05114",
       "posted_at": "2026-12-05T07:47:08+00:00",
@@ -15436,6 +15448,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Tracking Chirality during Molecular Motor Photoisomerization via Simulated Time-Resolved Circular Dichroism"
+    },
+    "10.1021/acs.jpclett.6c03427": {
+      "doi": "10.1021/acs.jpclett.6c03427",
+      "posted_at": "2026-12-20T03:39:33+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797737973.827019",
+      "summary_character_count": 113,
+      "summary_japanese": "DTE由来NHCのAu(111)・Ag(111)上の吸着をSTM、XPS、DFTで解析し、低被覆率ではキラルな平坦吸着、高被覆率ではNHC-metal-NHC二量体集合を示した。平坦配置は表面光スイッチングを立体的に阻害した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Adsorption Geometry Prevents On-Surface Photoswitching of a Dithienylethene-Derived N-Heterocyclic Carbene"
     },
     "10.1021/acs.jpclett.6c03586": {
       "doi": "10.1021/acs.jpclett.6c03586",
@@ -24991,6 +25016,19 @@
       "summary_used_fallback": false,
       "title": "In situ generated Weiss reagent-type λ 3 -aryliodane dication templates the self-assembly of a rare non-classical [I 2 Cl 3 ] - polyinterhalide in a mixed-valence I III /I I system"
     },
+    "10.1039/d6cc06508b": {
+      "doi": "10.1039/d6cc06508b",
+      "posted_at": "2026-12-20T03:39:44+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797737984.042129",
+      "summary_character_count": 97,
+      "summary_japanese": "銅カテナン化学を概説し、金属テンプレート合成、Cu(I)配位特性の制御、触媒応用を整理した。リガンドの機械的連結が配位・酸化還元特性を左右し、触媒寿命、活性、生成物選択性を向上させることを示す。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Catenane-confined copper coordination chemistry and catalysis"
+    },
     "10.1039/d6cc06515e": {
       "doi": "10.1039/d6cc06515e",
       "posted_at": "2026-11-21T10:39:01+00:00",
@@ -25770,6 +25808,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Ligand-directed symmetry reduction and stereoselective assembly of C 3 -symmetric topologically chiral trefoil knots"
+    },
+    "10.1039/d6sc05743h": {
+      "doi": "10.1039/d6sc05743h",
+      "posted_at": "2026-12-20T03:39:39+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797737979.783809",
+      "summary_character_count": 266,
+      "summary_japanese": "A hydrogen-bond-assisted Pd-catalyzed ring-opening formal (6 + 4) cyclization of N-arylindole lactams with allyl tert-butyl carbonate was developed. The method afforded 10-membered lactone-bridged N-arylindoles with C–N axial chirality in up to 83% yield and 95% ee.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Atroposelective synthesis of lactone-bridged N -arylindoles via Pd-catalyzed formal (6 + 4) cyclization"
     },
     "10.1039/d6sc05787j": {
       "doi": "10.1039/d6sc05787j",
@@ -33023,6 +33074,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Physical Limits of Structural Heredity in Prebiotic Molecular Evolution: Geometry, Cooperative Copying, and Chiral Order"
+    },
+    "10.26434/chemrxiv.15014032/v1": {
+      "doi": "10.26434/chemrxiv.15014032/v1",
+      "posted_at": "2026-12-20T03:39:51+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797737991.427419",
+      "summary_character_count": 98,
+      "summary_japanese": "光子をLorentz共変な位相固定bi-photonic doubletとしてモデル化し、誘電体中の内部半径収縮からpAbr=p0/nとpMin=np0を統合して、SPDC一致計数試験を提案した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Resolving the Abraham-Minkowski Paradox via Lorentz-Covariant Bi-Photonic Kinematics: An Internal Geometric Extension of QED"
     },
     "10.26434/chemrxiv.15014035/v1": {
       "doi": "10.26434/chemrxiv.15014035/v1",
