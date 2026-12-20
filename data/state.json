@@ -32,7 +32,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 10
+    "2026-12-21": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -24276,6 +24276,19 @@
       "summary_used_fallback": false,
       "title": "Cooperative receptor-ligand recruitment and superselectivity as control parameters in vesicle self-assembly"
     },
+    "10.1038/s41467-026-80536-2": {
+      "doi": "10.1038/s41467-026-80536-2",
+      "posted_at": "2026-12-20T21:05:37+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797800737.062649",
+      "summary_character_count": 124,
+      "summary_japanese": "dirhodium(II) tetracarboxylate/Josiphos系カルボニルアリール化で、Rh–Rh結合開裂により生じるキラルRh(III)単核錯体を単離し、活性種と同定した。この錯体は他のRh錯体より高い反応性・立体選択性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity"
+    },
     "10.1038/s41467-026-80625-2": {
       "doi": "10.1038/s41467-026-80625-2",
       "posted_at": "2026-12-19T03:51:50+00:00",
@@ -24665,6 +24678,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "A Ca2+-selective triazole-crown ether enhances CaI2-catalyzed CO2/epoxide cycloaddition at substoichiometric ligand loading"
+    },
+    "10.1038/s41598-026-84802-7": {
+      "doi": "10.1038/s41598-026-84802-7",
+      "posted_at": "2026-12-20T21:05:41+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797800741.322369",
+      "summary_character_count": 116,
+      "summary_japanese": "個別らせん素線、弾塑性・摩擦接触・溝変形を含む3次元非線形有限要素解析で、ワイヤロープとらせん溝ドラムのfleet angle依存接触を評価した。左右非対称性を示し、3.5°で接触応答が顕著となり、干渉角は約3.16°と予測された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Finite element analysis of fleet-angle effects on contact pressure and slip in wire rope-helical drum systems"
     },
     "10.1038/s41929-026-01643-3": {
       "doi": "10.1038/s41929-026-01643-3",
@@ -25445,6 +25471,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Axial coordination of chiral ligands affords polar Ni(ii) crystals with piezoelectric and second-harmonic generation responses"
+    },
+    "10.1039/d6gc04777g": {
+      "doi": "10.1039/d6gc04777g",
+      "posted_at": "2026-12-20T21:05:23+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797800723.269959",
+      "summary_character_count": 264,
+      "summary_japanese": "A simple and sustainable membrane-assisted process was developed for preparing macrocyclic musks, important compounds in the pharmaceutical and fragrance industries. The approach addresses the complexity and difficulty associated with their conventional synthesis.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "A simple and sustainable membrane-assisted process for the preparation of macrocyclic musks"
     },
     "10.1039/d6im00074f": {
       "doi": "10.1039/d6im00074f",
@@ -29241,6 +29280,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Optical Activity and Conductivity of L-(+)-Tartaric Acid in Aqueous Solutions at Varying Concentrations"
+    },
+    "10.1364/ao.613344": {
+      "doi": "10.1364/ao.613344",
+      "posted_at": "2026-12-20T21:05:44+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797800744.914939",
+      "summary_character_count": 85,
+      "summary_japanese": "多位相スクリーン法で熱ブルーミング下のIG・HIGビーム伝搬を解析し、高次HIGはIGやGaussianより重心漂移とβ因子を抑え、回転角調整は改善効果が限定的と示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermal blooming effect of the Ince-Gaussian beam and the helical Ince-Gaussian beam propagating through the atmosphere"
     },
     "10.1364/josab.606950": {
       "doi": "10.1364/josab.606950",
@@ -36143,6 +36195,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Recent Advances in Metal-Macrocycle-BasedSupramolecular Polymers and Their Assemblies"
+    },
+    "10.62838/abmj-2026-0009": {
+      "doi": "10.62838/abmj-2026-0009",
+      "posted_at": "2026-12-20T21:05:30+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797800730.101549",
+      "summary_character_count": 126,
+      "summary_japanese": "多糖系キラル固定相を用いる逆相HPLCでibuprofen、ketoprofen、carprofenを分離し、Lux® Cellulose-3でibuprofenとcarprofenをベースライン分離した。選択性は骨格よりセレクター構造に主に依存した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "REVERSE-PHASE HPLC ENANTIOSEPARATION OF NONSTEROIDAL ANTI-INFLAMMATORY DRUGS USING POLYSACCHARIDE-BASED CHIRAL SELECTORS"
     },
     "10.64898/2026.07.24.740591": {
       "doi": "10.64898/2026.07.24.740591",
