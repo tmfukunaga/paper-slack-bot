@@ -31,7 +31,7 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 20
+    "2026-12-20": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2933,6 +2933,19 @@
       "summary_used_fallback": false,
       "title": "Halogen Substitution as a “Chirality Editor” for Amplifying Spin-Selective Transport in Lead-Free Metal-Halide Hybrids"
     },
+    "10.1002/ange.3833444": {
+      "doi": "10.1002/ange.3833444",
+      "posted_at": "2026-12-20T11:38:27+00:00",
+      "score": 37,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797766707.136919",
+      "summary_character_count": 103,
+      "summary_japanese": "NaClO3・NaBrO3キラル結晶の固体ROAを50–4550 cm−1で測定し、周期・クラスター計算でスペクトルを再現した。ROA強度は結晶方位に強く依存し、X線結晶解析で方位とキラリティーを検証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Solid-State Raman Optical Activity Reveals Structure and Orientation of Chiral Isotropic Crystals"
+    },
     "10.1002/ange.3935543": {
       "doi": "10.1002/ange.3935543",
       "posted_at": "2026-07-21T00:01:20+00:00",
@@ -5089,6 +5102,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Manganese-Catalyzed Asymmetric Transfer Hydrogenation of Polarized Olefins via a Collaborative Hydrogen Transfer Process"
+    },
+    "10.1002/anie.3226413": {
+      "doi": "10.1002/anie.3226413",
+      "posted_at": "2026-12-20T11:38:31+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797766711.437189",
+      "summary_character_count": 104,
+      "summary_japanese": "配座異性化ドナー由来の二重発光体をalkyl-fluorene骨格に導入した白色発光polymer WPを設計し、R/S-5011とのキラル共集合体で|gEL|=1.17を示す白色CP-WOLEDを作製した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Co-Assembly of Dual-Emission Luminophore-Based Polymer for High-Performance White Circularly Polarized Electroluminescence"
     },
     "10.1002/anie.3302343": {
       "doi": "10.1002/anie.3302343",
@@ -21792,6 +21818,19 @@
       "summary_used_fallback": false,
       "title": "Unlocking Intrinsic Chirality in Luminescent Copper Clusters via Intramolecular Spatial Confinement"
     },
+    "10.1021/jacs.6c17757": {
+      "doi": "10.1021/jacs.6c17757",
+      "posted_at": "2026-12-20T11:38:36+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797766716.573099",
+      "summary_character_count": 107,
+      "summary_japanese": "CB[8]は溶媒適応的な結合配座転換により、水系では疎水基、有機溶媒ではカチオン基を包接し、DMSO・MeCNでも高いホモ三元錯体形成能を示した。これを動的架橋剤とするヒドロゲル・オルガノゲルは自己修復性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Universal Host-Guest Binding in Hydrophilic and Hydrophobic Media via Solvent-Adaptive Conformational Switching"
+    },
     "10.1021/jacs.6c17888": {
       "doi": "10.1021/jacs.6c17888",
       "posted_at": "2026-10-31T04:01:11+00:00",
@@ -24235,6 +24274,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synthesis of molecular 3-ravel and Solomon cage"
+    },
+    "10.1038/s41467-026-80693-4": {
+      "doi": "10.1038/s41467-026-80693-4",
+      "posted_at": "2026-12-20T11:38:43+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797766723.511159",
+      "summary_character_count": 100,
+      "summary_japanese": "拡張π系・ラジカル中心を欠く小分子の準1D超分子スタックで、redox hoppingによる直流伝導を示した。KPFMで、界面双極子が軌道準位を最大2 eVシフトして電荷注入を可能にすることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended pi-systems"
     },
     "10.1038/s41467-026-80806-z": {
       "doi": "10.1038/s41467-026-80806-z",
@@ -33126,6 +33178,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Light-Driven Transformation of Chiral Plasmonic Assemblies into Helical Metal Nanostructures: from Dipole-Dipole Regime to Continuous Chiral Plasmons"
+    },
+    "10.26434/chemrxiv.15014081/v1": {
+      "doi": "10.26434/chemrxiv.15014081/v1",
+      "posted_at": "2026-12-20T11:38:50+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797766730.322489",
+      "summary_character_count": 97,
+      "summary_japanese": "ROKS三重項参照のCSF基底とDFT模型Hamiltonianを組み合わせたROSA-xTDAを開発し、スピン純粋な多重度状態を算出した。111励起エネルギーでMAE 0.12 eVを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The Restricted Open-Shell Spin-Adapted extended Tamm-Dancoff Approximation. I. Theory, Implementation and Benchmarks"
     },
     "10.26434/chemrxiv.15014083/v1": {
       "doi": "10.26434/chemrxiv.15014083/v1",
