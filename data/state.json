@@ -31,7 +31,7 @@
     "2026-12-17": 15,
     "2026-12-18": 25,
     "2026-12-19": 30,
-    "2026-12-20": 25
+    "2026-12-20": 30
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -8579,6 +8579,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Structural Origin of Solvent-Responsive Propeller Chirality in PDI Hexamers"
+    },
+    "10.1002/chem.72020": {
+      "doi": "10.1002/chem.72020",
+      "posted_at": "2026-12-20T12:17:23+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797769043.502879",
+      "summary_character_count": 117,
+      "summary_japanese": "光応答性spiropyranのhost-guest相互作用で形成したsuprasomesは、光とZn2+を所定時間内に与えると一過性球状体を経てシート状へ可逆転移し、触媒活性化による蛍光記録とZn2+輸送を介する小胞間通信を実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Temporally Gated Catalysis via Transient Supramolecular Assembly for Optical Data Recording and Molecular Communication"
     },
     "10.1002/chir.70122": {
       "doi": "10.1002/chir.70122",
@@ -25406,6 +25419,19 @@
       "summary_used_fallback": false,
       "title": "Axial coordination of chiral ligands affords polar Ni(ii) crystals with piezoelectric and second-harmonic generation responses"
     },
+    "10.1039/d6me00121a": {
+      "doi": "10.1039/d6me00121a",
+      "posted_at": "2026-12-20T12:17:47+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797769067.399299",
+      "summary_character_count": 89,
+      "summary_japanese": "achiral homopolymerの折り畳みにおいて、幾何学的フラストレーションの緩和を利用し、プログラム可能なキラルねじれをもつ調整可能なヘリックスを形成する手法を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Tunable chiral helices via self-folding of achiral homopolymers"
+    },
     "10.1039/d6mh01600f": {
       "doi": "10.1039/d6mh01600f",
       "posted_at": "2026-11-25T03:57:11+00:00",
@@ -33088,6 +33114,19 @@
       "summary_used_fallback": false,
       "title": "Aggregation-Induced Symmetry Breaking (AISB): Chirality Generation, Amplified Replication and Self-Sorting through Simple Physical Processes"
     },
+    "10.26434/chemrxiv.15013913/v1": {
+      "doi": "10.26434/chemrxiv.15013913/v1",
+      "posted_at": "2026-12-20T12:17:38+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797769058.234559",
+      "summary_character_count": 89,
+      "summary_japanese": "超分子ポリマーのデータ駆動型材料探索を展望し、再現性ある大規模データセット構築には実験スループット向上と自動化が必要で、一次データの公開共有が検証と合理的設計を加速すると論じた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Data-Driven Future for Supramolecular Polymers Requires Higher Throughput, Greater Automation, and More Open Data Sharing"
+    },
     "10.26434/chemrxiv.15013923/v1": {
       "doi": "10.26434/chemrxiv.15013923/v1",
       "posted_at": "2026-12-17T01:42:59+00:00",
@@ -33152,6 +33191,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Small Structural Changes, Large Chiroptical Responses: Topology-Dependent Excitonic Coupling in Chiral Porphyrin Nanorings"
+    },
+    "10.26434/chemrxiv.15014043/v1": {
+      "doi": "10.26434/chemrxiv.15014043/v1",
+      "posted_at": "2026-12-20T12:17:32+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797769052.810979",
+      "summary_character_count": 124,
+      "summary_japanese": "Zn2+-metallomicelleでオリゴヌクレオチドをGUV膜へ非共有結合的に導入し、塩濃度勾配下のdiffusiophoresisで集合を制御した。A9、C9、T9は固定化され、勾配方向によりGUVクラスターの数と大きさを定量的に調節した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Programmable Oligonucleotide Functionalization and Diffusiophoretic Higher-Order Assembly of Giant Unilamellar Vesicles"
     },
     "10.26434/chemrxiv.15014047/v1": {
       "doi": "10.26434/chemrxiv.15014047/v1",
@@ -35440,6 +35492,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Donor Atom and Spin-State Effects on Coordination of At$^{+}$ with Homodonor and Mixed N/O Crown-Type Macrocycles: a Computational Study"
+    },
+    "10.47176/jafm.20.2.4624": {
+      "doi": "10.47176/jafm.20.2.4624",
+      "posted_at": "2026-12-20T12:17:43+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797769063.023859",
+      "summary_character_count": 90,
+      "summary_japanese": "二枚翼helical Savonius風車に革新的な風力インダクタを組み込み、CFD解析と風洞実験で構成を最適化した。出力係数は0.1001から0.1324へ32.26%向上した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Inductor for a Low-power Helical Savonius Vertical Axis Wind Turbine"
     },
     "10.48550/arxiv.2607.11037": {
       "doi": "10.48550/arxiv.2607.11037",
