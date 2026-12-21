@@ -31,7 +31,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 20
+    "2026-12-21": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7774,6 +7774,19 @@
       "summary_used_fallback": false,
       "title": "Preparation of Silica-Based Chitosan Chiral Stationary Phases by Two Synthetic Approaches and Evaluation of Their Enantioseparation Performance by HPLC"
     },
+    "10.1002/cbic.70642": {
+      "doi": "10.1002/cbic.70642",
+      "posted_at": "2026-12-21T03:57:07+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797825427.755099",
+      "summary_character_count": 124,
+      "summary_japanese": "Alternaria alternata由来ZinCは多様なisoflavonoidを高位置選択的に7-O-prenyl化し、AlphaFold誘導V251G変異体はgenisteinからキラル中心を持つ新規C8-cinnamyl体1bを合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enzymatic Access to Isoflavonoids Bearing Lipophilic Side Chains Catalyzed by a Fungal Prenyltransferase and Its Variants"
+    },
     "10.1002/cctc.71173": {
       "doi": "10.1002/cctc.71173",
       "posted_at": "2026-11-29T19:55:44+00:00",
@@ -13278,6 +13291,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Versatile Dual-Chiral Covalent Organic Framework Microspheres Synthesized at Room Temperature for Chromatographic Separation and Raman Detection of Chiral Polar Compounds"
+    },
+    "10.1021/acs.analchem.6c02517": {
+      "doi": "10.1021/acs.analchem.6c02517",
+      "posted_at": "2026-12-21T03:57:17+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797825437.891239",
+      "summary_character_count": 124,
+      "summary_japanese": "2-fluorobenzoyl標識とCSA [Co]BArFを用いる19F DOSY NMRにより、α-キラル第一級アミンの光学純度と絶対配置を判定した。(S)体は最大13.7%大きい拡散係数を示し、化学シフト順序の逆転時にもこの傾向は維持された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Direct Access to the Enantiopurity and Absolute Configuration of α-Chiral Primary Amines via 19F DOSY NMR"
     },
     "10.1021/acs.analchem.6c02740": {
       "doi": "10.1021/acs.analchem.6c02740",
@@ -25341,6 +25367,19 @@
       "summary_used_fallback": false,
       "title": "Influence of macrocyclic ring size on the structural features and redox behaviour of N 5 O 4 -donor acylhydrazone macrocycles"
     },
+    "10.1039/d6cp02005d": {
+      "doi": "10.1039/d6cp02005d",
+      "posted_at": "2026-12-21T03:56:59+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797825419.217439",
+      "summary_character_count": 129,
+      "summary_japanese": "キャリアドープ型キラル反強磁性体で、キャリア濃度によりDMI・交換結合・磁気異方性の均衡を調整し、外部磁場で局在位置を保って可逆的に生成・消去される一過性skyrmionを実現した。逆極性磁場では異なる位置に核生成し、磁場掃引後も同じ位置に繰り返し出現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Field-programmable skyrmions in a carrier-doped chiral antiferromagnet"
+    },
     "10.1039/d6cp02521h": {
       "doi": "10.1039/d6cp02521h",
       "posted_at": "2026-12-19T19:07:52+00:00",
@@ -28955,6 +28994,19 @@
       "summary_used_fallback": false,
       "title": "Two-Parameter Dynamics and Power Flow Characteristics of Helical Gear Systems with Coupled Bending-Torsional-Axial Vibrations"
     },
+    "10.1142/s0218843026500115": {
+      "doi": "10.1142/s0218843026500115",
+      "posted_at": "2026-12-21T03:57:23+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797825443.500109",
+      "summary_character_count": 114,
+      "summary_japanese": "IoT向けに、異種暗号系の署名者をhash関数で結ぶ証明書不要の匿名認証CPP-ASHCを提案した。ISIS、DLP、ECDLP仮定下でEUF-CMA安全性と匿名性を示し、DL・ECC・格子系間の認証で計算量・通信量を削減した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "CPP-ASHC: A Certificateless Privacy-preserving Authentication Scheme over Heterogeneous Cryptosystems for IoT"
+    },
     "10.1142/s0219455428500356": {
       "doi": "10.1142/s0219455428500356",
       "posted_at": "2026-10-01T04:08:03+00:00",
@@ -29344,6 +29396,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Thermal blooming effect of the Ince-Gaussian beam and the helical Ince-Gaussian beam propagating through the atmosphere"
+    },
+    "10.1364/ao.622794": {
+      "doi": "10.1364/ao.622794",
+      "posted_at": "2026-12-21T03:57:12+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797825432.917169",
+      "summary_character_count": 110,
+      "summary_japanese": "Z字型全誘電体メタサーフェスでGMRと高Q q-BICを組み合わせ、逆円偏光で選択励起される−0.83と0.97の逆符号二帯域CDを実現した。q-BICは233 nm/RIUの感度と1287 RIU−1のFOMを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Dual-band circular dichroism enabled by guided-mode resonance and quasi-BICs for sensing"
     },
     "10.1364/josab.606950": {
       "doi": "10.1364/josab.606950",
