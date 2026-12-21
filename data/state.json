@@ -31,7 +31,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 30
+    "2026-12-21": 35
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -11569,6 +11569,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "PDE10A Inhibition in Schizophrenia: A Randomised, Placebo-Controlled Phase 2 Study of Alofropodect (CPL’36) in Patients Experiencing Acute Schizophrenia"
+    },
+    "10.1007/s40515-026-01138-5": {
+      "doi": "10.1007/s40515-026-01138-5",
+      "posted_at": "2026-12-21T14:14:23+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797862463.376879",
+      "summary_character_count": 115,
+      "summary_japanese": "膨張性土中のジオグリッド縦リブに麻ロープを螺旋状に巻き付け、60～120 kPaで大型直接せん断試験を実施した。2巻きのHWG-2は90 kPaでピークせん断力を14.4%向上させ、最も良好な抵抗性とピーク後安定性の均衡を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From Smooth Ribs to Helical Texture: Rebar-Inspired Hemp-Rope Modification and Shear Modeling of Geogrids in Expansive Soil"
     },
     "10.1007/s40747-026-02458-2": {
       "doi": "10.1007/s40747-026-02458-2",
@@ -24886,6 +24899,19 @@
       "summary_used_fallback": false,
       "title": "Chemical diversity of bilin species defines the chiroptical landscape of phytochromes"
     },
+    "10.1038/s43246-026-01472-8": {
+      "doi": "10.1038/s43246-026-01472-8",
+      "posted_at": "2026-12-21T14:13:58+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797862438.459419",
+      "summary_character_count": 115,
+      "summary_japanese": "3D/2Dヘテロ構造PSCにキラル2Dペロブスカイトを導入し、時間分解円偏光PLでスピン選択則による放射再結合抑制と効率的キャリア抽出を確認した。PCEは25.13%に達し、アキラル系の24.38%を上回り、動作安定性も向上した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin-selective charge transport in 2D chiral perovskites for next-generation solar cells"
+    },
     "10.1038/s44160-026-01155-9": {
       "doi": "10.1038/s44160-026-01155-9",
       "posted_at": "2026-09-23T10:46:31+00:00",
@@ -27720,6 +27746,19 @@
       "summary_used_fallback": false,
       "title": "Investigation of fully heavy tetraquark within chiral quark model"
     },
+    "10.1088/1674-1137/aecf36": {
+      "doi": "10.1088/1674-1137/aecf36",
+      "posted_at": "2026-12-21T14:14:17+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797862457.018429",
+      "summary_character_count": 97,
+      "summary_japanese": "ヘリシティ振幅法でD→b_1(1235)(→ωπ)ℓ^+ν_ℓ（ℓ=e,μ）の崩壊強度・角度分布を導出し、形状因子に基づくD^0の電子チャネル分岐比を(2.6--8.8)×10^-5と予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Helicity amplitudes and angular distributions in $D\\to b_1(1235)(\\to\\omega\\pi)\\ell^+\\nu_\\ell$"
+    },
     "10.1088/1741-4326/ae9326": {
       "doi": "10.1088/1741-4326/ae9326",
       "posted_at": "2026-08-02T00:04:54+00:00",
@@ -30541,6 +30580,19 @@
       "summary_used_fallback": false,
       "title": "Design Space-Guided Chiral Chromatographic Method Development for Enantiomeric Resolution and Purity Assessment Thereby Monitoring the Active S-Isomer of Pirtobrutinib by LC-MS/MS"
     },
+    "10.22331/q-2026-12-16-2304": {
+      "doi": "10.22331/q-2026-12-16-2304",
+      "posted_at": "2026-12-21T14:14:10+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797862450.737119",
+      "summary_character_count": 110,
+      "summary_japanese": "最大140スピン軌道の2D nanographene π系を対象に、テンソルネットワークでTrotter固有値誤差を解析し、低励起状態間のエネルギー差では誤差相殺により量子位相推定の回路深さが約1桁低減することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Quantum simulation of nanographenes and Trotter error cancellation"
+    },
     "10.22541/authorea.15010994/v1": {
       "doi": "10.22541/authorea.15010994/v1",
       "posted_at": "2026-10-26T20:18:34+00:00",
@@ -30605,6 +30657,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dynamics of helical vortex filaments in nonviscous incompressible flows"
+    },
+    "10.24127/trb.v15i2.5635": {
+      "doi": "10.24127/trb.v15i2.5635",
+      "posted_at": "2026-12-21T14:14:05+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797862445.478899",
+      "summary_character_count": 129,
+      "summary_japanese": "公開済み2 PK split ACの3種helical coilデータを二次解析し、水温から60 Lの顕熱を算出した。105分時点でD30/15は6.451 MJ、平均1.024 kWを示し、最終エネルギーの80%・90%に約71.0・88.5分で到達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Analisis Sekumder Dinamika Akumulasi Energi Termal Sensibel Air Dari Panas Buang Kondensor AC Split 2 PK Pada Variasi Helical Coil"
     },
     "10.24214/jcbps.a.16.4.52842": {
       "doi": "10.24214/jcbps.a.16.4.52842",
