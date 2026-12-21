@@ -31,7 +31,8 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 35
+    "2026-12-21": 35,
+    "2026-12-22": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2816,6 +2817,19 @@
       "summary_used_fallback": false,
       "title": "Chirality-Driven Piezocatalysis in MOFs: Achieving Efficient Cocatalyst-Free Hydrogen Evolution"
     },
+    "10.1002/ange.3226413": {
+      "doi": "10.1002/ange.3226413",
+      "posted_at": "2026-12-21T21:04:04+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797887044.156989",
+      "summary_character_count": 127,
+      "summary_japanese": "配座異性化ドナー由来の二重発光団をalkyl-fluorene骨格へ導入した白色発光ポリマーWPを設計し、R/S-5011とのキラル共集合体で|g_lum|=0.82を達成した。これを単独発光層とするCP-WOLEDは最高|g_EL|=1.17を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Co-Assembly of Dual-Emission Luminophore-Based Polymer for High-Performance White Circularly Polarized Electroluminescence"
+    },
     "10.1002/ange.3302343": {
       "doi": "10.1002/ange.3302343",
       "posted_at": "2026-11-25T19:16:47+00:00",
@@ -4173,6 +4187,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Constructing One-Dimensional Organic Architectures Through Light-Driven Dimensional Reduction of Self-Assemblies"
+    },
+    "10.1002/anie-26-24271": {
+      "doi": "10.1002/anie-26-24271",
+      "posted_at": "2026-12-21T21:03:59+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797887039.144229",
+      "summary_character_count": 115,
+      "summary_japanese": "キラルtriphenylphosphineケージを空間閉じ込め自己組織化で結晶性cm級膜に成形し、1-phenylethanolをee 99.2%で分離した。P···I相互作用によりヨウ素化thyroxine前駆体も選択分離した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Crystalline Chiral Triphenylphosphine Cage Membranes via Space-Confined Assembly Enable Efficient Enantioseparation"
     },
     "10.1002/anie-26-24663": {
       "doi": "10.1002/anie-26-24663",
@@ -26173,6 +26200,19 @@
       "summary_used_fallback": false,
       "title": "Ligand-directed symmetry reduction and stereoselective assembly of C 3 -symmetric topologically chiral trefoil knots"
     },
+    "10.1039/d6sc05662h": {
+      "doi": "10.1039/d6sc05662h",
+      "posted_at": "2026-12-21T21:04:08+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797887048.445049",
+      "summary_character_count": 126,
+      "summary_japanese": "nat-(-)-cochinmicin Iとnat-(+)-cochinmicin Vを全合成し、d-Dpg6のエピマー化を避けるUmASとMioskowski-Nef反応により、Dpg7–d-allo-threonine間の大員環エステルを構築した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Total synthesis of cochinmicin I and V"
+    },
     "10.1039/d6sc05743h": {
       "doi": "10.1039/d6sc05743h",
       "posted_at": "2026-12-20T03:39:39+00:00",
@@ -30436,6 +30476,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Polar Order and Chiral Modulations in Nematics"
+    },
+    "10.21083/ajote.v15i3.9235": {
+      "doi": "10.21083/ajote.v15i3.9235",
+      "posted_at": "2026-12-21T21:04:22+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797887062.036849",
+      "summary_character_count": 102,
+      "summary_japanese": "ジンバブエの資源制約下ECD3校で教員6人を面接・観察し、遊び、地域材料、文化的活動による全人的発達支援を分析した。大集団、狭い空間、教材不足への適応がみられた一方、深刻な構造的制約は個別支援を制限した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Facilitator practices for holistic development in Zimbabwe’s resource-constrained ECD Programmes"
     },
     "10.21203/rs.3.rs-8639072/v1": {
       "doi": "10.21203/rs.3.rs-8639072/v1",
@@ -35128,6 +35181,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Advancing Precision Medicine Through Chiral Theranostics"
+    },
+    "10.3390/molecules31244685": {
+      "doi": "10.3390/molecules31244685",
+      "posted_at": "2026-12-21T21:04:13+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797887053.558629",
+      "summary_character_count": 102,
+      "summary_japanese": "キラルGC-FID/MSでBingpian 3製剤の組成を定量し、LPS刺激マクロファージと心臓微小血管内皮細胞で比較した。各製剤は炎症・接着分子遺伝子を異なる選択性で抑制し、作用はキラル組成と関連した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Differential Regulation of Inflammatory and Endothelial-Activation Genes by Three Pharmacopoeial Bingpian Products: Association with Chiral Composition"
     },
     "10.3390/nano16171099": {
       "doi": "10.3390/nano16171099",
