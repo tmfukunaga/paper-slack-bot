@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-19": 15,
     "2026-11-20": 15,
     "2026-11-21": 15,
     "2026-11-22": 15,
@@ -32,7 +31,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 15
+    "2026-12-21": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1893,6 +1892,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Asymmetric Synthesis of Chiral Oxaziridines"
+    },
+    "10.1002/adsc.70966": {
+      "doi": "10.1002/adsc.70966",
+      "posted_at": "2026-12-21T00:24:14+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797812654.629509",
+      "summary_character_count": 134,
+      "summary_japanese": "allenylic cyclic carbonatesとsodium sulfinatesのPd触媒的不斉allenylic置換により、C─S結合形成を通じて軸不斉sulfone-containing allenolsを高収率・良好～優秀なエナンチオ選択性で合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Palladium-Catalyzed Asymmetric Allenylic Substitution of Allenylic Cyclic Carbonates With Sodium Sulfinates: En Route to Axially Chiral Sulfone-Containing Allenols"
     },
     "10.1002/advs.202522741": {
       "doi": "10.1002/advs.202522741",
@@ -13227,6 +13239,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Planar-Chiral Cyclophanes: From Synthetic Strategies to Configurational Stability Control"
+    },
+    "10.1021/acs.accounts.6c00784": {
+      "doi": "10.1021/acs.accounts.6c00784",
+      "posted_at": "2026-12-21T00:24:38+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797812678.666439",
+      "summary_character_count": 123,
+      "summary_japanese": "水素結合供与基をもつキラル配位子でπ-allyl-Pd dipoleとdipolarophileを配向し、(3+2)、(4+2)、(7+2)、(10+x)環化付加の立体選択性を制御して、四級中心、S(IV)、平面・軸不斉を有する複素環を合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Taming pi-Allyl-Pd Dipoles with Hydrogen Bonding: A General Strategy for Stereoselective Cycloadditions"
     },
     "10.1021/acs.accounts.6c00786": {
       "doi": "10.1021/acs.accounts.6c00786",
@@ -27916,6 +27941,19 @@
       "summary_used_fallback": false,
       "title": "Drift of interfaces in forced stably-stratified turbulence and the role of vertically-sheared helical structures"
     },
+    "10.1093/mnras/stag2413": {
+      "doi": "10.1093/mnras/stag2413",
+      "posted_at": "2026-12-21T00:24:32+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797812672.751549",
+      "summary_character_count": 114,
+      "summary_japanese": "三次元torsional spine磁気リコネクションで、非圧縮流の運動ヘリシティと相対磁気ヘリシティの解析関係を導出した。両者の比は普遍定数ではなく電流構造と領域サイズに依存し、方位流の寄与は再結合領域サイズの4乗に比例する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Analytical relation between kinetic and magnetic helicity in three-dimensional torsional spine magnetic reconnection"
+    },
     "10.1093/nsr/nwag448": {
       "doi": "10.1093/nsr/nwag448",
       "posted_at": "2026-07-24T00:21:23+00:00",
@@ -28266,6 +28304,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Broadband ultrasensitive circular dichroism near the shot-noise limit"
+    },
+    "10.1117/1.ap.8.6.060502": {
+      "doi": "10.1117/1.ap.8.6.060502",
+      "posted_at": "2026-12-21T00:24:19+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797812659.595789",
+      "summary_character_count": 117,
+      "summary_japanese": "非線形選択性と不斉自己触媒による微小なエナンチオマー過剰の増幅を背景に、円偏光・構造化光による分子非対称性の導入・計測と、キラル材料のフォトニック機能化を論じる。光で偏りを与え、化学で増幅し、光学プローブで追跡する反応基盤を考察する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light and life’s handedness: from homochirality to chiral photonics"
     },
     "10.1117/1.jnp.20.042404": {
       "doi": "10.1117/1.jnp.20.042404",
@@ -36468,6 +36519,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Improving Radiological Quality of Proximal Femoral Nail Antirotation Fixation for Intertrochanteric Femoral Fractures: A Closed-Loop Clinical Audit of Reduction Quality, Tip-Apex Distance, and Helical Blade Position"
+    },
+    "10.84077/attila.2611.00030": {
+      "doi": "10.84077/attila.2611.00030",
+      "posted_at": "2026-12-21T00:24:28+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797812668.035479",
+      "summary_character_count": 117,
+      "summary_japanese": "2+1次元巨大Abelianゲージ理論で自己双対モードへの対角化と優先foliation射影を解析し、後者が双対性の位相空間閉包を破ると示した。非線形では二次模型のみが実解析的で、点電荷から任意子交換角θ=e²q_eq_m/mを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Helicity structure of massive three-dimensional electric-magnetic duality: preferred-foliation closure, nonlinear no-go theorem, and anyonic charge-flux phase"
     },
     "10.9734/ajocs/2026/v16i6489": {
       "doi": "10.9734/ajocs/2026/v16i6489",
