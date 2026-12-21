@@ -31,7 +31,7 @@
     "2026-12-18": 25,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 25
+    "2026-12-21": 30
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4161,6 +4161,19 @@
       "summary_used_fallback": false,
       "title": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel-Catalyzed Reductive Addition Reaction"
     },
+    "10.1002/anie-26-23874": {
+      "doi": "10.1002/anie-26-23874",
+      "posted_at": "2026-12-21T10:35:56+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797849356.068279",
+      "summary_character_count": 117,
+      "summary_japanese": "host–guest層状集合体とPEIA活性photoaggregatorを含む液晶前駆体を光照射し、5分以内に球状中間体を経て可逆的な1D繊維へ変換した。局所充填秩序は増強され、ROS生成とS. aureusへの抗菌活性が向上した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Constructing One-Dimensional Organic Architectures Through Light-Driven Dimensional Reduction of Self-Assemblies"
+    },
     "10.1002/anie-26-24663": {
       "doi": "10.1002/anie-26-24663",
       "posted_at": "2026-12-19T09:14:16+00:00",
@@ -5519,6 +5532,19 @@
       "summary_used_fallback": false,
       "title": "HSAB-Guided Design of Chiral Osmium Halides With Both Efficient Nonlinear Optical Properties and High Stability"
     },
+    "10.1002/anie.4233814": {
+      "doi": "10.1002/anie.4233814",
+      "posted_at": "2026-12-21T10:35:35+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797849335.281169",
+      "summary_character_count": 122,
+      "summary_japanese": "キラルbisamideを有する光応答性(E)-AzoBisの階層的超分子重合で、365/430 nm照射による解離残渣と準安定経路を結合し、反復照射で最終状態を変えず再集合の遅延時間が短縮する馴化様挙動を示した。熱リセットで初期応答も回復した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light-Controlled In Situ Habituation-Like Behavior in Supramolecular Polymerization"
+    },
     "10.1002/anie.4237539": {
       "doi": "10.1002/anie.4237539",
       "posted_at": "2026-08-23T01:10:41+00:00",
@@ -5869,6 +5895,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Light-Driven Out-of-Equilibrium Helicity Control in a Diarylethene-Helicene Photosystem"
+    },
+    "10.1002/anie.5358769": {
+      "doi": "10.1002/anie.5358769",
+      "posted_at": "2026-12-21T10:35:43+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797849343.174649",
+      "summary_character_count": 97,
+      "summary_japanese": "両末端配位固定化によりZn(II)超分子錯体S2/S3のD-A積層を制御し、co-facialなS3は空間共役を増強して可視光下のチオエーテル酸化で20分以内に>99%の転化率・選択性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Double-Ended Coordination Locking for Intramolecular Stacking Engineering in Supramolecular Photocatalysis"
     },
     "10.1002/anie.5363221": {
       "doi": "10.1002/anie.5363221",
@@ -11218,6 +11257,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality-Regulated Supramolecular Assemblies of Croconaine Dyes for Circularly Polarized Light-Selective Photothermal Heating"
+    },
+    "10.1002/smll.77221": {
+      "doi": "10.1002/smll.77221",
+      "posted_at": "2026-12-21T10:35:29+00:00",
+      "score": 33,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797849329.830249",
+      "summary_character_count": 102,
+      "summary_japanese": "NMI-Xaa-LPhe-OMeジペプチドをDCM-MCH中で自己集合させ、柔軟な非キラル残基はゲルと顕著な超分子キラリティーを与える一方、Ala導入は剛直化により球状形態となりゲル化しないことを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Exploring the Role of Structural Flexibility and Molecular Chirality of Amino Acids on the Supramolecular Assembly of Dipeptides"
     },
     "10.1002/smm2.70121": {
       "doi": "10.1002/smm2.70121",
@@ -26211,6 +26263,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral coronene diimide assemblies with strong chiroptical properties in solution and thin-films"
+    },
+    "10.1039/d6sc06149d": {
+      "doi": "10.1039/d6sc06149d",
+      "posted_at": "2026-12-21T10:35:48+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797849348.297129",
+      "summary_character_count": 134,
+      "summary_japanese": "水中でPt(II)またはPd(II)錯体とAu(III)錯体を、through-space charge transferとπ-πスタッキングで交互集合化した。CB[10]導入によりD-A対を包接する自己選別ヘテロ三元錯体へ切替え、メソスケール組織と光物性を調整した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Switching donor-acceptor alternating assemblies to self-sorted heteroternary inclusion complexes through host-guest complexation"
     },
     "10.1039/d6sc06298a": {
       "doi": "10.1039/d6sc06298a",
