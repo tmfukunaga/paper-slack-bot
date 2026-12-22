@@ -31,7 +31,7 @@
     "2026-12-19": 30,
     "2026-12-20": 30,
     "2026-12-21": 35,
-    "2026-12-22": 20
+    "2026-12-22": 25
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -19374,6 +19374,19 @@
       "summary_used_fallback": true,
       "title": "Connecting Conformational Landscapes with Bioactivity in Macrocyclic Kinase Inhibitors"
     },
+    "10.1021/acsomega.6c09015": {
+      "doi": "10.1021/acsomega.6c09015",
+      "posted_at": "2026-12-22T13:29:33+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797946173.867579",
+      "summary_character_count": 128,
+      "summary_japanese": "VO2・SiO2・Alからなる非対称十字型キラルMIMメタサーフェスを設計し、1.32 THzでCD−0.99、温度変調深さ99.85%を達成した。Babinet補完構造と鏡映対配置により、最大376および160 GHz/RIUの屈折率センシングを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Terahertz Imaging and Sensing Enabled by Temperature-Modulated Circular Dichroism Metasurfaces"
+    },
     "10.1021/acsomega.6c10705": {
       "doi": "10.1021/acsomega.6c10705",
       "posted_at": "2026-10-29T00:37:01+00:00",
@@ -26563,6 +26576,19 @@
       "summary_used_fallback": false,
       "title": "Urea-Directed Chiral Phosphoric Acid Catalysis Enables Highly Enantioselective Deracemization of Allylic Alcohols"
     },
+    "10.1039/d6sc07504e": {
+      "doi": "10.1039/d6sc07504e",
+      "posted_at": "2026-12-22T13:29:29+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797946169.093159",
+      "summary_character_count": 88,
+      "summary_japanese": "二重SN2'反応を用いるvinylic epoxideの脱酸素的ジアルキル化により、隣接する2つの三級全炭素不斉中心をもつキラルアルカンをモジュール式に合成する手法を報告した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Deoxygenative Dialkylation of Vinylic Epoxides to Chiral Alkanes by Double S N 2'"
+    },
     "10.1039/d6sc07607f": {
       "doi": "10.1039/d6sc07607f",
       "posted_at": "2026-12-19T09:14:48+00:00",
@@ -26627,6 +26653,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Programming complex pathway-driven self-assemblies in a minimal supramolecular biopolymer model"
+    },
+    "10.1039/d6tc03246j": {
+      "doi": "10.1039/d6tc03246j",
+      "posted_at": "2026-12-22T13:29:48+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797946188.527479",
+      "summary_character_count": 92,
+      "summary_japanese": "Scalemic BINAP薄膜の結晶化を、racemic framework内での歪み受容に着目して調べ、キラリティー組成が弱い分子間相互作用に基づく分子集合へ及ぼす影響を検討した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thin-Film Crystallization of Chiral Organics: Strain Accommodation of Scalemic BINAP in a Racemic Framework"
     },
     "10.1039/d6tc03460h": {
       "doi": "10.1039/d6tc03460h",
@@ -28356,6 +28395,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Circularly polarized luminescence of f-f transitions governed by chiral coordination sphere in Eu9(OH)10 clusters"
+    },
+    "10.1093/nsr/nwag778": {
+      "doi": "10.1093/nsr/nwag778",
+      "posted_at": "2026-12-22T13:29:24+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797946164.530589",
+      "summary_character_count": 88,
+      "summary_japanese": "強誘電ボルテックス管の48,920原子をsub-0.3 Å精度で電子トモグラフィー再構成し、軸方向分極がコアと周縁に不均一に広がること、有限の正味ヘリシティが残ることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality of ferroelectric vortex tubes engineered by delocalized axial polarization"
     },
     "10.1093/pnasnexus/pgag248": {
       "doi": "10.1093/pnasnexus/pgag248",
@@ -34205,6 +34257,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "On-Surface Synthesis and Electronic Structures of pi-Extended Porphyrins with Atomically Precise Graphitic-N Incorporation in the Second Coordination Sphere"
+    },
+    "10.31635/ccschem.026.202609039": {
+      "doi": "10.31635/ccschem.026.202609039",
+      "posted_at": "2026-12-22T13:29:44+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797946184.011939",
+      "summary_character_count": 135,
+      "summary_japanese": "camphorsulfonic acid-protonated naphthalene vinyl pyridine誘導体のキラル微結晶をSCSC [2+2]光環化付加で高発光性化し、形態と微小共振器を保って円偏光レーザーを活性化し、|g_laser|は0.8を超えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "In Situ Activation of Circularly Polarized Lasing via Single-Crystal-to-Single-Crystal [2+2] Photocycloaddition"
     },
     "10.31772/2712-8970-2026-27-3-543-552": {
       "doi": "10.31772/2712-8970-2026-27-3-543-552",
