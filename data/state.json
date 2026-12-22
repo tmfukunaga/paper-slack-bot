@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-20": 15,
     "2026-11-21": 15,
     "2026-11-22": 15,
     "2026-11-23": 20,
@@ -32,7 +31,7 @@
     "2026-12-19": 30,
     "2026-12-20": 30,
     "2026-12-21": 35,
-    "2026-12-22": 5
+    "2026-12-22": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -19505,6 +19504,19 @@
       "summary_used_fallback": false,
       "title": "Bidirectional Chiral-Achiral Coupling for Tunable Lateral Optical Forces in Nanoparticle Systems"
     },
+    "10.1021/acsphotonics.6c02068": {
+      "doi": "10.1021/acsphotonics.6c02068",
+      "posted_at": "2026-12-22T02:41:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797907300.184629",
+      "summary_character_count": 113,
+      "summary_japanese": "ノーダルライン半金属ZrSiSeの超高速Pauli-blocking過渡応答を偏光分解測定し、直線偏光によるバンド選択的励起に由来する選択則と、光学結合状態の軌道特性を反映するポンプ・プローブ相対ヘリシティ依存選択則を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral and Linear Selection Rules in the Nodal-Line Semimetal ZrSiSe"
+    },
     "10.1021/acsphyschemau.6c00112": {
       "doi": "10.1021/acsphyschemau.6c00112",
       "posted_at": "2026-09-11T04:41:41+00:00",
@@ -27617,6 +27629,19 @@
       "summary_used_fallback": true,
       "title": "Quasi-zero stiffness chiral combined metamaterials for broadband vibration isolation and load robustness"
     },
+    "10.1088/1361-665x/aecee0": {
+      "doi": "10.1088/1361-665x/aecee0",
+      "posted_at": "2026-12-22T02:41:45+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797907305.620279",
+      "summary_character_count": 119,
+      "summary_japanese": "非対称積層の三重らせんtape-springについて、初期曲率と3本の変形を考慮したエネルギー理論、圧縮回復試験、有限要素解析を構築した。巻き角と作動半径により剛性プロファイルを設計段階で規定し、幾何学のみで非線形応答をプログラムできた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Triple-helical tape-spring structure for reusable energy absorption and elastic recovery"
+    },
     "10.1088/1361-6668/aeb76c": {
       "doi": "10.1088/1361-6668/aeb76c",
       "posted_at": "2026-10-23T21:25:19+00:00",
@@ -30477,6 +30502,19 @@
       "summary_used_fallback": false,
       "title": "Polar Order and Chiral Modulations in Nematics"
     },
+    "10.21083/ajote.v15i3.8560": {
+      "doi": "10.21083/ajote.v15i3.8560",
+      "posted_at": "2026-12-22T02:41:24+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797907284.507739",
+      "summary_character_count": 91,
+      "summary_japanese": "ジンバブエ・Matobo農村部6校のECD centreで、30人への面接・観察を分析し、施設不足、教員の包摂教育準備不足、画一的教授法、スティグマが障害児の包摂を阻害すると示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Exploring factors hindering the inclusion of learners with disabilities in ECD schools in Matobo rural district, Zimbabwe"
+    },
     "10.21083/ajote.v15i3.9235": {
       "doi": "10.21083/ajote.v15i3.9235",
       "posted_at": "2026-12-21T21:04:22+00:00",
@@ -30749,6 +30787,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Creation of Chiral Molecular Glasses"
+    },
+    "10.2514/1.j067641": {
+      "doi": "10.2514/1.j067641",
+      "posted_at": "2026-12-22T02:41:35+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797907295.574009",
+      "summary_character_count": 105,
+      "summary_japanese": "同軸旋回流の入口密度比を実験・数値計算・大域線形安定性解析で検討し、一定密度で生じる単一らせん大域モードは密度比の増減で安定化した。高密度比では周方向速度低下、低密度比では密度・温度摂動の対流が減衰を支配した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Effect of Inlet Density Ratios on Helical Mode in Coaxial Swirling Flows"
     },
     "10.25259/ajc_57_2026": {
       "doi": "10.25259/ajc_57_2026",
@@ -34622,6 +34673,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Scalar Spin Chirality from Dissipative Pumping and Lamb-Shift Precession"
+    },
+    "10.3390/en19246147": {
+      "doi": "10.3390/en19246147",
+      "posted_at": "2026-12-22T02:41:29+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797907289.753489",
+      "summary_character_count": 121,
+      "summary_japanese": "液体窒素冷熱回収用シェル・二重らせんコイル熱交換器を実験・数値評価し、50 wt%エチレングリコール水溶液で最大4.50 kWの冷却を達成した。抵抗解析ではHTF―コイル間抵抗の大半を外部対流が占め、2次元ガス側モデルでコイル間隔を評価した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Experimental and Numerical Assessment of an Innovative Shell and Dual Helical Coil Heat Exchanger for Liquid Nitrogen Cold Energy Recovery"
     },
     "10.3390/eng7080423": {
       "doi": "10.3390/eng7080423",
