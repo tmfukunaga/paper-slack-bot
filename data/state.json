@@ -31,7 +31,8 @@
     "2026-12-19": 30,
     "2026-12-20": 30,
     "2026-12-21": 35,
-    "2026-12-22": 25
+    "2026-12-22": 25,
+    "2026-12-23": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -709,6 +710,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Stereochemically Defined Tröger's Base Derivatives for Interfacial Control in Inverted Perovskite Solar Cells"
+    },
+    "10.1002/adfm.80381": {
+      "doi": "10.1002/adfm.80381",
+      "posted_at": "2026-12-22T19:20:38+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797967238.698339",
+      "summary_character_count": 125,
+      "summary_japanese": "pyrazine環3個を骨格に持つo-HPP-3Pnで、酸または高バイアス電場により分子内水素結合を解離させ、through-space共役を伴う折り畳みヘリカル構造へ可逆変換した。STM-BJ測定でコンダクタンスは非ヘリカル構造より約3桁増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Conformational Reconfiguration of Helical Molecules With Tunable Molecular Conductance"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -1918,6 +1932,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Palladium-Catalyzed Asymmetric Allenylic Substitution of Allenylic Cyclic Carbonates With Sodium Sulfinates: En Route to Axially Chiral Sulfone-Containing Allenols"
+    },
+    "10.1002/adsc.70970": {
+      "doi": "10.1002/adsc.70970",
+      "posted_at": "2026-12-22T19:20:47+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797967247.624409",
+      "summary_character_count": 101,
+      "summary_japanese": "可逆的Zn(II)-BOX自己集合を利用し、磁性ビーズ上(S,S)-BOXで(R,R)-BOX型有機触媒を選択的に捕捉・放出する系を開発した。最大98%回収し、5サイクル後も収率・立体選択性を維持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Directed Magnetic Capture and Recycling of Homogeneous Organocatalysts"
     },
     "10.1002/advs.202522741": {
       "doi": "10.1002/advs.202522741",
@@ -24548,6 +24575,19 @@
       "summary_used_fallback": false,
       "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended pi-systems"
     },
+    "10.1038/s41467-026-80709-z": {
+      "doi": "10.1038/s41467-026-80709-z",
+      "posted_at": "2026-12-22T19:20:24+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797967224.344709",
+      "summary_character_count": 132,
+      "summary_japanese": "超分子二量体を形成するcarbazole官能化corannulene誘導体Cor-PPCDPAをperovskite上の界面層に用い、欠陥を不動態化し正孔抽出と物質移動抑制を実現した。PSCは26.92%、30×30 cm²モジュールは21.16%の効率を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Custom-synthesized corannulene supramolecular dimer as a multifunctional interlayer for scalable n-i-p perovskite solar modules"
+    },
     "10.1038/s41467-026-80806-z": {
       "doi": "10.1038/s41467-026-80806-z",
       "posted_at": "2026-12-11T09:15:30+00:00",
@@ -26562,6 +26602,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Organic triplet excited states of gold(i) complexes with carbo[n]helicene-ethynylene (n = 4-9) ligands: exciton localization and chiroptical properties"
+    },
+    "10.1039/d6sc07349b": {
+      "doi": "10.1039/d6sc07349b",
+      "posted_at": "2026-12-22T19:20:52+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797967252.387859",
+      "summary_character_count": 110,
+      "summary_japanese": "キラルリン酸触媒による脱対称化Pictet-Spengler反応で、反応点から約5 Å離れた軸性キラリティーを制御し、最大99:1 erの軸性キラルisoquinolineを与え、ealamine Fの全合成を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Remote atroposelective Pictet-Spengler desymmetrization enables the total synthesis of ealamine F"
     },
     "10.1039/d6sc07424c": {
       "doi": "10.1039/d6sc07424c",
@@ -33997,6 +34050,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Closing the (Antiaromatic) Cycle: On-Surface Synthesis and Imaging of Antikekulene"
+    },
+    "10.26434/chemrxiv.15014521/v1": {
+      "doi": "10.26434/chemrxiv.15014521/v1",
+      "posted_at": "2026-12-22T19:20:33+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797967233.036879",
+      "summary_character_count": 133,
+      "summary_japanese": "scissorshaped DPA dyadの末端をoligo(ethylene glycol)化し、水中でも約10 nm径の中空超分子ナノチューブを形成した。内壁のpyridyl基またはalkyl基により、Cu2+局在化と疎水性色素への励起エネルギー移動を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Adapting Supramolecular Nanotube Design from Organic Solvents to Aqueous Media"
     },
     "10.26434/chemrxiv.15014543/v1": {
       "doi": "10.26434/chemrxiv.15014543/v1",
