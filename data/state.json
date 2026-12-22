@@ -31,7 +31,7 @@
     "2026-12-19": 30,
     "2026-12-20": 30,
     "2026-12-21": 35,
-    "2026-12-22": 10
+    "2026-12-22": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -696,6 +696,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Intermolecular Charge-Transfer-Mediated Red Circularly Polarized Luminescence and Two-Photon-Excited Fluorescence in Chiral AIE-Active Cocrystals"
+    },
+    "10.1002/adfm.80233": {
+      "doi": "10.1002/adfm.80233",
+      "posted_at": "2026-12-22T05:32:43+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797917563.567049",
+      "summary_character_count": 110,
+      "summary_japanese": "キラルTröger's Base誘導体を逆型ペロブスカイト太陽電池の正孔選択層に用い、(S,S)-SC-9で白色LED下42.53%を達成した。粒界・界面再結合の抑制により、504 h後も初期効率の78%以上を保持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Stereochemically Defined Tröger's Base Derivatives for Interfacial Control in Inverted Perovskite Solar Cells"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -18003,6 +18016,19 @@
       "summary_used_fallback": false,
       "title": "Chirality-Dependent Cytotoxicity in Chiral Silver Indium Sulfide Quantum Dots"
     },
+    "10.1021/acsanm.6c04997": {
+      "doi": "10.1021/acsanm.6c04997",
+      "posted_at": "2026-12-22T05:32:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797917567.981259",
+      "summary_character_count": 130,
+      "summary_japanese": "らせん状Cu(I) iodide鎖をもつCuI-3TPPM/4TPPMのC5炭化水素選択吸着を検討し、CuI-3TPPMは298 K、50 kPaでisoprene/2-methylbutane選択性410を示し、breakthrough実験で分離を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Selective Adsorption of Isoprene from a C5 Hydrocarbon Mixture Using Nanoporous Pyridyl-Based Metal-Organic Frameworks Containing Helical Copper(I) Iodide Chains"
+    },
     "10.1021/acsanm.6c05317": {
       "doi": "10.1021/acsanm.6c05317",
       "posted_at": "2026-12-09T09:37:32+00:00",
@@ -25640,6 +25666,19 @@
       "summary_used_fallback": false,
       "title": "Europium-directed self-assembly of allyl bis(triazolyl)pyridine (btp) ligands"
     },
+    "10.1039/d6dt02222g": {
+      "doi": "10.1039/d6dt02222g",
+      "posted_at": "2026-12-22T05:33:00+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797917580.961959",
+      "summary_character_count": 123,
+      "summary_japanese": "Δ-/Λ-[Ru(phen)3]2+修飾ヘクトライト層間でrac-[Ir(nBuBQ)2Cl]にNa2BPSを配位させ、88%回収の[Ir(nBuBQ)2(BPS)]−を得た。生成物はΔ体82%に濃縮され、Λ体の少なくとも44%がΔ体へ反転した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantiomeric enrichment at a microcavity embedded in a modified clay: in-column reactions of a coordinatively unsaturated racemic iridium(iii) complex"
+    },
     "10.1039/d6dt02260j": {
       "doi": "10.1039/d6dt02260j",
       "posted_at": "2026-11-28T23:41:30+00:00",
@@ -27876,6 +27915,19 @@
       "summary_used_fallback": false,
       "title": "Phase-space dynamics of fast ions during abrupt MHD Bursts in the large helical device"
     },
+    "10.1088/1741-4326/aec88e": {
+      "doi": "10.1088/1741-4326/aec88e",
+      "posted_at": "2026-12-22T05:32:38+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797917558.437949",
+      "summary_character_count": 133,
+      "summary_japanese": "時間周波数分離、多ヘリシティ展開、Gaussian-process事前分布を統合したBayesian SXR tomographyにより、HL-3のMHD構造を直接再構成し、実験でn = 1 - 4と2 / 1 tearing modeを独立診断と整合して検出した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Time-frequency-informed Bayesian soft x-ray tomography for direct reconstruction of multi-scale and multi-helicity MHD structures"
+    },
     "10.1088/1742-5468/ae9931": {
       "doi": "10.1088/1742-5468/ae9931",
       "posted_at": "2026-09-03T11:15:32+00:00",
@@ -29643,6 +29695,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Optical Angular Momentum Oscillation in Effective Magnetic Field Modulated by Polarization Helicity"
+    },
+    "10.1364/oe.617936": {
+      "doi": "10.1364/oe.617936",
+      "posted_at": "2026-12-22T05:32:56+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797917576.074859",
+      "summary_character_count": 126,
+      "summary_japanese": "Laguerre-Gaussian光渦中のfrustrated tunneling ionizationを半古典モデルで解析し、強集光では偏光ヘリシティ反転がトンネル出口を変位させ、巻き数とヘリシティが同符号のとき束縛軌道が軸近傍に現れることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Frustrated tunneling ionization in Laguerre-Gaussian optical vortices: helicity-dependent dynamics"
     },
     "10.1364/oe.619863": {
       "doi": "10.1364/oe.619863",
