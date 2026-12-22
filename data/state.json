@@ -31,7 +31,7 @@
     "2026-12-19": 30,
     "2026-12-20": 30,
     "2026-12-21": 35,
-    "2026-12-22": 15
+    "2026-12-22": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -15657,6 +15657,19 @@
       "summary_used_fallback": false,
       "title": "Chiral Adsorption Geometry Prevents On-Surface Photoswitching of a Dithienylethene-Derived N-Heterocyclic Carbene"
     },
+    "10.1021/acs.jpclett.6c03534": {
+      "doi": "10.1021/acs.jpclett.6c03534",
+      "posted_at": "2026-12-22T10:14:53+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797934493.448389",
+      "summary_character_count": 125,
+      "summary_japanese": "ヘリカル共役高分子の自己無撞着tight-binding計算で、ヘリシティ誘起SOCが一重項・三重項を混成し、T0→S0変換を開いて一重項収率を27%以上へ高めることを示した。収率はhelix angleに対して非単調で、SOC強度とともに増加した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Helicity as a Heavy-Atom-Free Spin Filter: Triplet-to-Singlet Exciton Conversion in Chiral Light-Emitting Devices"
+    },
     "10.1021/acs.jpclett.6c03586": {
       "doi": "10.1021/acs.jpclett.6c03586",
       "posted_at": "2026-12-19T23:44:01+00:00",
@@ -19153,6 +19166,19 @@
       "summary_used_fallback": false,
       "title": "A2···D-A1 Supramolecular Engineering for Boosting NIR-II Emission of Gold Nanoclusters via Synergistic Excited-State Modulation"
     },
+    "10.1021/acsnano.6c17538": {
+      "doi": "10.1021/acsnano.6c17538",
+      "posted_at": "2026-12-22T10:15:01+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797934501.040949",
+      "summary_character_count": 131,
+      "summary_japanese": "4D-STEMに基づくvarifocal electron ptychographyでtwisted bilayer WS2を3D再構成し、5.51–17.97°で層間距離は増大、corrugationは減少し、helical chiralityを直接決定した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Third Dimension of Chiral Moiré Reconstruction in Twisted van der Waals Bilayers"
+    },
     "10.1021/acsnano.6c17873": {
       "doi": "10.1021/acsnano.6c17873",
       "posted_at": "2026-11-17T16:00:51+00:00",
@@ -22389,6 +22415,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Ion-Pairing-Induced Chirality Control in Dynamic Helical Pyrylium Salts: Molecular Design and Photophysical Properties"
+    },
+    "10.1021/jacs.6c24237": {
+      "doi": "10.1021/jacs.6c24237",
+      "posted_at": "2026-12-22T10:14:38+00:00",
+      "score": 40,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797934478.902829",
+      "summary_character_count": 378,
+      "summary_japanese": "An axially chiral β-aryl porphyrin-iridium complex catalyzed enantioselective C–H alkylation of N-methyl tertiary arylamines with trifluoromethyl ketone-derived N-triftosylhydrazones. The carbene-transfer reaction selectively functionalized the N-methyl group, furnishing diverse β-CF3-stereogenic tertiary amines in yields of up to 95% and enantioselectivities of up to 98% ee.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Enantioselective Synthesis of β-CF3-Stereogenic Tertiary Anilines via C-H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins"
     },
     "10.1021/jacs.6c24239": {
       "doi": "10.1021/jacs.6c24239",
@@ -28122,6 +28161,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Assembling Helicenes into Molecules, Polymers, and Cages: Designing Stereocontrol and Chiroptical Response"
+    },
+    "10.1093/bulcsj/uoag189": {
+      "doi": "10.1093/bulcsj/uoag189",
+      "posted_at": "2026-12-22T10:14:48+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797934488.210199",
+      "summary_character_count": 111,
+      "summary_japanese": "Δ/Λ中心キラリティをもつ八面体tris(β-diketonato) M-Cn（Ru, Ir）で、Ru-C8の鏡像異性体純品はらせん六方柱、ラセミ体はより安定なΔΛ交互対カラムを形成し、Wallach則が液晶にも成立した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Octahedral Metallomesogens with Δ/Λ Core Chirality: Extending Wallach’s Rule from Crystals to Liquid Crystals"
     },
     "10.1093/chemle/upag153": {
       "doi": "10.1093/chemle/upag153",
@@ -33893,6 +33945,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Closing the (Antiaromatic) Cycle: On-Surface Synthesis and Imaging of Antikekulene"
+    },
+    "10.26434/chemrxiv.15014543/v1": {
+      "doi": "10.26434/chemrxiv.15014543/v1",
+      "posted_at": "2026-12-22T10:14:30+00:00",
+      "score": 54,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797934470.214749",
+      "summary_character_count": 109,
+      "summary_japanese": "PM-β-CD被覆decaphenylene linkerを動的Au–C σ結合交換で環化し、金マクロ環中間体の還元的脱離により超大型[30]CPP誘導体を合成した。CD測定で被覆に由来するキロプチカル応答を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ultra-Large Chiral Cycloparaphenylene Synthesis via Au-C Bond-Exchange Self-Assembly of a Permethylated Cyclodextrin-Covered Decaphenylene Linker"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
