@@ -31,7 +31,7 @@
     "2026-12-20": 30,
     "2026-12-21": 35,
     "2026-12-22": 25,
-    "2026-12-23": 10
+    "2026-12-23": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4225,6 +4225,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Constructing One-Dimensional Organic Architectures Through Light-Driven Dimensional Reduction of Self-Assemblies"
+    },
+    "10.1002/anie-26-24265": {
+      "doi": "10.1002/anie-26-24265",
+      "posted_at": "2026-12-23T09:34:04+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798018444.363099",
+      "summary_character_count": 126,
+      "summary_japanese": "pyridine-anchored calix[4]pyrrole単一分子接合で、ゲスト認識により±1.0 V内のメモリスティブスイッチング、整流、負性微分抵抗を選択的に実現した。STM break-junction測定と計算で各機能の起源を解析した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular Programming of Single-Molecule Electronic Functions"
     },
     "10.1002/anie-26-24271": {
       "doi": "10.1002/anie-26-24271",
@@ -15669,6 +15682,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Tracking Chirality during Molecular Motor Photoisomerization via Simulated Time-Resolved Circular Dichroism"
+    },
+    "10.1021/acs.jpclett.6c03223": {
+      "doi": "10.1021/acs.jpclett.6c03223",
+      "posted_at": "2026-12-23T09:33:45+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798018425.036509",
+      "summary_character_count": 91,
+      "summary_japanese": "アキラル分子の回転角運動量分布に由来するキラル重ね合わせ状態を理論的に導出し、3つの非共面偏光による励起と位相敏感マイクロ波プローブで時間奇・偶キラリティを分離検出する条件を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Rotational Dynamics in the Molecular Frame: Breaking Symmetry with Angular Momentum"
     },
     "10.1021/acs.jpclett.6c03427": {
       "doi": "10.1021/acs.jpclett.6c03427",
@@ -27655,6 +27681,19 @@
       "summary_used_fallback": false,
       "title": "Aggregate formation of a shape-persistent acridine macrocycle via intermolecular pi-pi stacking"
     },
+    "10.1080/10610278.2026.2782905": {
+      "doi": "10.1080/10610278.2026.2782905",
+      "posted_at": "2026-12-23T09:33:54+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798018434.963329",
+      "summary_character_count": 132,
+      "summary_japanese": "マクロ環状host–guest研究の初学者向けに、主張ごとに必要な測定・実験および計算の最低限の検証・データ再利用情報を整理し、会合、親和性、化学量論、包接、結合幾何、熱力学的解釈、予測を区別して、データを超えない結論の報告を支援するチュートリアルレビューである。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "From empirical inclusion to predictive macrocyclic host-guest recognition: binding thermodynamics, data quality, and computational models"
+    },
     "10.1080/1064119x.2026.2720096": {
       "doi": "10.1080/1064119x.2026.2720096",
       "posted_at": "2026-08-29T12:16:59+00:00",
@@ -34127,6 +34166,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Ultra-Large Chiral Cycloparaphenylene Synthesis via Au-C Bond-Exchange Self-Assembly of a Permethylated Cyclodextrin-Covered Decaphenylene Linker"
+    },
+    "10.26434/chemrxiv.15014763/v1": {
+      "doi": "10.26434/chemrxiv.15014763/v1",
+      "posted_at": "2026-12-23T09:33:59+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798018439.583419",
+      "summary_character_count": 109,
+      "summary_japanese": "機械学習で探索したReactionAtlasのformose反応網をラセミック条件で監査し、鏡像種・反応や速度定数の欠落が大きなeeを生むことを示した。鏡像反応追加と障壁対称化を併用するとeeは丸め誤差レベルとなった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A racemic blank test for chiral kinetics on a machine-learned formose reaction network: an audit of ReactionAtlas"
+    },
+    "10.26599/nr.2026.94909050": {
+      "doi": "10.26599/nr.2026.94909050",
+      "posted_at": "2026-12-23T09:33:49+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798018429.785049",
+      "summary_character_count": 96,
+      "summary_japanese": "キラル超構造を利用したWS2 rollsを作製し、直線偏光と円偏光の双方に対する堅牢な応答を実証した。円・直線偏光感受性フォトディテクターの簡素な作製・小型化に向けた光電子材料として提案した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Application of chiral WS 2 rolls in circular/linear polarization-sensitive photodetectors"
     },
     "10.26599/nr.2026.94909085": {
       "doi": "10.26599/nr.2026.94909085",
