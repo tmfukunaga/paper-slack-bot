@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-21": 15,
     "2026-11-22": 15,
     "2026-11-23": 20,
     "2026-11-24": 16,
@@ -32,7 +31,7 @@
     "2026-12-20": 30,
     "2026-12-21": 35,
     "2026-12-22": 25,
-    "2026-12-23": 5
+    "2026-12-23": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -24614,6 +24613,19 @@
       "summary_used_fallback": false,
       "title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission"
     },
+    "10.1038/s41467-026-80849-2": {
+      "doi": "10.1038/s41467-026-80849-2",
+      "posted_at": "2026-12-23T01:02:14+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797987734.631969",
+      "summary_character_count": 99,
+      "summary_japanese": "Ru(II)とキラルN,O二官能性有機触媒の協働により、遊離アルコール含有anilineへの不斉カルベンN-H挿入を高化学選択的に行い、N-aryl α-amino ester誘導体を高収率で得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synergistic catalysis enables chemoselective asymmetric carbene N-H insertion of functionalized anilines"
+    },
     "10.1038/s41524-026-02311-7": {
       "doi": "10.1038/s41524-026-02311-7",
       "posted_at": "2026-09-06T20:00:27+00:00",
@@ -25615,6 +25627,19 @@
       "summary_used_fallback": false,
       "title": "Field-programmable skyrmions in a carrier-doped chiral antiferromagnet"
     },
+    "10.1039/d6cp02465c": {
+      "doi": "10.1039/d6cp02465c",
+      "posted_at": "2026-12-23T01:02:00+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797987720.648079",
+      "summary_character_count": 262,
+      "summary_japanese": "The study investigates spin-wave nonreciprocity in CoFeB/NiFe bilayers with a helical equilibrium state, focusing on the resulting frequency shift. A theoretical model was extended to describe the interaction-dependent nonreciprocity in these versatile bilayers.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Interaction-dependent spin-wave nonreciprocity in helical CoFeB/NiFe bilayers"
+    },
     "10.1039/d6cp02521h": {
       "doi": "10.1039/d6cp02521h",
       "posted_at": "2026-12-19T19:07:52+00:00",
@@ -25796,6 +25821,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "A simple and sustainable membrane-assisted process for the preparation of macrocyclic musks"
+    },
+    "10.1039/d6gc04884f": {
+      "doi": "10.1039/d6gc04884f",
+      "posted_at": "2026-12-23T01:02:06+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797987726.021159",
+      "summary_character_count": 88,
+      "summary_japanese": "医薬関連分子に広く含まれるキラル1-aminoindan誘導体の合成を目的に、工学的に改変したreductive aminaseを用いる生体触媒的不斉還元的アミノ化を開発した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asymmetric synthesis of chiral 1-aminoindan derivatives with engineered reductive aminases"
     },
     "10.1039/d6im00074f": {
       "doi": "10.1039/d6im00074f",
@@ -27746,6 +27784,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Interplay of Long-Range Interactions, Helical Chains, and Lone Pairs in Tellurium"
+    },
+    "10.1088/0256-307x/44/1/010707": {
+      "doi": "10.1088/0256-307x/44/1/010707",
+      "posted_at": "2026-12-23T01:02:25+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797987745.893199",
+      "summary_character_count": 127,
+      "summary_japanese": "楕円偏光で駆動したaltermagnet/superconductorヘテロ構造を理論提案し、s-wave対では自明相からカイラルトポロジカル超伝導相へ転移すること、混合s+d-wave対ではChern数最大4のFloquet相を実現可能なことを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Topological Superconductivity in Periodically Driven Altermagnet/Superconductor Heterostructures"
     },
     "10.1088/1361-6404/aea724": {
       "doi": "10.1088/1361-6404/aea724",
@@ -34739,6 +34790,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Geometric Frequency Mixing in Helical Waveguides via a One-Dimensional Covariant Helmholtz Model: Gauge Reduction and Spectral Splitting"
+    },
+    "10.3390/biomedicines14123046": {
+      "doi": "10.3390/biomedicines14123046",
+      "posted_at": "2026-12-23T01:02:20+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1797987740.444679",
+      "summary_character_count": 123,
+      "summary_japanese": "抗真菌薬ITZ結晶に約1.5%のnanographene oxideを反溶媒沈殿で組み込み、結晶性を保ったまま溶解度を約6倍、T50を55分から13分へ改善し、ラット経口投与でAUClastを138.6から321.8 h·ng/mLへ増加させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enhanced In Vitro Performance and In Vivo Pharmacokinetics of Nanographene Oxide-Incorporated Itraconazole"
     },
     "10.3390/biomimetics11090633": {
       "doi": "10.3390/biomimetics11090633",
