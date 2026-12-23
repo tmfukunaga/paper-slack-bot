@@ -31,7 +31,8 @@
     "2026-12-20": 30,
     "2026-12-21": 35,
     "2026-12-22": 25,
-    "2026-12-23": 15
+    "2026-12-23": 15,
+    "2026-12-24": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7254,6 +7255,19 @@
       "summary_used_fallback": false,
       "title": "In Situ Sonoafterglow Supramolecular Hydrogel From Natural Substrate for Post-Surgical Glioblastoma Treatment"
     },
+    "10.1002/anie.8640086": {
+      "doi": "10.1002/anie.8640086",
+      "posted_at": "2026-12-23T18:39:39+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798051179.593629",
+      "summary_character_count": 96,
+      "summary_japanese": "新規設計・合成したキラル鉄触媒FeX*2-7により、N-fluoroamidesの分子内ラジカルC–Hフッ素化を最大96:4のエナンチオ選択性で達成し、DFT計算で立体選択性の起源を解明した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioselective Intramolecular Radical C─H Fluorination of N -Fluoroamides by Non-Enzymatic Chiral Iron Catalysis"
+    },
     "10.1002/anie.8648830": {
       "doi": "10.1002/anie.8648830",
       "posted_at": "2026-07-25T21:13:47+00:00",
@@ -8722,6 +8736,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Structural Origin of Solvent-Responsive Propeller Chirality in PDI Hexamers"
+    },
+    "10.1002/chem.72001": {
+      "doi": "10.1002/chem.72001",
+      "posted_at": "2026-12-23T18:39:57+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798051197.204629",
+      "summary_character_count": 120,
+      "summary_japanese": "光学分割したn-octyl置換preHBP-RをTf2NHで高度に立体選択的Wagner-Meerwein転位させ、99% eeのHBP*-Rを得た。続く部位選択的benzylic酸化でHBP*を合成し、絶対配置と比旋光度を初めて決定した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "First Synthesis of Enantiopure Hexabenzo[4.4.4]propellane via a Highly Stereoselective Cyclizing Wagner-Meerwein Rearrangement"
+    },
+    "10.1002/chem.72017": {
+      "doi": "10.1002/chem.72017",
+      "posted_at": "2026-12-23T18:40:03+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798051203.120009",
+      "summary_character_count": 99,
+      "summary_japanese": "pillar[6]areneとferrocene修飾Tn抗原の包接でGEM搭載ナノ糖ワクチンを構築し、高密度抗原提示とFenton反応によるICD誘導で抗腫瘍免疫を増強し、腫瘍増殖を有意に抑制した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Pillar[6]arene-Based Supramolecular Nano-Glycovaccine for Enhanced Antitumor Immunotherapy"
     },
     "10.1002/chem.72020": {
       "doi": "10.1002/chem.72020",
@@ -30463,6 +30503,19 @@
       "summary_used_fallback": false,
       "title": "FINITE HOMOMORPHISM COUNTS DISTINGUISH MIXED CHIRALITY IN ITERATED TORUS-KNOT SUMS"
     },
+    "10.17721/fujcv14i2p85-106": {
+      "doi": "10.17721/fujcv14i2p85-106",
+      "posted_at": "2026-12-23T18:39:50+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798051190.865909",
+      "summary_character_count": 112,
+      "summary_japanese": "Cycloparaphenylene、pyrenylene、hexabenzocoronene誘導体の分子グラフを辺分割し、ベンゼン環数nに基づく第1～第3・修正Revan指数とM多項式を導出し、追加の位相記述子を算出した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Revan Degree-Based Topological Indices and M-Polynomials of Cycloparaphenylene and Its Derivatives"
+    },
     "10.17863/cam.134593": {
       "doi": "10.17863/cam.134593",
       "posted_at": "2026-09-25T03:25:10+00:00",
@@ -30813,6 +30866,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Polar Order and Chiral Modulations in Nematics"
+    },
+    "10.20944/preprints202612.2362.v1": {
+      "doi": "10.20944/preprints202612.2362.v1",
+      "posted_at": "2026-12-23T18:39:45+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798051185.462679",
+      "summary_character_count": 121,
+      "summary_japanese": "キラル複素環構築における不斉有機触媒反応を、NHC、CPAなどの活性化様式別に概説し、環化、DKR、atroposelective arylationや骨格編集を扱う。立体化学保持、機構検証、誘導体化時の劣化、触媒生産性を課題として整理する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Recent Advances in Asymmetric Organocatalysis for the Construction of Chiral Heterocyclic Frameworks"
     },
     "10.21083/ajote.v15i3.8560": {
       "doi": "10.21083/ajote.v15i3.8560",
