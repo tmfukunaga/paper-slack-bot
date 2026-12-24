@@ -31,7 +31,8 @@
     "2026-12-21": 35,
     "2026-12-22": 25,
     "2026-12-23": 15,
-    "2026-12-24": 15
+    "2026-12-24": 15,
+    "2026-12-25": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1906,6 +1907,19 @@
       "summary_used_fallback": false,
       "title": "Axially Chiral Sulfonic Acids for Atroposelective Synthesis of C-N Axially Chiral 1,2-Diarylbenzimidazoles"
     },
+    "10.1002/adsc.70922": {
+      "doi": "10.1002/adsc.70922",
+      "posted_at": "2026-12-24T18:18:14+00:00",
+      "score": 31,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798136294.880999",
+      "summary_character_count": 378,
+      "summary_japanese": "Based on the concept of Chiral Concomitance, aromatic tertiary amines derived from chiral prolinol were selectively N-oxidized to afford C–N axially chiral N-oxides. Intramolecular hydrogen bonding and DFT calculations supported configurational stability at ambient temperature, and the N-oxides were applied as chiral ligands in an enantioselective aza-Friedel–Crafts reaction.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Concept of Chiral Concomitance Enables the Discovery of a New Kind of Axial Chirality and Application in Constructions of Axially Chiral Aromatic Tertiary Amine N -Oxides"
+    },
     "10.1002/adsc.70935": {
       "doi": "10.1002/adsc.70935",
       "posted_at": "2026-12-07T06:11:52+00:00",
@@ -2373,6 +2387,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A NEAT Approach to Evolving Neural-Network-Based Optimization of Chiral Photonic Metasurfaces: Application of a NeuroEvolution-of-Augmenting-Topologies Pipeline"
+    },
+    "10.1002/aisy.70676": {
+      "doi": "10.1002/aisy.70676",
+      "posted_at": "2026-12-24T18:18:29+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798136309.479509",
+      "summary_character_count": 130,
+      "summary_japanese": "Topological chiral random walker（TCRW）を導入し、カイラル運動と逆向きの回転ノイズにより欠陥・無秩序下でも保護された境界電流を形成することを示した。複雑迷路の探索と自己集合で拡散運動を上回り、自己集合時間を約80%短縮した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Topological Chiral Random Walker"
     },
     "10.1002/ajoc.70576": {
       "doi": "10.1002/ajoc.70576",
@@ -18016,6 +18043,19 @@
       "summary_used_fallback": false,
       "title": "Intrinsically Chiral Gold Nanoparticles Induced by Dual Reductants for Electrochemical Enantiodiscrimination and Quantitative Detection of Tyrosine"
     },
+    "10.1021/acsami.6c19795": {
+      "doi": "10.1021/acsami.6c19795",
+      "posted_at": "2026-12-24T18:18:24+00:00",
+      "score": 23,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798136304.793059",
+      "summary_character_count": 129,
+      "summary_japanese": "glutamic acid由来配位子からNa/ZnまたはK/Znの3DエナンチオモルフィックMOFを合成し、P3121/P3221の鏡像結晶構造を確認した。L/D-tartaric acid添加で量子収率が0.37–0.60へ変化し、エナンチオ識別を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Engineering Two Pairs of Enantiomorphic Alkali-Zn Bimetallic 3D Metal-Organic Frameworks for Chiral Recognition"
+    },
     "10.1021/acsami.6c20363": {
       "doi": "10.1021/acsami.6c20363",
       "posted_at": "2026-12-06T07:33:56+00:00",
@@ -22142,6 +22182,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Local Structure and Dynamics of Three-Dimensional Covalent Organic Frameworks"
+    },
+    "10.1021/jacs.6c17574": {
+      "doi": "10.1021/jacs.6c17574",
+      "posted_at": "2026-12-24T18:18:19+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798136299.562659",
+      "summary_character_count": 99,
+      "summary_japanese": "4種の配位子からなるPd2L4ケージを分子設計し、熱力学制御と中間体の翻訳後修飾という2経路で合成した。同一配位子組成のPd2LaLbLcLdケージについて、経路ごとに異なる配列異性体を独立に得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Pathway-Dependent Access to Heteroleptic Coordination Cage Sequence Isomers"
     },
     "10.1021/jacs.6c17580": {
       "doi": "10.1021/jacs.6c17580",
@@ -26705,6 +26758,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Unlocking catalytic asymmetric transformations of sulfilimidoyl fluorides toward chiral sulfinimidate esters"
+    },
+    "10.1039/d6sc06777h": {
+      "doi": "10.1039/d6sc06777h",
+      "posted_at": "2026-12-24T18:18:34+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798136313.974239",
+      "summary_character_count": 98,
+      "summary_japanese": "軸不斉StackPhos配位子の合成を対象に、Pd触媒によるC(sp2)–Pカップリングを用いるモジュラーなエナンチオコンバージェント戦略を開発し、多段階合成に伴う利用上の制約への対応を目指した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantioconvergent Pd-Catalyzed C(sp 2 )-P Coupling:A Modular Strategy for the Assembly of Axially Chiral StackPhos Ligands"
     },
     "10.1039/d6sc06780h": {
       "doi": "10.1039/d6sc06780h",
