@@ -31,7 +31,7 @@
     "2026-12-21": 35,
     "2026-12-22": 25,
     "2026-12-23": 15,
-    "2026-12-24": 10
+    "2026-12-24": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -9126,6 +9126,19 @@
       "summary_used_fallback": false,
       "title": "Absolute Configuration Determination by Vibrational Circular Dichroism (VCD) Spectroscopy. A Primer With Best Practices"
     },
+    "10.1002/chir.70186": {
+      "doi": "10.1002/chir.70186",
+      "posted_at": "2026-12-24T09:50:34+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798105834.001909",
+      "summary_character_count": 105,
+      "summary_japanese": "Boc保護ジアミンからSchiff base部位をもつキラルdithiolene配位子をラセミ体・光学純品として合成し、Cu(II)錯形成前後の結晶内相互作用とUV-vis・CD特性を理論計算と併せて解析した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Schiff Base Functionalized Dithiolene Ligands: Synthesis, Coordination to Cu(II), and Chiroptical Properties"
+    },
     "10.1002/chir.70187": {
       "doi": "10.1002/chir.70187",
       "posted_at": "2026-12-17T09:16:23+00:00",
@@ -14019,6 +14032,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Vapor-Phase Engineering of Chiral 2D Perovskite Thin Films with Enhanced Chiroptical Response"
+    },
+    "10.1021/acs.chemmater.6c02862": {
+      "doi": "10.1021/acs.chemmater.6c02862",
+      "posted_at": "2026-12-24T09:50:17+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798105817.607389",
+      "summary_character_count": 124,
+      "summary_japanese": "Single-Chain Magnetsのキラル超分子ナノチューブを、アキラル配位子を用いるSergeants & Soldiers法でらせん富化metallogelへ変換し、SiO2上に薄膜化した。表面円二色性とSCM磁気ヒステリシスを観測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Helical Chirality Amplification in Thin Films of Single-Chain Magnet Nanotubes"
     },
     "10.1021/acs.chemrev.6c00011": {
       "doi": "10.1021/acs.chemrev.6c00011",
@@ -34309,6 +34335,45 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A racemic blank test for chiral kinetics on a machine-learned formose reaction network: an audit of ReactionAtlas"
+    },
+    "10.26434/chemrxiv.15014776/v1": {
+      "doi": "10.26434/chemrxiv.15014776/v1",
+      "posted_at": "2026-12-24T09:50:29+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798105829.380339",
+      "summary_character_count": 120,
+      "summary_japanese": "動的にラセミ化するiron tris(polypyridyl) complexのΔ/Λ平衡をΔ-TRISPHATで偏らせ、Pd配位集合により表面担持電気活性ネットワークへ固定化した。膜はPF6−への対イオン交換後もキラル光学応答を保持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Coordination Assembly Converts Dynamic Molecular Chirality into a Persistent Material Property"
+    },
+    "10.26434/chemrxiv.15014784/v1": {
+      "doi": "10.26434/chemrxiv.15014784/v1",
+      "posted_at": "2026-12-24T09:50:12+00:00",
+      "score": 46,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798105812.972909",
+      "summary_character_count": 120,
+      "summary_japanese": "(S/R-AMP)Cu2Cl6·H2Oをin situ Boc脱保護で合成し、単一不斉中心が水素結合を介して[Cu2Cl6]2−二量体・鎖へキラリティーを伝達する機構を解析した。両鏡像体薄膜はCl→Cu電荷移動帯で逆符号の円二色性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enantiomeric Lead-Free Copper(II) Chloride Hybrids: Chirality TRansfer and Chiroptical Response"
+    },
+    "10.26434/chemrxiv.15014793/v1": {
+      "doi": "10.26434/chemrxiv.15014793/v1",
+      "posted_at": "2026-12-24T09:50:24+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798105824.701969",
+      "summary_character_count": 116,
+      "summary_japanese": "光学純粋BINOLから4段階・総収率32%でBINOL-bis(nitronyl nitroxides)を合成し、ee>99%を達成した。CD、EPR、CVで軸不斉の保持、2不対電子と分子内スピン交換、等価な酸化還元環境を確認した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis and Characterization of BINOL-Bis(nitronyl nitroxide) Radicals: Insights from Circular Dichroism, Cyclic Voltammetry, EPR, HPLC and TGA"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
