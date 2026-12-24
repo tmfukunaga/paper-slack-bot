@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-22": 15,
     "2026-11-23": 20,
     "2026-11-24": 16,
     "2026-11-25": 20,
@@ -32,7 +31,7 @@
     "2026-12-21": 35,
     "2026-12-22": 25,
     "2026-12-23": 15,
-    "2026-12-24": 5
+    "2026-12-24": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -11636,6 +11635,19 @@
       "summary_used_fallback": false,
       "title": "Interligand interactions control narcissistic chiral self-sorting in the self-assembly of Pd6L8 octahedral cages for chiral sensing"
     },
+    "10.1007/s11665-026-15497-0": {
+      "doi": "10.1007/s11665-026-15497-0",
+      "posted_at": "2026-12-24T01:09:54+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798074594.369439",
+      "summary_character_count": 127,
+      "summary_japanese": "平板線材の層状および部分球状化パーライト鋼を巻角0、20、60°のhelical torsionで変形し、SEM、EBSD、硬さ分布を評価した。巻角増加により曲げの寄与と平均硬さが増し、せん断・曲げの複合作用は{111}<112>微細組織配向を改善した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Influence of Helical Torsion Degree on the Deformation Behavior of Two Pearlitic Steels’ Microstructures: Lamellar and Partially Spheroidized"
+    },
     "10.1007/s11814-026-00909-7": {
       "doi": "10.1007/s11814-026-00909-7",
       "posted_at": "2026-12-17T21:46:52+00:00",
@@ -12142,6 +12154,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Acid-base stimuli-responsive chiral liquid crystal assemblies toward multi-level anti-counterfeiting applications"
+    },
+    "10.1016/j.ecmx.2026.102570": {
+      "doi": "10.1016/j.ecmx.2026.102570",
+      "posted_at": "2026-12-24T01:10:08+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798074608.585109",
+      "summary_character_count": 121,
+      "summary_japanese": "中空らせん銅巻線を対象に、合成油系MWCNT・Al2O3ナノ流体の共役熱伝達を3D CFDで解析した。流量増加が導体温度低下を支配し、3 vol% MWCNTはRe=2500でNusselt数を約31%向上させた一方、圧力損失増加も示された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermohydraulic performance of synthetic oil-based MWCNT and Al2O3 nanofluids in a hollow helical copper winding: A 3D CFD study"
     },
     "10.1016/j.ejmp.2026.105900": {
       "doi": "10.1016/j.ejmp.2026.105900",
@@ -26213,6 +26238,19 @@
       "summary_used_fallback": true,
       "title": "Covalent-template synthesis, divergent functionalisation, and electrochemistry of quinone macrocycle [2]rotaxanes"
     },
+    "10.1039/d6ob01674j": {
+      "doi": "10.1039/d6ob01674j",
+      "posted_at": "2026-12-24T01:09:50+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798074590.016319",
+      "summary_character_count": 105,
+      "summary_japanese": "細胞毒性天然物detalosylkrasilnikolide Aのマクロ環コアを、Crimmins aldol反応などを反復して初合成した。Heck環化はRCMより有効で、45%収率・E選択的に環化体を与えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Stereoselective construction of the macrocyclic framework of detalosylkrasilnikolide A"
+    },
     "10.1039/d6ob01773h": {
       "doi": "10.1039/d6ob01773h",
       "posted_at": "2026-12-20T19:20:27+00:00",
@@ -27097,6 +27135,19 @@
       "summary_used_fallback": false,
       "title": "Recent Advances in Transition-Metal-Catalyzed Asymmetric Arylation for the Stereoselective Construction of Diverse Chiral Molecules"
     },
+    "10.1055/a-3037-4418": {
+      "doi": "10.1055/a-3037-4418",
+      "posted_at": "2026-12-24T01:10:04+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798074604.044869",
+      "summary_character_count": 98,
+      "summary_japanese": "容易に入手可能な基質からキラル八員環（ヘテロ）環を合成する有機触媒的不斉(4+4)環化付加を総説し、Lewis塩基・アミン・水素結合・キラルリン酸触媒の活性化様式、反応機構、特徴と課題を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Advances in Organocatalytic Asymmetric (4+4) Annulations for the Synthesis of Chiral Eight-Membered (Hetero)cycles"
+    },
     "10.1061/jenmdt.emeng-9175": {
       "doi": "10.1061/jenmdt.emeng-9175",
       "posted_at": "2026-10-15T21:24:05+00:00",
@@ -27824,6 +27875,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The strategy of chiral switches: lessons from the colorful case of zopiclone → eszopiclone insomnia drugs, globally"
+    },
+    "10.1086/743549": {
+      "doi": "10.1086/743549",
+      "posted_at": "2026-12-24T01:09:58+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798074598.927749",
+      "summary_character_count": 101,
+      "summary_japanese": "2022～2025年の中国西部・中部・東部農村世帯データを用い、幼児の認知・言語・運動発達遅延が広くみられ、その主因が養育者の不十分な育児実践であることを示し、全国規模の親教育プログラム拡大を提案した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Do Families in Rural Communities in Western, Central, and Eastern China Need ECD Parenting Programs? Challenges, Sources of the Challenges, and Solutions"
     },
     "10.1088/0256-307x/43/10/100401": {
       "doi": "10.1088/0256-307x/43/10/100401",
