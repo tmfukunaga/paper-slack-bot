@@ -31,7 +31,7 @@
     "2026-12-22": 25,
     "2026-12-23": 15,
     "2026-12-24": 15,
-    "2026-12-25": 10
+    "2026-12-25": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -3687,6 +3687,19 @@
       "summary_used_fallback": true,
       "title": "Catalytic Enantioselective Synthesis of Upper-rim-Functionalized Inherently Chiral Calix[4]arenes Through Desymmetrizing Reductive Amination"
     },
+    "10.1002/ange.7591895": {
+      "doi": "10.1002/ange.7591895",
+      "posted_at": "2026-12-25T09:53:48+00:00",
+      "score": 41,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798192428.752449",
+      "summary_character_count": 119,
+      "summary_japanese": "trans-1,2-cyclohexanediamine由来styrylpyridinium前駆体を水中で折り畳み、365 nm光による分子内[2+2]光環化で、96%収率・19:1ジアステレオ選択性の非対称キラル大環状化合物を合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Photochemical Synthesis of Desymmetrized Chiral Macrocycles via Aqueous Folding-to-Locking Preorganization"
+    },
     "10.1002/ange.7599397": {
       "doi": "10.1002/ange.7599397",
       "posted_at": "2026-09-17T03:25:10+00:00",
@@ -4278,6 +4291,19 @@
       "summary_used_fallback": false,
       "title": "Constructing One-Dimensional Organic Architectures Through Light-Driven Dimensional Reduction of Self-Assemblies"
     },
+    "10.1002/anie-26-23988": {
+      "doi": "10.1002/anie-26-23988",
+      "posted_at": "2026-12-25T09:53:44+00:00",
+      "score": 45,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798192424.413339",
+      "summary_character_count": 112,
+      "summary_japanese": "キラルアミノ酸を発光性MDTE骨格へ導入し、点キラリティーから分子・コレステリック液晶へ階層的にキラリティーを転写した。光環化でキロプティカル応答を増強し、HTP差最大170 μm−1の可逆制御と蛍光スイッチングを実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Extrinsic-Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches"
+    },
     "10.1002/anie-26-24265": {
       "doi": "10.1002/anie-26-24265",
       "posted_at": "2026-12-23T09:34:04+00:00",
@@ -4368,6 +4394,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dynamic Kinetic Asymmetric 1,2-Rearrangement Enabled the Construction of Contiguous Stereocenters"
+    },
+    "10.1002/anie-26-26428": {
+      "doi": "10.1002/anie-26-26428",
+      "posted_at": "2026-12-25T09:53:58+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798192438.700609",
+      "summary_character_count": 110,
+      "summary_japanese": "立体障害PDIと線状BPyを共集合させ、置換基と条件でリボン、ループ、らせんPDI-BPy共結晶を制御した。形態依存の光学フィードバックにより、直線リボンと均一ピッチらせんは約39 μJ cm−2の低閾値ASEを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Looped and Helical Perylene Diimide-Bipyridine Microcrystals Exhibit Morphology-Governed Amplified Spontaneous Emission"
     },
     "10.1002/anie.1026671": {
       "doi": "10.1002/anie.1026671",
@@ -6039,6 +6078,19 @@
       "summary_used_fallback": false,
       "title": "Light-Driven Out-of-Equilibrium Helicity Control in a Diarylethene-Helicene Photosystem"
     },
+    "10.1002/anie.5357450": {
+      "doi": "10.1002/anie.5357450",
+      "posted_at": "2026-12-25T09:53:53+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798192433.048029",
+      "summary_character_count": 122,
+      "summary_japanese": "0次元ハイブリッド金属ハライドR/S-(MMC)2(MUA)2In0.92Sb0.08Cl7で、UV照射により単結晶間の不斉[2+2]光二量化を誘起し、PLQYを58%から98%、|glum|を1.6×10−2から2.9×10−2へ向上させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Single-Crystal-to-Single-Crystal Asymmetric Photodimerization in Zero-Dimensional Hybrid Metal Halides With Enhanced Circularly Polarized Luminescence"
+    },
     "10.1002/anie.5358769": {
       "doi": "10.1002/anie.5358769",
       "posted_at": "2026-12-21T10:35:43+00:00",
@@ -6883,6 +6935,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Supramolecular Engineering of Dynamically Interlocked Dual-Stiffness Interphase for Biomimetic Strong and Tough Double Network Aerogel"
+    },
+    "10.1002/anie.7591895": {
+      "doi": "10.1002/anie.7591895",
+      "posted_at": "2026-12-25T09:53:39+00:00",
+      "score": 51,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798192419.741839",
+      "summary_character_count": 110,
+      "summary_japanese": "trans-1,2-cyclohexanediamine由来styrylpyridinium前駆体を水中で折り畳み、365 nm光による分子内[2+2]環化で、96%収率・19:1選択性の脱対称キラル大環状化合物を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Photochemical Synthesis of Desymmetrized Chiral Macrocycles via Aqueous Folding-to-Locking Preorganization"
     },
     "10.1002/anie.7599397": {
       "doi": "10.1002/anie.7599397",
