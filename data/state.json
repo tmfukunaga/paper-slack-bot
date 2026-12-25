@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-23": 20,
     "2026-11-24": 16,
     "2026-11-25": 20,
     "2026-11-26": 25,
@@ -32,7 +31,7 @@
     "2026-12-22": 25,
     "2026-12-23": 15,
     "2026-12-24": 15,
-    "2026-12-25": 5
+    "2026-12-25": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -47,6 +46,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chiral separation of chloroalkanes with the chromatographic column onboard Martian rovers"
+    },
+    "10.1002/1873-3468.70529": {
+      "doi": "10.1002/1873-3468.70529",
+      "posted_at": "2026-12-25T01:04:36+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798160676.872639",
+      "summary_character_count": 104,
+      "summary_japanese": "地球外生命起源の指標としてキラリティーを検討し、アミノ酸、糖、キラル炭化水素、クロロアルカンの4群について、鏡像体過剰が生物起源を示し得る一方、地質学的文脈、汚染、分子安定性を踏まえた解釈の必要性を評価した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality as a signature of life and its origins beyond Earth"
     },
     "10.1002/adem.71383": {
       "doi": "10.1002/adem.71383",
@@ -645,6 +657,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Ultrafast Multiplexed Chiroptical Switching in Terahertz Metasurfaces"
+    },
+    "10.1002/adfm.79884": {
+      "doi": "10.1002/adfm.79884",
+      "posted_at": "2026-12-25T01:04:27+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798160667.153309",
+      "summary_character_count": 121,
+      "summary_japanese": "PAMベクトルとサイト分解寄与に基づく対称性枠組みにより、構造的にアキラルな結晶中の隠れたカイラルフォノンを同定した。単層black phosphorusでは対称性低下で補償PAMが解放され、強誘電体では分極反転に伴いPAMの符号が反転した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Unlocking Hidden Chiral Phonon in Nonchiral Crystal"
     },
     "10.1002/adfm.80023": {
       "doi": "10.1002/adfm.80023",
@@ -4304,6 +4329,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
+    },
+    "10.1002/anie-26-25183": {
+      "doi": "10.1002/anie-26-25183",
+      "posted_at": "2026-12-25T01:04:22+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798160662.198669",
+      "summary_character_count": 116,
+      "summary_japanese": "ditopicからtetratopicへの接続性設計で構築したBSF-19aは、298 K・100 kPaでCO2を117.3 cm3·g−1吸着し、C2H2/CO2/C2H4混合物から純度>99.99%のC2H4を一段階精製した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Borane-Cluster-Anion-Pillared Supramolecular Framework for High-Capacity CO 2 Capture and One-Step C 2 H 4 Purification From Ternary Mixtures"
     },
     "10.1002/anie-26-25840": {
       "doi": "10.1002/anie-26-25840",
@@ -14383,6 +14421,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Alkali Metal-Directed Hierarchical Assembly of Pyridine-Dipyrrolate Metallomacrocycles"
+    },
+    "10.1021/acs.inorgchem.6c03331": {
+      "doi": "10.1021/acs.inorgchem.6c03331",
+      "posted_at": "2026-12-25T01:04:31+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798160671.818269",
+      "summary_character_count": 126,
+      "summary_japanese": "NiII、PdII、PtII、ZnIIを配位した5-DMIC錯体群を合成・構造解析し、Pt錯体が最も還元されやすく、最大1050 nmまでNIR吸収を示すことを明らかにした。初のMCD測定では、低対称性により応答がFaraday B項のみで支配された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis, Redox Properties, and Magneto-Optical Activity of a Homologous Set of Metallo-5,5-Dimethylisocorrole Complexes"
     },
     "10.1021/acs.inorgchem.6c03354": {
       "doi": "10.1021/acs.inorgchem.6c03354",
@@ -34440,6 +34491,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synthesis and Characterization of BINOL-Bis(nitronyl nitroxide) Radicals: Insights from Circular Dichroism, Cyclic Voltammetry, EPR, HPLC and TGA"
+    },
+    "10.26434/chemrxiv.15014802/v1": {
+      "doi": "10.26434/chemrxiv.15014802/v1",
+      "posted_at": "2026-12-25T01:04:15+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798160654.994279",
+      "summary_character_count": 390,
+      "summary_japanese": "A concise, scalable synthesis of bicyclic chiral alkyne 1, a key building block for an investigational oncology drug candidate, was developed from commercially available (-)-Vince lactam. The optimized six-step route uses a highly regioselective hydrosilylation–oxidation sequence and iridium-catalyzed reductive alkynylation, affording 1 in 38% overall yield without column chromatography.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Practical Synthesis of a Bicyclic Chiral Alkyne Building Block"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
