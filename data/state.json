@@ -31,7 +31,8 @@
     "2026-12-22": 25,
     "2026-12-23": 15,
     "2026-12-24": 15,
-    "2026-12-25": 15
+    "2026-12-25": 15,
+    "2026-12-26": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2504,6 +2505,19 @@
       "summary_used_fallback": true,
       "title": "Dynamic Kinetic Resolution for the Synthesis of Axially and Centrally Chiral Vinylarenes via Nickel-Catalyzed Reductive Addition Reaction"
     },
+    "10.1002/ange-26-23988": {
+      "doi": "10.1002/ange-26-23988",
+      "posted_at": "2026-12-25T18:19:17+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798222756.977629",
+      "summary_character_count": 101,
+      "summary_japanese": "キラルアミノ酸を発光MDTE骨格へ導入し、点不斉から分子・コレステリック液晶への階層的キラリティー移転を実現した。UV/可視光でHTP差最大170 μm−1、20サイクル後も振幅の99%以上を保持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Extrinsic-Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches"
+    },
     "10.1002/ange-26-24876": {
       "doi": "10.1002/ange-26-24876",
       "posted_at": "2026-12-06T00:06:17+00:00",
@@ -3270,6 +3284,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Light-Driven Out-of-Equilibrium Helicity Control in a Diarylethene-Helicene Photosystem"
+    },
+    "10.1002/ange.5357450": {
+      "doi": "10.1002/ange.5357450",
+      "posted_at": "2026-12-25T18:19:26+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798222766.123399",
+      "summary_character_count": 135,
+      "summary_japanese": "ゼロ次元ハイブリッド金属ハライドR/S-(MMC)2(MUA)2In0.92Sb0.08Cl7で、水素結合により配向したMUA+の立体選択的[2+2]光二量化を単結晶間で実現し、PLQYを58%から98%、|glum|を1.6×10−2から2.9×10−2へ向上させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Single-Crystal-to-Single-Crystal Asymmetric Photodimerization in Zero-Dimensional Hybrid Metal Halides With Enhanced Circularly Polarized Luminescence"
     },
     "10.1002/ange.5363221": {
       "doi": "10.1002/ange.5363221",
@@ -4329,6 +4356,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Crystalline Chiral Triphenylphosphine Cage Membranes via Space-Confined Assembly Enable Efficient Enantioseparation"
+    },
+    "10.1002/anie-26-24643": {
+      "doi": "10.1002/anie-26-24643",
+      "posted_at": "2026-12-25T18:19:30+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798222770.898519",
+      "summary_character_count": 123,
+      "summary_japanese": "半開放空孔とキラリティ適応型HPBを持つ水溶性八価カチオン性ケージが、W含有ペプチドの配列依存的コンフォメーションを誘起CDで識別した。WWW/WWWWからWWへのcarboxypeptidase A加水分解をCD反転としてリアルタイム追跡した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Adaptive Hexaphenylbenzene-Based Cage for Conformation-Resolved Chiroptical Sensing and Real Time Monitoring of Tryptophan Peptide Hydrolysis in Water"
     },
     "10.1002/anie-26-24663": {
       "doi": "10.1002/anie-26-24663",
@@ -26641,6 +26681,19 @@
       "summary_used_fallback": false,
       "title": "Core-chalcogen substitution in tub-shaped carbon nanobelts: a DFT study on structural mechanics, electronic thresholds, and charge transport parameters"
     },
+    "10.1039/d6ra10321a": {
+      "doi": "10.1039/d6ra10321a",
+      "posted_at": "2026-12-25T18:19:35+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798222775.052859",
+      "summary_character_count": 127,
+      "summary_japanese": "新規0Dキラルハイブリッド臭化パラジウム[(R)/(S)-C5H14N2]PdBr4を合成・構造解析し、DFTで[PdBr4]2−間Pd⋯Br相互作用を示した。(S)体はEg約1.56 eV、σac約10−4 Ω−1 cm−1と抗酸化・抗菌活性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral hybrid bromopalladates: crystal structures, theoretical investigation of the [PdBr 4] 2- ⋯[PdBr 4] 2- interactions, and physical properties and biological activities of [(S)-C 5 H 14 N 2]PdBr 4"
+    },
     "10.1039/d6sc04245g": {
       "doi": "10.1039/d6sc04245g",
       "posted_at": "2026-11-27T23:29:00+00:00",
@@ -28863,6 +28916,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality of ferroelectric vortex tubes engineered by delocalized axial polarization"
+    },
+    "10.1093/nsr/nwag789": {
+      "doi": "10.1093/nsr/nwag789",
+      "posted_at": "2026-12-25T18:19:21+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798222761.887339",
+      "summary_character_count": 113,
+      "summary_japanese": "中心不斉が誘起するらせん不斉を利用し、単一異性体のらせんキラル四座d8金属錯体85種をモジュール合成した。錯体は熱力学的に安定で異性化せず、深青色CP-OLEDで1000 cd m−2における外部量子効率31.8%を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Helically chiral tetradentate metal complexes: modular diastereoselective assembly and application as emitters"
     },
     "10.1093/pnasnexus/pgag248": {
       "doi": "10.1093/pnasnexus/pgag248",
