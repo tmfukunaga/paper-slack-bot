@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-24": 16,
     "2026-11-25": 20,
     "2026-11-26": 25,
     "2026-11-27": 25,
@@ -32,7 +31,7 @@
     "2026-12-23": 15,
     "2026-12-24": 15,
     "2026-12-25": 15,
-    "2026-12-26": 5
+    "2026-12-26": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -5949,6 +5948,19 @@
       "summary_used_fallback": false,
       "title": "4,9,13,18-Tetraazateropyrenes: Synthesis, Cross-Locked Saddle Packing and Unique Geometry Reorganization"
     },
+    "10.1002/anie.4847684": {
+      "doi": "10.1002/anie.4847684",
+      "posted_at": "2026-12-26T00:54:50+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798246490.167579",
+      "summary_character_count": 132,
+      "summary_japanese": "[Rh(chiral diene)OAc]2/CsOAc協働触媒により、vinylcycloalkanolsとarylboroxinesのSuzuki-Miyauraアリル化をγ選択的に進行させ、多様な軸不斉alkylidenecycloalkanesを合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asymmetric Suzuki-Miyaura Allylation With Tertiary Allylic Alcohols Toward Axial Chirality"
+    },
     "10.1002/anie.4933664": {
       "doi": "10.1002/anie.4933664",
       "posted_at": "2026-10-02T00:31:05+00:00",
@@ -7131,6 +7143,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Orientationally Coherent Chiral Nanoparticle Superlattices With Emergent and Tunable Collective Chiroptical Activity"
+    },
+    "10.1002/anie.7927499": {
+      "doi": "10.1002/anie.7927499",
+      "posted_at": "2026-12-26T00:54:55+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798246495.494519",
+      "summary_character_count": 87,
+      "summary_japanese": "Rac-1をAu被覆強磁性Ni基板へ吸着させ、STMで磁化方向依存のエナンチオ選択を観測した。上向き磁化はP体、下向き磁化はM体を優先し、加重eeは各51%と50%に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin-Controlled Enantioselective Adsorption of [2.2]Paracyclophanes at the Solution-Ferromagnet Interface"
     },
     "10.1002/anie.7937631": {
       "doi": "10.1002/anie.7937631",
@@ -18368,6 +18393,19 @@
       "summary_used_fallback": false,
       "title": "Chirality-Dependent Cytotoxicity in Chiral Silver Indium Sulfide Quantum Dots"
     },
+    "10.1021/acsanm.6c04890": {
+      "doi": "10.1021/acsanm.6c04890",
+      "posted_at": "2026-12-26T00:54:39+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798246479.323619",
+      "summary_character_count": 101,
+      "summary_japanese": "キラル配位子交換と遊離Br−による空孔パッシベーションを組み合わせたCSP法でperovskite QDを作製し、室温PLQY 93.1%、|glum| 5×10−3と偏光読出し型情報暗号化を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synergistic Multiligand-Passivated Chiral Perovskite Quantum Dots with Efficient Circularly Polarized Photoluminescence for Optical Information Encryption"
+    },
     "10.1021/acsanm.6c04997": {
       "doi": "10.1021/acsanm.6c04997",
       "posted_at": "2026-12-22T05:32:48+00:00",
@@ -19530,6 +19568,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Vertically Emitted Near-Infrared Perovskite Chiral Lasing via a Planar Bound State in the Continuum"
+    },
+    "10.1021/acsnano.6c19396": {
+      "doi": "10.1021/acsnano.6c19396",
+      "posted_at": "2026-12-26T00:54:44+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798246484.607319",
+      "summary_character_count": 100,
+      "summary_japanese": "半導体ナノクラスターを3D自己集合させ、nm級クラスターからcm級ヘリックスへ至る階層構造を作製した。蒸発速度差がらせん化を駆動し、濃度によりピッチを制御でき、CDは巨視的L/R配置に依存しなかった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Centimeter-Scale Hierarchical Helices from 3D Self-Assembly of Semiconductor Nanoclusters"
     },
     "10.1021/acsnano.6c19623": {
       "doi": "10.1021/acsnano.6c19623",
@@ -27057,6 +27108,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation"
+    },
+    "10.1039/d6sc07612b": {
+      "doi": "10.1039/d6sc07612b",
+      "posted_at": "2026-12-26T00:55:00+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798246500.392639",
+      "summary_character_count": 124,
+      "summary_japanese": "coumarin・benzothiazole系蛍光 supra-amphiphileを設計し、分光・顕微鏡・NMR等で自己集合を解析した。濃度依存的なoblique J-type凝集を含む準安定中間体を同定し、蛍光団置換がその観測可能性を左右した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways"
     },
     "10.1039/d6sc07826e": {
       "doi": "10.1039/d6sc07826e",
