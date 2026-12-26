@@ -31,7 +31,8 @@
     "2026-12-23": 15,
     "2026-12-24": 15,
     "2026-12-25": 15,
-    "2026-12-26": 15
+    "2026-12-26": 15,
+    "2026-12-27": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -4434,6 +4435,19 @@
       "summary_used_fallback": false,
       "title": "Dynamic Kinetic Asymmetric 1,2-Rearrangement Enabled the Construction of Contiguous Stereocenters"
     },
+    "10.1002/anie-26-26402": {
+      "doi": "10.1002/anie-26-26402",
+      "posted_at": "2026-12-26T17:18:59+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798305539.017239",
+      "summary_character_count": 117,
+      "summary_japanese": "diamino-triazoleと非対称trimellitic acidから歪んだ柱層状Zn-MOFを構築し、楕円細孔と極性部位によりC2H6/C3H8を選択吸着した。突破実験で高純度CH4の生産性244.7 L kg−1を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Distorted Pillar-Layered MOF Enabling Shape- and Site-Selective Molecular Recognition for Natural Gas Upgrading"
+    },
     "10.1002/anie-26-26428": {
       "doi": "10.1002/anie-26-26428",
       "posted_at": "2026-12-25T09:53:58+00:00",
@@ -6636,6 +6650,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Self-Assembly and Molecular Recognition by Synthetic Receptors at the Oil-Water Interface in Aqueous Microdroplets"
+    },
+    "10.1002/anie.6833307": {
+      "doi": "10.1002/anie.6833307",
+      "posted_at": "2026-12-26T17:18:53+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798305533.865909",
+      "summary_character_count": 119,
+      "summary_japanese": "Li6PS5Cl、calix@PANI、TTE/DMEからなる複合電解質を設計し、陰イオン選択認識と溶媒和再構築でLi+選択輸送・自己修復界面を実現した。導電率1.009×10−3 S cm−1、対称セルは14,000 h超安定作動した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self-Healing Sulfide-Based Solid-State Lithium Metal Batteries"
     },
     "10.1002/anie.6881077": {
       "doi": "10.1002/anie.6881077",
@@ -12089,6 +12116,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "ENANTIOSELECTIVE LOW-PRESSURE GAS CHROMATOGRAPHY COMBINED WITH TRIPLE QUADRUPOLE MASS SPECTROMETRY FOR THE ANALYSIS OF 107 CHIRAL AND ACHIRAL PESTICIDE RESIDUES IN WINE"
+    },
+    "10.1016/j.afc.2026.12.001": {
+      "doi": "10.1016/j.afc.2026.12.001",
+      "posted_at": "2026-12-26T17:18:44+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798305524.319989",
+      "summary_character_count": 121,
+      "summary_japanese": "a-plane sapphire上でNa2WO4液滴を核生成テンプレート、WOx蒸気を成長源とするWSe2リボンアレイを形成し、密度約3.1×10^3 mm−2、97.9%が平均方向±1°以内に配向し、均一なzigzag軸キラリティを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Templated Growth of High-Density WSe2 Ribbon Arrays with Uniform Chirality"
     },
     "10.1016/j.afres.2026.102418": {
       "doi": "10.1016/j.afres.2026.102418",
@@ -19029,6 +19069,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Asymmetric Convergent Assembly of Atropisomers Bearing Three Chiral Elements via Rhodium-Catalyzed Conjugate Addition"
+    },
+    "10.1021/acscatal.6c08531": {
+      "doi": "10.1021/acscatal.6c08531",
+      "posted_at": "2026-12-26T17:18:49+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798305529.461599",
+      "summary_character_count": 112,
+      "summary_japanese": "ortho置換anilineの不斉Ugi反応とHimbert [4 + 2]環化をキラルリン酸触媒下でワンポット化し、軸不斉から中心不斉への良好な転写により、最大92%収率・94% eeで脱芳香族化架橋環状dieneを得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Asymmetric Dearomatization of Anilines via a One-Pot Chiral Phosphoric Acid-Catalyzed Ugi and Himbert Reaction"
     },
     "10.1021/acscentsci.6c00969": {
       "doi": "10.1021/acscentsci.6c00969",
@@ -36012,6 +36065,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "A Novel Asymmetric Tooth Flank Modification Modeling Method for the Cylindrical Helical Gears"
+    },
+    "10.3390/molecules0004742913": {
+      "doi": "10.3390/molecules0004742913",
+      "posted_at": "2026-12-26T17:19:05+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798305545.461969",
+      "summary_character_count": 110,
+      "summary_japanese": "メソスコピック計算機シミュレーションにより、可逆結合をもつ櫛形超分子コポリマーが、親溶媒性チャネルを含む薄膜ポリマーソームへ自己集合することを示した。結合エネルギー、疎溶媒性成分濃度、結合可能単位の分布で形態を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Self-Assembly of Channelized Polymersomes in Supramolecular Copolymer Solutions"
     },
     "10.3390/molecules31142526": {
       "doi": "10.3390/molecules31142526",
