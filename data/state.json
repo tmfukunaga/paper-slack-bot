@@ -31,7 +31,7 @@
     "2026-12-23": 15,
     "2026-12-24": 15,
     "2026-12-25": 15,
-    "2026-12-26": 10
+    "2026-12-26": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13318,6 +13318,19 @@
       "summary_used_fallback": false,
       "title": "3D vs. 2D chiral aggregation of organic pi-conjugated dyes on water: intrinsic and non-reciprocal chiroptical properties in Langmuir-Schaefer thin films"
     },
+    "10.1016/j.sampre.2026.100270": {
+      "doi": "10.1016/j.sampre.2026.100270",
+      "posted_at": "2026-12-26T09:26:13+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798277173.260959",
+      "summary_character_count": 113,
+      "summary_japanese": "cyclodextrins、cucurbiturils、pillararenes、calixarenesを用いるSPE吸着材を総説し、認識相互作用、ポリマー・複合材設計、回収率と選択性の根拠、再生・持続可能性の課題を検討した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Macrocycles in sample preparation: extraction enhancers or selectivity amplifiers? Part I: macrocycle-based sorbents"
+    },
     "10.1016/j.snb.2026.140942": {
       "doi": "10.1016/j.snb.2026.140942",
       "posted_at": "2026-09-24T11:07:24+00:00",
@@ -16034,6 +16047,19 @@
       "summary_used_fallback": false,
       "title": "Rigidity Modulates Folding Kinetics and Structure-Property Relationships in Dinuclear Pt(II) Metallofoldamers"
     },
+    "10.1021/acs.jpclett.6c03906": {
+      "doi": "10.1021/acs.jpclett.6c03906",
+      "posted_at": "2026-12-26T09:26:08+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798277168.595089",
+      "summary_character_count": 94,
+      "summary_japanese": "binaphthyl-bridged imidazole dimer対を連結した2種のキラルイオン性大環状photoswitchは、可視光応答後の逐次熱逆反応で負の速度論的協同性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Negative Kinetic Cooperativity in the Stepwise Thermal Back-Reactions of Chiral Ionic Macrocyclic Photoswitches"
+    },
     "10.1021/acs.langmuir.6c01158": {
       "doi": "10.1021/acs.langmuir.6c01158",
       "posted_at": "2026-07-23T03:04:22+00:00",
@@ -16696,6 +16722,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Internal Symmetry-Driven Modal Convergence Enhances Chiral Scattering"
+    },
+    "10.1021/acs.nanolett.6c05576": {
+      "doi": "10.1021/acs.nanolett.6c05576",
+      "posted_at": "2026-12-26T09:26:28+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798277188.060379",
+      "summary_character_count": 118,
+      "summary_japanese": "Re(CO)5ClでPFO-BPyを除去し、完全なvan der Waals間隔をもつ超清浄(6,5) SWCNTを調製した。電子顕微鏡・回折で最低98.7%の(6,5)優勢とエナンチオマー等量分布を確認し、トランジスタ特性も改善した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Correlating Optical and Microscopic Purity for Ultraclean Single-Chirality Carbon Nanotube with Perfect van der Waals Spacing"
     },
     "10.1021/acs.oprd.6c00194": {
       "doi": "10.1021/acs.oprd.6c00194",
@@ -19107,6 +19146,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Mesoscale Chiroptical Order in Achiral Metal-Halide Nanoplatelet Assemblies"
+    },
+    "10.1021/acsenergylett.6c03473": {
+      "doi": "10.1021/acsenergylett.6c03473",
+      "posted_at": "2026-12-26T09:26:23+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798277183.821719",
+      "summary_character_count": 124,
+      "summary_japanese": "Auナノ粒子・キラル配位子・NiFe触媒を組み込んだTiO2光アノードを走査電気化学顕微鏡で解析し、L-cysteineとglutathioneがプラズモン励起下の酸素発生を増強した。結果はCISSによるホットキャリアのスピン選択的移動と整合する。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Dependent Oxygen Evolution in Chiral-Molecule-Modified Plasmonic Photoanodes"
     },
     "10.1021/acsmacrolett.6c00449": {
       "doi": "10.1021/acsmacrolett.6c00449",
@@ -22857,6 +22909,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Double-Locked Supramolecular Networking for Highly Efficient Circularly Polarized Luminescence in 3D Metal-Free Chiral Perovskite"
+    },
+    "10.1021/jacs.6c25011": {
+      "doi": "10.1021/jacs.6c25011",
+      "posted_at": "2026-12-26T09:26:18+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798277178.515199",
+      "summary_character_count": 118,
+      "summary_japanese": "脂肪族カルボン酸のカルボキシル炭素を電気化学的PCETでNi結合カルボニル中間体へ取り込み、配位子リレーによりアルケン・アルキルハライドとの不斉三成分カップリングを行い、高エナンチオ選択的にキラルdialkyl ketoneを合成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones"
     },
     "10.1021/jacsau.6c00661": {
       "doi": "10.1021/jacsau.6c00661",
