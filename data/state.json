@@ -32,7 +32,7 @@
     "2026-12-24": 15,
     "2026-12-25": 15,
     "2026-12-26": 15,
-    "2026-12-27": 5
+    "2026-12-27": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2518,6 +2518,19 @@
       "summary_used_fallback": false,
       "title": "Extrinsic-Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches"
     },
+    "10.1002/ange-26-24643": {
+      "doi": "10.1002/ange-26-24643",
+      "posted_at": "2026-12-26T21:23:40+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798320220.656509",
+      "summary_character_count": 112,
+      "summary_japanese": "半開放空孔とキラリティ適応型HPBユニットを持つ水溶性八価カチオン性ケージを設計し、W含有ペプチドの配列依存的構造を誘起CDで識別した。carboxypeptidase Aによる加水分解をCD反転としてリアルタイム追跡した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirality-Adaptive Hexaphenylbenzene-Based Cage for Conformation-Resolved Chiroptical Sensing and Real Time Monitoring of Tryptophan Peptide Hydrolysis in Water"
+    },
     "10.1002/ange-26-24876": {
       "doi": "10.1002/ange-26-24876",
       "posted_at": "2026-12-06T00:06:17+00:00",
@@ -3128,6 +3141,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "HSAB-Guided Design of Chiral Osmium Halides With Both Efficient Nonlinear Optical Properties and High Stability"
+    },
+    "10.1002/ange.4233814": {
+      "doi": "10.1002/ange.4233814",
+      "posted_at": "2026-12-26T21:23:45+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798320225.134129",
+      "summary_character_count": 117,
+      "summary_japanese": "キラルbisamideをもつ光応答性azobenzene誘導体(E)-AzoBisで、365/430 nm照射による解離・再集合を反復し、残存凝集体が再集合の誘導期を段階的に短縮する馴化様挙動を示した。熱リセットで初期応答は回復した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light-Controlled In Situ Habituation-Like Behavior in Supramolecular Polymerization"
     },
     "10.1002/ange.4320069": {
       "doi": "10.1002/ange.4320069",
@@ -13696,6 +13722,19 @@
       "summary_used_fallback": false,
       "title": "Transition Dipole Moment Engineering of Achiral Dichroic Dyes: New Strategies for Regulating Circularly Polarized Luminescence in Chiral Liquid Crystals"
     },
+    "10.1021/acs.accounts.6c00690": {
+      "doi": "10.1021/acs.accounts.6c00690",
+      "posted_at": "2026-12-26T21:23:35+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798320215.544289",
+      "summary_character_count": 108,
+      "summary_japanese": "酸補助C–S結合開裂により、温和な条件で混合原子価Cu(I)/Cu(II)銅硫化物ナノクラスターを原子精度で合成した。中間体から二段階生成機構を示し、キラル化、単原子移動、CdSクラスターへのカチオン交換を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Binary Semiconductor Nanoclusters: Extending from a Copper Sulfide Case"
+    },
     "10.1021/acs.accounts.6c00698": {
       "doi": "10.1021/acs.accounts.6c00698",
       "posted_at": "2026-12-18T11:59:08+00:00",
@@ -14137,6 +14176,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Rare Asymmetric Threefold Interpenetrated Co(II) Framework Crystallizing in a Chiral Space Group: Auxiliary Ligand-Directed Assembly, Magnetic and Antibacterial Properties"
+    },
+    "10.1021/acs.cgd.6c01352": {
+      "doi": "10.1021/acs.cgd.6c01352",
+      "posted_at": "2026-12-26T21:23:50+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798320230.894499",
+      "summary_character_count": 114,
+      "summary_japanese": "RS-phenprocoumon-quinine系を溶媒・化学量論比別に固相探索し、複数のdiastereomeric salt相を同定した。単結晶X線解析から、分割効率が化学量論とsolvate性の均衡に依存することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Solvent- and Stoichiometry-Dependent Phase Behavior in the Chiral Separation of Phenprocoumon with Quinine"
     },
     "10.1021/acs.cgd.6c01430": {
       "doi": "10.1021/acs.cgd.6c01430",
@@ -31646,6 +31698,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dynamics of helical vortex filaments in nonviscous incompressible flows"
+    },
+    "10.24061/2707-8728.2.2026.6": {
+      "doi": "10.24061/2707-8728.2.2026.6",
+      "posted_at": "2026-12-26T21:23:30+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798320210.686239",
+      "summary_character_count": 107,
+      "summary_japanese": "COVID-19後6～36か月の18～40歳340人の血液塗抹標本をMueller matrix顕微鏡で解析し、光学活性の高次統計量は対照群・経過時期間の識別でbalanced accuracy最大92%を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "DIAGNOSTIC VALUE OF MUELLER-MATRIX ANALYSIS OF BLOOD FILM OPTICAL ACTIVITY ONE TO THREE YEARS AFTER COVID-19"
     },
     "10.24127/trb.v15i2.5635": {
       "doi": "10.24127/trb.v15i2.5635",
