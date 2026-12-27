@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-25": 20,
     "2026-11-26": 25,
     "2026-11-27": 25,
     "2026-11-28": 25,
@@ -32,7 +31,7 @@
     "2026-12-24": 15,
     "2026-12-25": 15,
     "2026-12-26": 15,
-    "2026-12-27": 10
+    "2026-12-27": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2452,6 +2451,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Elements of Chiral Brønsted Acids for Stereoselective Transformations"
+    },
+    "10.1002/ajoc.70628": {
+      "doi": "10.1002/ajoc.70628",
+      "posted_at": "2026-12-27T04:18:35+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798345115.266289",
+      "summary_character_count": 127,
+      "summary_japanese": "白金媒介環化と還元的脱離により矩形cofacial porphyrin dimer Ni-CPDを合成し、脱金属化でH2-CPDも得た。X線結晶構造解析で、面間距離4.417 Å、横ずれ11.354 Åのslipped配列を確認し、両者の光物性を調べた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Rectangular Cofacial Porphyrin Dimer: Synthesis, Structure, and Photophysical Properties"
     },
     "10.1002/alz71965_004057": {
       "doi": "10.1002/alz71965_004057",
@@ -15202,6 +15214,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Modular Biomimetic Strategy toward Discovery of Macrocyclic Sulfonamides as SIRT3 Activators against Heart Failure"
+    },
+    "10.1021/acs.jmedchem.6c02837": {
+      "doi": "10.1021/acs.jmedchem.6c02837",
+      "posted_at": "2026-12-27T04:18:53+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798345133.174729",
+      "summary_character_count": 101,
+      "summary_japanese": "Erdafitinib由来大環状FGFR阻害剤を設計・合成し、17iはFGFR1–3を0.75–1.17 nMで阻害し、FGFR4に約50倍の選択性とSNU-16異種移植モデルで経口抗腫瘍効果を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Design, Synthesis, and Biological Evaluation of Erdafitinib-Derived Macrocycles as Potent FGFR1-3 Inhibitors with Improved Selectivity and Pharmacokinetic Profiles"
     },
     "10.1021/acs.jnatprod.6c00757": {
       "doi": "10.1021/acs.jnatprod.6c00757",
@@ -36989,6 +37014,19 @@
       "summary_used_fallback": false,
       "title": "Chiral Picene Synthesis and Unexpected Transformations Catalyzed by Brønsted Acid"
     },
+    "10.37859/jst.v13i2.13054": {
+      "doi": "10.37859/jst.v13i2.13054",
+      "posted_at": "2026-12-27T04:18:44+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798345124.437119",
+      "summary_character_count": 124,
+      "summary_japanese": "Pyrolysis reactor用helical pipeの流速影響をSST k-ω CFDで解析し、19–23 m/sで二次流れと圧力損失が増大した。出口温度は約506 Kから514 Kへ上昇し、19 m/sが圧損と温度分布のバランスを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Effect of Inlet Velocity on Pressure Drop and Temperature Distribution in a Helical Pipe for a Pyrolysis Reactor"
+    },
     "10.3847/1538-4357/ae92f9": {
       "doi": "10.3847/1538-4357/ae92f9",
       "posted_at": "2026-09-11T07:57:26+00:00",
@@ -37574,6 +37612,19 @@
       "summary_used_fallback": false,
       "title": "A Study on a Performance Verification System for the Application of CPP to Domestically Produced Naval Weapon Systems"
     },
+    "10.5829/ije.2027.40.07a.06": {
+      "doi": "10.5829/ije.2027.40.07a.06",
+      "posted_at": "2026-12-27T04:18:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798345120.712129",
+      "summary_character_count": 134,
+      "summary_japanese": "非ニュートンnanofluidを用いるshell-and-tube heat exchangerを3次元CFDで評価し、楕円管は円管比で総合効率係数を31–39%向上させた。40°のhelical baffleとCarreauモデルも、それぞれ効率向上に有効と示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermal Performance Evaluation of Shell-and-Tube Heat Exchangers with Elliptical Tubes and Helical Baffles Using Non-Newtonian Nanofluids"
+    },
     "10.59141/jist.v7i8.9238": {
       "doi": "10.59141/jist.v7i8.9238",
       "posted_at": "2026-10-21T03:18:57+00:00",
@@ -37859,6 +37910,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Electronic Circular Dichroism Spectra of 3,3-Disubstituted Cyclohexanone Derivatives and Their Conformations (4)"
+    },
+    "10.69693/dcs.v3i2.151": {
+      "doi": "10.69693/dcs.v3i2.151",
+      "posted_at": "2026-12-27T04:18:49+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798345128.988859",
+      "summary_character_count": 126,
+      "summary_japanese": "KKNIに基づく高等教育カリキュラム再構築を対象に、文献統合研究でCPLへの学際的統合枠組みを検討した。CPLは資格要件、卒業生像、横断的学習内容、学習経験、評価をつなぎ、分野貢献のマッピング、問題・プロジェクト課題、知識統合を測る評価が必要と示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Rekonstruksi Kurikulum Perguruan Tinggi Berbasis KKNI: Mengintegrasikan Pendekatan Multidisipliner dalam Capaian Pembelajaran Lulusan (CPL)"
     },
     "10.70773/revistatopicos/793468269": {
       "doi": "10.70773/revistatopicos/793468269",
