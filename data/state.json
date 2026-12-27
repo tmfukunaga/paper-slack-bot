@@ -31,7 +31,7 @@
     "2026-12-24": 15,
     "2026-12-25": 15,
     "2026-12-26": 15,
-    "2026-12-27": 15
+    "2026-12-27": 20
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -12519,6 +12519,19 @@
       "summary_used_fallback": false,
       "title": "Chiral resolution of profoxydim: Implications for herbicidal efficacy and ecotoxicological assessment"
     },
+    "10.1016/j.eurpolymj.2026.115292": {
+      "doi": "10.1016/j.eurpolymj.2026.115292",
+      "posted_at": "2026-12-27T12:40:24+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798375224.499809",
+      "summary_character_count": 115,
+      "summary_japanese": "cyclodextrins、cucurbiturilsなどの有機大環状分子を膜・多孔質ネットワーク等のポリマーへ添加・構造成分として導入する手法を概説し、分子認識、選択分離、センシング、汚染物質除去と合成・加工上の課題を整理した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Organic macrocycles in polymer design and functionalization"
+    },
     "10.1016/j.fuel.2026.141334": {
       "doi": "10.1016/j.fuel.2026.141334",
       "posted_at": "2026-09-14T19:51:44+00:00",
@@ -22922,6 +22935,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Enantioconvergent N -Alkylation of Indoles with Alcohols Promoted by an Axially Chiral Iridacycle"
+    },
+    "10.1021/jacs.6c21133": {
+      "doi": "10.1021/jacs.6c21133",
+      "posted_at": "2026-12-27T12:40:20+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798375220.240559",
+      "summary_character_count": 114,
+      "summary_japanese": "BN-embedded double helicene骨格をもつキラル有機半導体単結晶を作製し、磁気伝導AFMでCISSを評価した。18–330 nmでスピン偏極は厚さとともに増大して最大化し、330 nmまで顕著に維持された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies"
     },
     "10.1021/jacs.6c21549": {
       "doi": "10.1021/jacs.6c21549",
@@ -35168,6 +35194,32 @@
       "summary_used_fallback": false,
       "title": "On-Surface Synthesis and Electronic Structures of pi-Extended Porphyrins with Atomically Precise Graphitic-N Incorporation in the Second Coordination Sphere"
     },
+    "10.31635/ccschem.026.202608814": {
+      "doi": "10.31635/ccschem.026.202608814",
+      "posted_at": "2026-12-27T12:40:28+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798375228.822769",
+      "summary_character_count": 104,
+      "summary_japanese": "有機超伝導体κ-(BEDT-TTF) 2 Cu(NCS) 2は、キラル極性空間群P2 1で結晶化し、[Cu(NCS) 2 ]−副格子に由来する室温強誘電性・圧電性と、転移温度約10 KのII型超伝導を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Organic Superconductor κ-(BEDT-TTF) 2 Cu(NCS) 2 is a Homochiral Ferroelectric Crystal"
+    },
+    "10.31635/ccschem.026.202608865": {
+      "doi": "10.31635/ccschem.026.202608865",
+      "posted_at": "2026-12-27T12:40:36+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798375236.729149",
+      "summary_character_count": 127,
+      "summary_japanese": "超分子ビルディングブロックに動的β-ketoenamine結合を導入し、交換反応で潜在的ビルディングブロックを重合可能なモノマーへ変換した。置換基電子性により交換平衡・速度を調整して重合体量と時間尺度を定量制御し、既存重合体間の可逆的状態変換も実現した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Reaction-Programmed Supramolecular Polymerization Through Dynamic β-Ketoenamine Exchange"
+    },
     "10.31635/ccschem.026.202609039": {
       "doi": "10.31635/ccschem.026.202609039",
       "posted_at": "2026-12-22T13:29:44+00:00",
@@ -37819,6 +37871,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Mirror-Image Synthetic DNA Helical Fibers for Chiroptical and Enantioselective Catalytic Applications"
+    },
+    "10.65294/vxya4592": {
+      "doi": "10.65294/vxya4592",
+      "posted_at": "2026-12-27T12:40:32+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798375232.810819",
+      "summary_character_count": 120,
+      "summary_japanese": "芳香族aza-crown etherの二級アミン部位へcyanoethyl基を導入する手法を開発し、mono-およびdicyanoethylated誘導体を得た。物理化学的特性評価により組成と分子構造を確認し、金属定量用分析試薬候補とした。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "N-Cyanoethylation of Aromatic Aza-Crown Ethers: Synthesis and Characterization of Mono- and Dicyanoethylated Derivatives"
     },
     "10.66977/xsci.2611.003t": {
       "doi": "10.66977/xsci.2611.003t",
