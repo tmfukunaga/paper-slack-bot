@@ -31,7 +31,8 @@
     "2026-12-24": 15,
     "2026-12-25": 15,
     "2026-12-26": 15,
-    "2026-12-27": 20
+    "2026-12-27": 20,
+    "2026-12-28": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13357,6 +13358,19 @@
       "summary_used_fallback": false,
       "title": "Field-safe multi-helical hybrid wireless power transfer with edge-field mitigated hollow cylindrical plates and enhanced misalignment performance for electric vehicles"
     },
+    "10.1016/j.rineng.2026.114882": {
+      "doi": "10.1016/j.rineng.2026.114882",
+      "posted_at": "2026-12-27T19:26:37+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798399597.899779",
+      "summary_character_count": 126,
+      "summary_japanese": "新規turbulator付きhelical double-coil熱交換器を数値解析し、RSMで最適化した。流量0.0192 kg/s、twist angle 360°でNusselt数41.518、圧力損失2.768 Pa、性能因子1.599を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermal performance enhancement in a helical double-coil tube using novel turbulators: A combined numerical and RSM-based optimization approach"
+    },
     "10.1016/j.rinp.2026.108768": {
       "doi": "10.1016/j.rinp.2026.108768",
       "posted_at": "2026-10-18T07:57:45+00:00",
@@ -14863,6 +14877,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Carbon Dot Composites Exhibiting Time-Dependent Phosphorescence Color and Circularly Polarized Room-Temperature Phosphorescence"
+    },
+    "10.1021/acs.inorgchem.6c04369": {
+      "doi": "10.1021/acs.inorgchem.6c04369",
+      "posted_at": "2026-12-27T19:26:20+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798399580.200309",
+      "summary_character_count": 88,
+      "summary_japanese": "四員Pt-S-P-Sキレート環をもつキラルPt(II)錯体R-Pt/S-Ptを設計し、凝集状態で約620 nmの橙色りん光と最大3.8 × 10−3のCPL異方性因子を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Aggregation-Induced Circularly Polarized Phosphorescence from Cyclometalated Platinum(II) Complexes with Four-Membered Pt-S-P-S Chelating Rings"
     },
     "10.1021/acs.inorgchem.6c04645": {
       "doi": "10.1021/acs.inorgchem.6c04645",
@@ -36507,6 +36534,19 @@
       "summary_used_fallback": false,
       "title": "Divergent Chiral-Pool Synthesis of the C1-C8 and C9-C13 Fragments of Pladienolide B from L-Malic Acid"
     },
+    "10.3390/particles0004737836": {
+      "doi": "10.3390/particles0004737836",
+      "posted_at": "2026-12-27T19:26:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798399608.133129",
+      "summary_character_count": 124,
+      "summary_japanese": "Selection-Stitch ModelのFCC格子由来E6根系をtrinificationで解析し、向き反転で交換される弱su(2)の一方が標準模型1世代とE6余剰状態を与えること、hypercharge正規化5/3と弱混合角3/8を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The Electroweak Structure of the E6 in the Selection-Stitch Model: The Chiral Placement, the Weak Mixing Angle, and the Charge a Hop Conserves"
+    },
     "10.3390/ph19091351": {
       "doi": "10.3390/ph19091351",
       "posted_at": "2026-08-28T15:24:08+00:00",
@@ -37352,6 +37392,19 @@
       "summary_used_fallback": false,
       "title": "Hiệu quả của casein phosphopeptide-amorphous calcium phosphate (CPP-ACP) trong phục hồi vi cấu trúc bề mặt men răng sữa bị hủy khoáng giai đoạn sớm: ý nghĩa cho dự phòng tiến triển sâu răng"
     },
+    "10.51474/jcepw.020105": {
+      "doi": "10.51474/jcepw.020105",
+      "posted_at": "2026-12-27T19:26:25+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798399585.180069",
+      "summary_character_count": 123,
+      "summary_japanese": "カトマンズの私立校でGrade one教師4人と校長自身を対象に、観察・焦点群討論・省察をLiving Educational Theoryで分析した。非教育業務による役割混乱と過重労働が、健康悪化、職業忌避、離職検討に結び付くと教師らは語った。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Boards, Burnout and the Early Grades: An Auto/Ethnographic Study among ECD Teachers in a Private School"
+    },
     "10.51583/ijltemas.2026.151100001": {
       "doi": "10.51583/ijltemas.2026.151100001",
       "posted_at": "2026-11-23T11:47:15+00:00",
@@ -37910,6 +37963,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Exact Lattice Electromagnetism, the Chiral-Projected Pauli-Square Fermion (g = 2), and One-Loop Radiative Matching of the Electron Magnetic Moment"
+    },
+    "10.67347/pith.preprint.2026.000147": {
+      "doi": "10.67347/pith.preprint.2026.000147",
+      "posted_at": "2026-12-27T19:26:30+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798399590.095729",
+      "summary_character_count": 126,
+      "summary_japanese": "4次点・soft整合性条件を用い、有限種の無質量粒子間のhelicity-preserving長距離相互作用を分類した。対角結合はcount 2または4に限られ、count 4は普遍結合、count 2はabelianまたは代数型自己相互作用を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Why Light and Gravity Are the Only Long-Range Forces: Helicity-Preserving Long-Range Forces, Universal Coupling, and the Missing Axiom for Gravity"
     },
     "10.68366/r2wxe526": {
       "doi": "10.68366/r2wxe526",
