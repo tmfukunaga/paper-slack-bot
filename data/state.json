@@ -31,7 +31,7 @@
     "2026-12-25": 15,
     "2026-12-26": 15,
     "2026-12-27": 20,
-    "2026-12-28": 10
+    "2026-12-28": 15
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2556,6 +2556,19 @@
       "summary_used_fallback": false,
       "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
     },
+    "10.1002/ange-26-25282": {
+      "doi": "10.1002/ange-26-25282",
+      "posted_at": "2026-12-28T10:51:41+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798455101.783699",
+      "summary_character_count": 97,
+      "summary_japanese": "キラル液晶半導体R/S-PFNを設計し、熱アニールによるらせん自己組織化と橙色TADF発光体の微量ドーピングで白色CP-OLEDを作製した。最大EQE 8.7%、|gEL| 0.21を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "High-Performance White Circularly Polarized OLEDs Enabled by Self-Organized Chiral Liquid Crystal Semiconductor Materials"
+    },
     "10.1002/ange-26-25840": {
       "doi": "10.1002/ange-26-25840",
       "posted_at": "2026-12-10T18:11:55+00:00",
@@ -4447,6 +4460,19 @@
       "summary_used_fallback": false,
       "title": "A Borane-Cluster-Anion-Pillared Supramolecular Framework for High-Capacity CO 2 Capture and One-Step C 2 H 4 Purification From Ternary Mixtures"
     },
+    "10.1002/anie-26-25282": {
+      "doi": "10.1002/anie-26-25282",
+      "posted_at": "2026-12-28T10:51:32+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798455092.908969",
+      "summary_character_count": 86,
+      "summary_japanese": "キラル液晶分子R/S-PFNを設計し、熱アニールで形成したらせん構造を発光層に用いた溶液プロセス白色CP-OLEDで、最大EQE 8.7%、|gEL| 0.21を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "High-Performance White Circularly Polarized OLEDs Enabled by Self-Organized Chiral Liquid Crystal Semiconductor Materials"
+    },
     "10.1002/anie-26-25840": {
       "doi": "10.1002/anie-26-25840",
       "posted_at": "2026-12-10T17:43:01+00:00",
@@ -5401,6 +5427,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Manganese-Catalyzed Asymmetric Transfer Hydrogenation of Polarized Olefins via a Collaborative Hydrogen Transfer Process"
+    },
+    "10.1002/anie.3195763": {
+      "doi": "10.1002/anie.3195763",
+      "posted_at": "2026-12-28T10:51:37+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798455097.674279",
+      "summary_character_count": 132,
+      "summary_japanese": "dual N-alkyl置換2,6-di(pyridin-3-yl)anilineの立体設計により、低対称のbowl-shaped Pd5L8 cageを自己集合させた。756 Å3の空孔はC60・C70を1:1包接し、C60への結合はC70の約7.4倍強かった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ligand Steric Engineering Directs the Self-Assembly of a Bowl-Shaped Pd 5 L 8 Cage That Encapsulates C 60 and C 70"
     },
     "10.1002/anie.3226413": {
       "doi": "10.1002/anie.3226413",
@@ -27746,6 +27785,19 @@
       "summary_used_fallback": false,
       "title": "Advances in Organocatalytic Asymmetric (4+4) Annulations for the Synthesis of Chiral Eight-Membered (Hetero)cycles"
     },
+    "10.1055/a-3038-2695": {
+      "doi": "10.1055/a-3038-2695",
+      "posted_at": "2026-12-28T10:51:49+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798455109.386549",
+      "summary_character_count": 104,
+      "summary_japanese": "光レドックス/Pd協働触媒により、電子的に不活性なヘテロ二環式アルケンを不斉hydrophosphinationし、chiral OxaphosおよびAzaphosを室温で最大71%収率、98% eeで得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Photoredox/Palladium Dual-Catalyzed Asymmetric Hydrophosphination of Heterobicyclic Alkenes toward Chiral Oxaphos and Azaphos"
+    },
     "10.1061/jenmdt.emeng-9175": {
       "doi": "10.1061/jenmdt.emeng-9175",
       "posted_at": "2026-10-15T21:24:05+00:00",
@@ -38183,6 +38235,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Atomic Charge Chirality from Electric Multipoles"
+    },
+    "10.7566/jpsj.96.024801": {
+      "doi": "10.7566/jpsj.96.024801",
+      "posted_at": "2026-12-28T10:51:53+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798455113.699309",
+      "summary_character_count": 123,
+      "summary_japanese": "P・M両螺旋を含む高分子のhelix-coil-helix転移を、Zimm-Bragg法拡張の3状態Pottsモデルで定式化した。3×3転送行列は一方の螺旋を抑制するとZB形へ厳密に還元され、σがcoil・helix優勢領域境界の鋭さを制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A Three-State Potts Formulation of the Coil-Helix Transition in Polymers Including Helical Handedness"
     },
     "10.7759/cureus.114278": {
       "doi": "10.7759/cureus.114278",
