@@ -31,7 +31,8 @@
     "2026-12-25": 15,
     "2026-12-26": 15,
     "2026-12-27": 20,
-    "2026-12-28": 15
+    "2026-12-28": 15,
+    "2026-12-29": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2959,6 +2960,19 @@
       "summary_used_fallback": false,
       "title": "Chirality-Driven Piezocatalysis in MOFs: Achieving Efficient Cocatalyst-Free Hydrogen Evolution"
     },
+    "10.1002/ange.3195763": {
+      "doi": "10.1002/ange.3195763",
+      "posted_at": "2026-12-28T21:59:06+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798495146.694019",
+      "summary_character_count": 110,
+      "summary_japanese": "二重N-alkyl置換2,6-di(pyridin-3-yl)anilineの立体歪みで低対称Pd5L8ボウルを自己集合させ、756 Å3空孔にC60/C70を1:1包接した。C60への結合はC70の約7.4倍強かった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ligand Steric Engineering Directs the Self-Assembly of a Bowl-Shaped Pd 5 L 8 Cage That Encapsulates C 60 and C 70"
+    },
     "10.1002/ange.3226413": {
       "doi": "10.1002/ange.3226413",
       "posted_at": "2026-12-21T21:04:04+00:00",
@@ -5583,6 +5597,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Asymmetric Tellurium-Bonding Catalysis for Mannich Reaction"
+    },
+    "10.1002/anie.3614045": {
+      "doi": "10.1002/anie.3614045",
+      "posted_at": "2026-12-28T21:59:01+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798495141.590149",
+      "summary_character_count": 96,
+      "summary_japanese": "Cu/Pd協働触媒で炭素求核剤による初の不斉dienylationを実現し、1,3-dieneを最大99.5:0.5 erで与えた。PdとキラルCu錯体が各々位置・エナンチオ選択性を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation"
     },
     "10.1002/anie.3694976": {
       "doi": "10.1002/anie.3694976",
@@ -15072,6 +15099,19 @@
       "summary_used_fallback": false,
       "title": "Sb2TeO7: A Chiral Antimony Tellurite with Phase-Matchable Second-Harmonic Generation"
     },
+    "10.1021/acs.inorgchem.6c05208": {
+      "doi": "10.1021/acs.inorgchem.6c05208",
+      "posted_at": "2026-12-28T21:58:52+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798495132.394029",
+      "summary_character_count": 111,
+      "summary_japanese": "chiral phenylethoxy置換phenanthrolineを有するヘテロレプティックCu(I)錯体を比較し、2,9-二置換体は励起状態の平坦化と振電結合を抑制してPL量子収率90%を示し、酸素増感能を維持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Steric Control of Thermally Activated Delayed Fluorescence in Chiral Cu(I) Complexes through Phenanthroline Functionalization"
+    },
     "10.1021/acs.inorgchem.6c05257": {
       "doi": "10.1021/acs.inorgchem.6c05257",
       "posted_at": "2026-11-04T17:15:52+00:00",
@@ -16917,6 +16957,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Single-Layer Diverse Chiral Metasurfaces Driven by Generative AI"
+    },
+    "10.1021/acs.nanolett.6c04913": {
+      "doi": "10.1021/acs.nanolett.6c04913",
+      "posted_at": "2026-12-28T21:58:46+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798495126.922239",
+      "summary_character_count": 128,
+      "summary_japanese": "Cr1/3NbS2の単軸らせん磁性を対象に、3D磁気モーメント感度をもつ原子分解能EMCDをシミュレーションし、直交二色性信号が局所スピン投影とカイラルらせんのスピン変調を追跡することを示した。無磁場TEMに適合する試料厚さと収束半角の実験条件も提示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Atomic-Resolution Mapping of Noncollinear Spin Textures by Electron Magnetic Chiral Dichroism: A Simulation Study"
     },
     "10.1021/acs.nanolett.6c05145": {
       "doi": "10.1021/acs.nanolett.6c05145",
@@ -37104,6 +37157,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Effect of CPP-ACP (Casein Phosphopeptide Amorphous Calcium Phosphate) on Salivary pH Changes in Children"
+    },
+    "10.36277/defermat.v9i2.2628": {
+      "doi": "10.36277/defermat.v9i2.2628",
+      "posted_at": "2026-12-28T21:59:11+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798495151.731239",
+      "summary_character_count": 130,
+      "summary_japanese": "SMAK St. Louis 1 Surabayaで、PMRIとCPLを統合した数学文章題の理論的基盤と意味論的含意を、意味理解・数的リテラシー試験、回答分析、面接で検討した。言語的意味を正確に捉える生徒ほど、数理モデル化、演算選択、文脈に沿う解釈に成功した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "LANDASAN TEORETIS PENYUSUNAN SOAL CERITA MATEMATIKA BERBASIS PMRI DAN CPL DALAM PERSPEKTIF SEMANTIK DI SMAK ST. LOUIS 1 SURABAYA"
     },
     "10.36897/jme/224615": {
       "doi": "10.36897/jme/224615",
