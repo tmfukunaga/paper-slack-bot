@@ -32,7 +32,7 @@
     "2026-12-27": 20,
     "2026-12-28": 15,
     "2026-12-29": 11,
-    "2026-12-30": 5
+    "2026-12-30": 9
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -11116,6 +11116,19 @@
       "summary_used_fallback": false,
       "title": "Integrated 1D-LC-HRMS and Heart-Cutting 2D-LC-MS for Impurity Profiling and Chiral Separation of Mitiglinide Drug Substance"
     },
+    "10.1002/rob.70412": {
+      "doi": "10.1002/rob.70412",
+      "posted_at": "2026-12-29T21:44:35+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798580675.775809",
+      "summary_character_count": 87,
+      "summary_japanese": "DEMでらせん推進機構のねじ山深さ・条数・接触モデルの凝集エネルギー密度を解析し、条数と深さの増加で前進速度と牽引力が増大し、凝集性は主に必要トルクを増加させることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Investigating Helical Structures for Space Exploration: A Numerical Study of Screw Interactions With Granular Media"
+    },
     "10.1002/rpm2.70088": {
       "doi": "10.1002/rpm2.70088",
       "posted_at": "2026-11-01T00:09:02+00:00",
@@ -14942,6 +14955,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "How Dirhodium Catalysts Build Chiral Sulfur Centers: An Unexpected Mechanistic Blueprint from Kinetics, Spectroscopy, and Computation"
+    },
+    "10.1021/acs.inorgchem.6c03789": {
+      "doi": "10.1021/acs.inorgchem.6c03789",
+      "posted_at": "2026-12-29T21:44:25+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798580665.350999",
+      "summary_character_count": 115,
+      "summary_japanese": "π共役性の異なるキラルNドナーをDy(dbm)3(H2O)へ導入し、2組の単核DyIII鏡像異性体を合成した。Dy1-RとDy2-Rはゼロ磁場SIM挙動を示し、NLO応答はSHGからTHGへ転換し、Dy2はより強いTHGを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Two Chiral Mononuclear DyIII Enantiomeric Pairs with Third-Harmonic Generation and Single-Ion Magnet Properties"
     },
     "10.1021/acs.inorgchem.6c03832": {
       "doi": "10.1021/acs.inorgchem.6c03832",
@@ -29515,6 +29541,19 @@
       "summary_used_fallback": false,
       "title": "Gastric dose-volume parameters and toxicity in left-sided breast radiotherapy: A single-center retrospective comparison of helical tomotherapy and 3-dimensional field-in-field techniques"
     },
+    "10.1097/md.0000000000052098": {
+      "doi": "10.1097/md.0000000000052098",
+      "posted_at": "2026-12-29T21:44:30+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798580670.381289",
+      "summary_character_count": 112,
+      "summary_japanese": "不可逆性異所萌出で高度吸収した75を抜去し、resin pad付き改良helical expanderで36を遠心直立誘導した。36は1.5か月で直立し、6年後に中性臼歯関係と正常なoverbite・overjetを認めた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Management of irreversible ectopic eruption of a mandibular first permanent molar using a modified helical expander with a resin pad: A case report with 6-year follow-up"
+    },
     "10.1097/sap.0000000000004860": {
       "doi": "10.1097/sap.0000000000004860",
       "posted_at": "2026-08-19T01:06:22+00:00",
@@ -37846,6 +37885,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "N-Carboxyanhydride-Derived Polypeptides as Programmable Platforms for Hierarchical Chiral Assembly and Chiroptical Materials"
+    },
+    "10.53941/mi.2026.100026": {
+      "doi": "10.53941/mi.2026.100026",
+      "posted_at": "2026-12-29T21:44:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798580680.928249",
+      "summary_character_count": 121,
+      "summary_japanese": "水熱合成TiO2 nanobeltsにZnOを担持し、ZnO/TiO2-0.25は歪んだZnO格子とZn-O-Ti界面によりd33=28.7±0.6 pC N−1を示し、37 kHz超音波下でE. coliの再増殖を20分以内に完全抑制した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Zinc Oxide-Modified Titanium Oxide Nanobelts for Enhanced Sonodynamic Activity"
     },
     "10.54050/prj2724828": {
       "doi": "10.54050/prj2724828",
