@@ -31,7 +31,8 @@
     "2026-12-26": 15,
     "2026-12-27": 20,
     "2026-12-28": 15,
-    "2026-12-29": 11
+    "2026-12-29": 11,
+    "2026-12-30": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2374,6 +2375,19 @@
       "summary_used_fallback": false,
       "title": "Tough, Self-Healing, and Processable Polyurethane Elastomers Based on Hierarchical Hydrogen Self-Assembly"
     },
+    "10.1002/advs.79472": {
+      "doi": "10.1002/advs.79472",
+      "posted_at": "2026-12-29T17:16:45+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798564605.924539",
+      "summary_character_count": 105,
+      "summary_japanese": "N,N′-bicarbazole MOFを結晶スポンジとして用い、キラルゲスト包接でSohncke群を誘起して絶対配置を迅速決定した。96穴板でステロイド20種中18種の配置を正しく決定し、軸不斉にも適用した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "An Easy-to-Use Crystalline Sponge for Determining the Absolute Configuration of Organic Molecules"
+    },
     "10.1002/aenm.71428": {
       "doi": "10.1002/aenm.71428",
       "posted_at": "2026-08-11T23:23:39+00:00",
@@ -3439,6 +3453,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "One-Step Access to Ultra-Bright Macrocyclic Oligo-BODIPYs Featuring Long-Lived Cyclic Excitons"
+    },
+    "10.1002/ange.5688962": {
+      "doi": "10.1002/ange.5688962",
+      "posted_at": "2026-12-29T17:16:57+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798564617.513709",
+      "summary_character_count": 315,
+      "summary_japanese": "Unsymmetric o-phenylene-bridged arylamine macrocycles [P1] and [P2] were converted by two-electron oxidation into radical dications through regioselective C–N bond formation. The products exhibited five sequential redox events and acted as visible-light photocatalysts for the conversion of benzyl amines to imines.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Redox-Triggered Regioselective Remodeling of a Macrocycle Into a Photocatalytically Active Heterocycles-Based Radical Dication"
     },
     "10.1002/ange.5800931": {
       "doi": "10.1002/ange.5800931",
@@ -6376,6 +6403,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Molecular Recognition by Halogen Bonding With Atomic Precision in a Covalent Organic Cage"
+    },
+    "10.1002/anie.5688962": {
+      "doi": "10.1002/anie.5688962",
+      "posted_at": "2026-12-29T17:16:41+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798564601.399339",
+      "summary_character_count": 135,
+      "summary_japanese": "非対称o-phenylene架橋arylamine macrocycle [P1]/[P2]を設計し、二電子酸化で逐次的・位置選択的C─N結合形成を誘起した。[Q1]∙2+/[Q2]∙2+は可視光下でbenzyl amineのimineへの酸化的カップリングを触媒した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Redox-Triggered Regioselective Remodeling of a Macrocycle Into a Photocatalytically Active Heterocycles-Based Radical Dication"
     },
     "10.1002/anie.5707650": {
       "doi": "10.1002/anie.5707650",
@@ -35180,6 +35220,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Practical Synthesis of a Bicyclic Chiral Alkyne Building Block"
+    },
+    "10.26434/chemrxiv.15014914/v1": {
+      "doi": "10.26434/chemrxiv.15014914/v1",
+      "posted_at": "2026-12-29T17:16:50+00:00",
+      "score": 21,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798564610.096009",
+      "summary_character_count": 125,
+      "summary_japanese": "能動テンプレート法と反復カップリングにより、4種の異なる大環状分子から成る[4]catenaneを制御合成した。テンプレート単位を含むpre-macrocycleでは高次構造も観測され、polycatenane合成への代替手法となる可能性が示された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Iterative Active Template Synthesis of Linear Hetero[n]Catenanes"
+    },
+    "10.26434/chemrxiv.15014932/v1": {
+      "doi": "10.26434/chemrxiv.15014932/v1",
+      "posted_at": "2026-12-29T17:17:01+00:00",
+      "score": 17,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798564621.755589",
+      "summary_character_count": 100,
+      "summary_japanese": "分子量子ビット材料の高温スピンコヒーレンスに向け、truncated Bloch coneとSCRPを統合した設計枠組みを総説し、剛直化・同位体置換、キラル架橋、多スピン相関を候補戦略として提示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Suppressing Electron Spin Relaxation in Molecular Qubit Materials Inspired by Quantum Biology: Molecular Architectures, Open-System Bloch Geometry, and Spin-Correlated Radical Pairs"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
