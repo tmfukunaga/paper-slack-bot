@@ -31,7 +31,7 @@
     "2026-12-27": 20,
     "2026-12-28": 15,
     "2026-12-29": 11,
-    "2026-12-30": 9
+    "2026-12-30": 14
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1854,6 +1854,19 @@
       "summary_used_fallback": false,
       "title": "Stabilization of Chiral Architectures With 7.6.6 Defect: NH···O vs. CH···O Interactions Confined in Macrocyclic Frames"
     },
+    "10.1002/adom.72265": {
+      "doi": "10.1002/adom.72265",
+      "posted_at": "2026-12-30T13:40:38+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798638038.706349",
+      "summary_character_count": 124,
+      "summary_japanese": "G-quartetナノファイバーとCsPbX3（X = Cl, Br, I）ナノ結晶を交互積層し、450、520、660 nmのCPLを実現した。最適構造ではCP-EX機構が支配的で、g_lumは最大1.6 × 10−2、PLQYは49%に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Layer by Layer Assembly of Perovskite Films With G-Quartet Nanofiber Induced Full Color Circularly Polarized Luminescence"
+    },
     "10.1002/adpr.70306": {
       "doi": "10.1002/adpr.70306",
       "posted_at": "2026-11-26T20:55:09+00:00",
@@ -3231,6 +3244,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Single Chiroptical Pulse in Non-Equilibrium Supramolecular Systems via Inter-Macrocyclic Crosstalk"
+    },
+    "10.1002/ange.4342943": {
+      "doi": "10.1002/ange.4342943",
+      "posted_at": "2026-12-30T13:40:34+00:00",
+      "score": 26,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798638034.742349",
+      "summary_character_count": 117,
+      "summary_japanese": "混合配位子戦略とアニオン交換により、全てアキラル条件下で内在性キラルCu29クラスターを合成・光学分割した。ハロゲン化物が分離を促進し、得られた鏡像異性体はg = 3.27 × 10−3のCD活性と溶液加熱下での耐ラセミ化性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis and Enantioseparation of Superatomic Cu 29 Nanocluster With Intrinsic Chirality Under Entirely Achiral Conditions"
     },
     "10.1002/ange.4724561": {
       "doi": "10.1002/ange.4724561",
@@ -10230,6 +10256,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Red Circularly Polarized Organic Room-Temperature Phosphorescence From Chiral Perturbation"
+    },
+    "10.1002/ejoc.71085": {
+      "doi": "10.1002/ejoc.71085",
+      "posted_at": "2026-12-30T13:40:20+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798638020.764219",
+      "summary_character_count": 110,
+      "summary_japanese": "両末端にaldehyde基を持つキラルπ共役色素P-E4BzHとP-E5T2Aを設計し、薄膜で強い非相反キロプティカル応答を確認した。|g_abs|は最大0.14、|g_lum|は最大0.24、ρは最大4.06に達した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Aldehyde-End-Capped Chiral 1,4-Phenylene-Based pi-Conjugated Dyes With Nonreciprocal Chiroptical Properties in Thin Films"
     },
     "10.1002/elan.70232": {
       "doi": "10.1002/elan.70232",
@@ -18197,6 +18236,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "Synthesis of Inherently Chiral Oxazole Analogues of Tetraphenylene through Asymmetric Condensation and Diversification of 1,2-Dicarbonyl Compounds"
+    },
+    "10.1021/acs.orglett.6c04917": {
+      "doi": "10.1021/acs.orglett.6c04917",
+      "posted_at": "2026-12-30T13:40:29+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798638029.648479",
+      "summary_character_count": 121,
+      "summary_japanese": "acepleiadylene 2個を中央COT核に縮環した非交互型C48H24異性体6を合成し、X線回折で高度なねじれ構造を確認した。82.2 kcal/molのラセミ化障壁によりエナンチオマーをHPLC分離し、強いCotton効果を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Beyond Kekulene: A Highly Twisted Nonalternant 5/6/7/8/7/6/5 Isomer with Inherent Chirality"
     },
     "10.1021/acs.orglett.6c05022": {
       "doi": "10.1021/acs.orglett.6c05022",
@@ -35284,6 +35336,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Suppressing Electron Spin Relaxation in Molecular Qubit Materials Inspired by Quantum Biology: Molecular Architectures, Open-System Bloch Geometry, and Spin-Correlated Radical Pairs"
+    },
+    "10.26434/chemrxiv.15015078/v1": {
+      "doi": "10.26434/chemrxiv.15015078/v1",
+      "posted_at": "2026-12-30T13:40:25+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798638025.110759",
+      "summary_character_count": 105,
+      "summary_japanese": "CBBCをF8BTのキラルドーパントに用い、周辺4-alkoxyphenyl基の結合位置と側鎖長でキラリティー誘起効率を制御した。偏光測定でgabs・glumが13倍増大し、計算により構造―物性相関を支持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Circularly Polarized Light Emission Controlled by the Regiochemistry of Chiral Dopants"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
