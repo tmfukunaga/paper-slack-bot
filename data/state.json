@@ -32,7 +32,7 @@
     "2026-12-28": 15,
     "2026-12-29": 11,
     "2026-12-30": 14,
-    "2026-12-31": 5
+    "2026-12-31": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -3947,6 +3947,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Topological Isomerism of Möbius-Shaped Aramide Macrocycles Induced by Host-Guest Interactions"
+    },
+    "10.1002/ange.8259710": {
+      "doi": "10.1002/ange.8259710",
+      "posted_at": "2026-12-30T21:02:28+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798664548.678299",
+      "summary_character_count": 108,
+      "summary_japanese": "cysteine誘起対称性破れで作製した酸化物由来キラルBiナノヘリックスはスピン偏極電子移動により*NO水素化を促進し、L-CBNsはグリシン電解合成でFE 81%、1120 μmol h−1 cm−2を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Spin-Enhanced Electrosynthesis of Amino Acids on Oxide-Derived Chiral Bismuth Nanohelices"
     },
     "10.1002/ange.8288920": {
       "doi": "10.1002/ange.8288920",
@@ -14268,6 +14281,19 @@
       "summary_used_fallback": true,
       "title": "Enantioseparation on Helical Poly(diphenylacetylene) Derivatives Obtained by Helicity Induction and Memory Strategy Using Bio-Based Chiral Oils"
     },
+    "10.1021/acs.analchem.6c04780": {
+      "doi": "10.1021/acs.analchem.6c04780",
+      "posted_at": "2026-12-30T21:02:37+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798664557.362819",
+      "summary_character_count": 114,
+      "summary_japanese": "4種のキラル固定相で得たdrug-like化合物12,642組のエナンチオマー対を含むChiralRTlibを構築した。キラリティ記述子を加えたChiralCPは既存モデルを上回り、中程度の類似性の負例で最良の汎化性能を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "ChiralRTlib: A Machine-Learning-Ready Database for Chiral Separation Prediction with Standardized Negative Data"
+    },
     "10.1021/acs.analchem.6c04949": {
       "doi": "10.1021/acs.analchem.6c04949",
       "posted_at": "2026-11-20T02:01:04+00:00",
@@ -23002,6 +23028,19 @@
       "summary_used_fallback": false,
       "title": "Conjugate Chiral Carbon Dots for Scalable Asymmetric Photocatalysis in Flow"
     },
+    "10.1021/jacs.6c18057": {
+      "doi": "10.1021/jacs.6c18057",
+      "posted_at": "2026-12-30T21:02:53+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798664573.586619",
+      "summary_character_count": 115,
+      "summary_japanese": "Th L3端V2C-RIXSを初適用し、DFT/ROCIS解析によりtrithorium clustersの非弾性強度を非局在化した三中心6dz2 σ結合性軌道の占有に帰属した。HERFD XANESは6d占有への感度が低かった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Sensitivity of Valence-to-Core Resonant Inelastic X-ray Scattering to 6d Electron Occupation Reveals Valence Delocalization in Trithorium Clusters"
+    },
     "10.1021/jacs.6c18093": {
       "doi": "10.1021/jacs.6c18093",
       "posted_at": "2026-11-05T17:25:41+00:00",
@@ -26368,6 +26407,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": true,
       "title": "An antiaromatic expanded porphyrin-based supramolecular polymer"
+    },
+    "10.1039/d6cc06530a": {
+      "doi": "10.1039/d6cc06530a",
+      "posted_at": "2026-12-30T21:02:42+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798664561.945149",
+      "summary_character_count": 131,
+      "summary_japanese": "D/L-camphorate組成を変えたchiral SURMOF-on-MOFヘテロ構造膜による5チャネルセンサーアレイを構築し、導電性Cu3(HHTP)2とchiral Cu2(Dcam)x(Lcam)y(BiPy)層の電気指紋でキラル薬物を認識・定量した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "A chiral SURMOF-on-MOF heterostructure film array for drug enantiomer recognition and quantification"
     },
     "10.1039/d6cc06534a": {
       "doi": "10.1039/d6cc06534a",
@@ -35389,6 +35441,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Circularly Polarized Light Emission Controlled by the Regiochemistry of Chiral Dopants"
+    },
+    "10.26434/chemrxiv.15015099/v1": {
+      "doi": "10.26434/chemrxiv.15015099/v1",
+      "posted_at": "2026-12-30T21:02:48+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798664568.290409",
+      "summary_character_count": 101,
+      "summary_japanese": "相対論的実時間TDDFTで(R)/(S)-methyl lactateの吸着を100 fsまで解析し、Auで一時的なキラリティ依存スピン偏極、Au保護NiではAu二層を介するNi層への応答伝達を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Ultrafast Spin Dynamics during Adsorption of Chiral Molecules from First Principles"
     },
     "10.26434/chemrxiv.15015135/v1": {
       "doi": "10.26434/chemrxiv.15015135/v1",
