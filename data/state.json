@@ -31,7 +31,8 @@
     "2026-12-27": 20,
     "2026-12-28": 15,
     "2026-12-29": 11,
-    "2026-12-30": 14
+    "2026-12-30": 14,
+    "2026-12-31": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -7656,6 +7657,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Curved B,N-Doped Nanographene Beyond Narrowband Emission"
+    },
+    "10.1002/anie.8581177": {
+      "doi": "10.1002/anie.8581177",
+      "posted_at": "2026-12-30T17:01:44+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798650104.513629",
+      "summary_character_count": 111,
+      "summary_japanese": "NDI-GVとBMV4+の二重サイクルを結合し、過渡的ヘテロラジカル相互作用で光駆動散逸自己集合を実現した。2D nanoplateからホモキラルhelical nanotubeへの転移を示し、光条件で集合寿命を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Light-Unlocked Coupling of Two Suppressed Nonequilibrium Self-Assembly Cycles via Transient Heteroradical Interactions"
     },
     "10.1002/anie.8630985": {
       "doi": "10.1002/anie.8630985",
@@ -18327,6 +18341,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Fabry-Pérot Interference, g -Factor Anisotropy, and Gate-Tunable Quantum Dot in Chiral Tellurium Nanowires"
+    },
+    "10.1021/acsaelm.6c02185": {
+      "doi": "10.1021/acsaelm.6c02185",
+      "posted_at": "2026-12-30T17:01:40+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798650100.492839",
+      "summary_character_count": 112,
+      "summary_japanese": "<1 nmの生体分子と熱可変形状記憶Heusler薄膜のCISS効果を結合し、相転移を選択線とする2:1スピンMUXを構築した。L/Dエナンチオマーを0.35/3.23 nMで検出し、Ps出力でXOR・AND論理を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Coupling Molecular Chirality with Ferromagnetic Shape-Memory Heusler Interfaces for CISS-Driven Spin Multiplexer and Logic Gates"
     },
     "10.1021/acsaem.6c02227": {
       "doi": "10.1021/acsaem.6c02227",
@@ -29839,6 +29866,19 @@
       "summary_used_fallback": false,
       "title": "Light and life’s handedness: from homochirality to chiral photonics"
     },
+    "10.1117/1.ap.9.1.016016": {
+      "doi": "10.1117/1.ap.9.1.016016",
+      "posted_at": "2026-12-30T17:01:36+00:00",
+      "score": 25,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798650096.199259",
+      "summary_character_count": 118,
+      "summary_japanese": "薬物溶液を満たすナノリットル容量のphotonic micro-cavityでoptical rectificationを提案し、エナンチオマー不均衡に比例してポンプヘリシティ反転で符号反転する一過性nanovolt電圧を理論予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chirally sensitive optical rectification by isotropic chiral media"
+    },
     "10.1117/1.jnp.20.042404": {
       "doi": "10.1117/1.jnp.20.042404",
       "posted_at": "2026-11-03T23:24:04+00:00",
@@ -35350,6 +35390,19 @@
       "summary_used_fallback": false,
       "title": "Circularly Polarized Light Emission Controlled by the Regiochemistry of Chiral Dopants"
     },
+    "10.26434/chemrxiv.15015135/v1": {
+      "doi": "10.26434/chemrxiv.15015135/v1",
+      "posted_at": "2026-12-30T17:01:57+00:00",
+      "score": 22,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798650117.417249",
+      "summary_character_count": 127,
+      "summary_japanese": "BINOLと塩基を協働させ、12種のα-chiral carbonyl・α-chiral imine conglomerateのViedma ripeningを方向制御した。同一BINOLエナンチオマーでも塩基により高エナンチオ純度化の鏡像体が反転した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "1,1′-Bi-2-naphthol-Directed Ripening Enabled Enantiopurity Amplification of α-Chiral Carbonyl and α-Chiral Imine Conglomerates"
+    },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
       "posted_at": "2026-12-23T09:33:49+00:00",
@@ -36324,6 +36377,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Inverting the Helicity and Circularly Polarized Luminescence of BTA-Naphthalimide Supramolecular Gels by Tuning the Alkyl Spacer Length"
+    },
+    "10.3390/gels0004777536": {
+      "doi": "10.3390/gels0004777536",
+      "posted_at": "2026-12-30T17:01:49+00:00",
+      "score": 24,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798650109.223899",
+      "summary_character_count": 112,
+      "summary_japanese": "GMPとε-Polylysineを水中で自己集合させ、π-πスタッキング、水素結合、静電相互作用で形成される熱可逆性キラルヒドロゲルを作製した。球状集合体はらせん状繊維網へ変化し、グラム陽性・陰性菌に優れた抗菌活性を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular Chiral Hydrogels Self-Assembled from Guanosine Monophosphate and ε-Polylysine with Antibacterial Activity"
     },
     "10.3390/gels12080693": {
       "doi": "10.3390/gels12080693",
