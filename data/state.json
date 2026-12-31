@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-29": 30,
     "2026-11-30": 20,
     "2026-12-01": 5,
     "2026-12-02": 5,
@@ -32,7 +31,7 @@
     "2026-12-28": 15,
     "2026-12-29": 11,
     "2026-12-30": 14,
-    "2026-12-31": 10
+    "2026-12-31": 14
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -26928,6 +26927,19 @@
       "summary_used_fallback": false,
       "title": "Handedness-switchable assembly chirality of non-chiral soft materials twisted by configurationally enantiomorphous displaced quadrupolar electric and magnetic fields: generation and modulation of circularly polarized light"
     },
+    "10.1039/d6nj03551e": {
+      "doi": "10.1039/d6nj03551e",
+      "posted_at": "2026-12-31T04:59:40+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798693180.102959",
+      "summary_character_count": 89,
+      "summary_japanese": "binaphthol基をキラル源とする4組のキラルエレクトロルミネッセント分子を調製し、置換基の位置・数およびエーテル結合型が新規材料の光電子特性に及ぼす影響を系統的に検討した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The influence of substituents on the properties of BINOL-based chiral electroluminescent materials"
+    },
     "10.1039/d6np00079g": {
       "doi": "10.1039/d6np00079g",
       "posted_at": "2026-11-27T16:08:05+00:00",
@@ -31621,6 +31633,19 @@
       "summary_used_fallback": false,
       "title": "COMPRESSIVE BEHAVIOR OF CUTTLEFISH BONE HELICAL MICROSTRUCTURES: A FINITE ELEMENT APPROACH"
     },
+    "10.18083/lcappl.2026.4.15": {
+      "doi": "10.18083/lcappl.2026.4.15",
+      "posted_at": "2026-12-31T04:59:52+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798693192.506989",
+      "summary_character_count": 115,
+      "summary_japanese": "キラルporphineをSchiff baseネマチック混合物へ添加し、分光・偏光顕微鏡・屈折率測定で評価した。HTPは最大795 μm−1に達し、メソ相の熱安定化と効率的なキラリティ移動を示した一方、誘電・光学異方性は低下した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Tetraarylporphyrin with 4-cyanobenzylideneaniline fragments as a helix inducer in nematic mixture of Schiff bases"
+    },
     "10.18203/issn.2455-4510.intjresorthop20262905": {
       "doi": "10.18203/issn.2455-4510.intjresorthop20262905",
       "posted_at": "2026-08-30T03:36:52+00:00",
@@ -35468,6 +35493,19 @@
       "summary_used_fallback": false,
       "title": "1,1′-Bi-2-naphthol-Directed Ripening Enabled Enantiopurity Amplification of α-Chiral Carbonyl and α-Chiral Imine Conglomerates"
     },
+    "10.26434/chemrxiv.15015149/v1": {
+      "doi": "10.26434/chemrxiv.15015149/v1",
+      "posted_at": "2026-12-31T04:59:44+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798693183.974849",
+      "summary_character_count": 121,
+      "summary_japanese": "Dureneの結晶構造を高分解能X線回折、HAR、量子化学計算で再評価し、芳香環の微小な結合長差は結晶充填でなく分子固有の電子構造に主に由来すると示した。結晶中ではC-H···pi相互作用が支配的で、pi-piスタッキングは認められなかった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "The structure of Durene (1,2,4,5-tetramethylbenzene) revisited: Molecular properties and intermolecular interactions in the solid state"
+    },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
       "posted_at": "2026-12-23T09:33:49+00:00",
@@ -35532,6 +35570,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Crystal Structure of the Chiral Iron(II) Δ-[FeCl{(R,R)-Me-Duphos(O)2}2](BF4)·CH2Cl2 Compound"
+    },
+    "10.30659/odj.13.3.284-293": {
+      "doi": "10.30659/odj.13.3.284-293",
+      "posted_at": "2026-12-31T04:59:47+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798693187.701349",
+      "summary_character_count": 98,
+      "summary_japanese": "12～15歳40人でDMF-Tと唾液フッ化物・性状を評価し、CPP-ACP塗布前後を比較した。フッ化物とDMF-Tは弱い非有意な逆相関で、唾液性状は正常化したが、pHと流量は有意に変化しなかった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "DMF-T Index, Baseline Salivary Fluoride, And Salivary Ph, Flow, And Consistency Before And After CPP-ACP In Children"
     },
     "10.3103/s1060992x26601879": {
       "doi": "10.3103/s1060992x26601879",
