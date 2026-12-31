@@ -31,7 +31,8 @@
     "2026-12-28": 15,
     "2026-12-29": 11,
     "2026-12-30": 14,
-    "2026-12-31": 19
+    "2026-12-31": 19,
+    "2027-01-01": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -13318,6 +13319,19 @@
       "summary_used_fallback": false,
       "title": "Ligand-conformation-directed assembly of a helical zinc-pyrazolate framework for C6 alkane separation"
     },
+    "10.1016/j.molliq.2026.130147": {
+      "doi": "10.1016/j.molliq.2026.130147",
+      "posted_at": "2026-12-31T17:12:46+00:00",
+      "score": 28,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798737166.161059",
+      "summary_character_count": 126,
+      "summary_japanese": "Guanosine-5′-carboxylic acid（CAG）はK+存在下でG-quadruplex hydrogelを形成し、Li+ではゲル化しなかった。緩衝液によりpH 5～7で再現性よく調製でき、pHとK+濃度が積層構造と力学特性を制御した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Guanosine-5′-carboxylic acid supramolecular hydrogels: effects of pH and potassium ions on self-assembly and material properties"
+    },
     "10.1016/j.molstruc.2026.147270": {
       "doi": "10.1016/j.molstruc.2026.147270",
       "posted_at": "2026-08-07T06:03:34+00:00",
@@ -23352,6 +23366,19 @@
       "summary_used_fallback": false,
       "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies"
     },
+    "10.1021/jacs.6c21190": {
+      "doi": "10.1021/jacs.6c21190",
+      "posted_at": "2026-12-31T17:13:02+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798737182.420889",
+      "summary_character_count": 115,
+      "summary_japanese": "電気化学STMブレークジャンクションで量子干渉増強ゲーティングを用い、DABCOの重複したコンダクタンス状態を分離した。計算は、近フェルミ準位のDQIに由来する透過特性がゲート感度を増幅し、超分子配置の識別指紋となることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Quantum-Interference-Enhanced Gating Resolves Hidden Supramolecular Configurations"
+    },
     "10.1021/jacs.6c21549": {
       "doi": "10.1021/jacs.6c21549",
       "posted_at": "2026-11-05T19:29:47+00:00",
@@ -23481,6 +23508,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Double-Locked Supramolecular Networking for Highly Efficient Circularly Polarized Luminescence in 3D Metal-Free Chiral Perovskite"
+    },
+    "10.1021/jacs.6c24640": {
+      "doi": "10.1021/jacs.6c24640",
+      "posted_at": "2026-12-31T17:12:38+00:00",
+      "score": 30,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798737158.751809",
+      "summary_character_count": 121,
+      "summary_japanese": "monophosphine diiodo-Ru carbeneによりdiallene MRCMを高効率化し、12～32員環を最大91%収率で合成した。計算・実験から高活性の機構を示し、複雑な生理活性大員環のallenyl類縁体合成へ適用した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Efficient Diallene Macrocyclic Ring-Closing Metathesis with a Diiodo-Ru Complex. Scope, Mechanism, and Application"
     },
     "10.1021/jacs.6c25011": {
       "doi": "10.1021/jacs.6c25011",
@@ -28161,6 +28201,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Photoredox/Palladium Dual-Catalyzed Asymmetric Hydrophosphination of Heterobicyclic Alkenes toward Chiral Oxaphos and Azaphos"
+    },
+    "10.1055/a-3042-1260": {
+      "doi": "10.1055/a-3042-1260",
+      "posted_at": "2026-12-31T17:12:57+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798737177.481849",
+      "summary_character_count": 128,
+      "summary_japanese": "キラルamino alcohol由来organoiodine(III)による酸化的環化で、軸不斉binaphtholを速度論的光学分割し、racemateから(R)-3,3′-dibromo-BINOLを49%収率、92% ee（s = 53）で回収した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Organoiodine(III)-Mediated Oxidative Kinetic Resolution of Binaphthols"
     },
     "10.1061/jenmdt.emeng-9175": {
       "doi": "10.1061/jenmdt.emeng-9175",
@@ -35570,6 +35623,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Thermodynamically Chirality-Switchable Macromolecular Phosphoramidite Ligands for Asymmetric Synthesis on the Basis of a 1,1′-Biaryl-2,2′diol Motif Fused with the Main Chain of Helical Poly(quinoxaline-2,3-diyl)"
+    },
+    "10.26434/chemrxiv.15015216/v1": {
+      "doi": "10.26434/chemrxiv.15015216/v1",
+      "posted_at": "2026-12-31T17:12:52+00:00",
+      "score": 27,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798737172.933239",
+      "summary_character_count": 101,
+      "summary_japanese": "Lindblad方程式で開放スピン・キラルネットワークを解析し、環状トポロジーが流れ演算子ノルムを増大させつつ結合上の定常電流を3.3倍超抑制すること、γ≈0.35でキラル分極が最大となることを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Topological Protection of Nonequilibrium Currents and Environment-Assisted Chiral Bias in Open Spin-Chiral Networks"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
