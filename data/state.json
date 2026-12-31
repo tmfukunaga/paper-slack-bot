@@ -31,7 +31,7 @@
     "2026-12-28": 15,
     "2026-12-29": 11,
     "2026-12-30": 14,
-    "2026-12-31": 14
+    "2026-12-31": 19
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2543,6 +2543,19 @@
       "summary_used_fallback": false,
       "title": "Circularly Polarized Lasing From Chiral Nanocrystals/Microplate Mixed-Dimensional Heterostructures"
     },
+    "10.1002/ange-26-23364": {
+      "doi": "10.1002/ange-26-23364",
+      "posted_at": "2026-12-31T13:54:43+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798725283.343759",
+      "summary_character_count": 117,
+      "summary_japanese": "ヘリカルarylamineと多重共鳴発光核をortho-phenyleneで近接させる非共有結合through-spaceキラル摂動を設計し、CPLデバイスでEQE 32.0%、gEL −8.0×10−3、半値幅29 nmを達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Intramolecular Through-Space Chiral Perturbation Enables Efficient Narrowband Circularly Polarized Luminescence"
+    },
     "10.1002/ange-26-23660": {
       "doi": "10.1002/ange-26-23660",
       "posted_at": "2026-12-18T21:36:09+00:00",
@@ -2594,6 +2607,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Efficient Catenane Syntheses by Statistical Amplification of Threading"
+    },
+    "10.1002/ange-26-25280": {
+      "doi": "10.1002/ange-26-25280",
+      "posted_at": "2026-12-31T13:54:38+00:00",
+      "score": 38,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798725278.883179",
+      "summary_character_count": 113,
+      "summary_japanese": "d-/l-tartaric acidをUCNP表面に配位させ、g_lumが10^-2級の鏡像UC-CPLを誘起した。Er3+/Tm3+コアシェルでは発光帯ごとのキロプティカル応答を分離し、透明膜で多チャネル光暗号化を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Interfacial-Chirality-Induced Upconverted Circularly Polarized Luminescence From Lanthanide-Doped Nanoparticles"
     },
     "10.1002/ange-26-25282": {
       "doi": "10.1002/ange-26-25282",
@@ -4434,6 +4460,19 @@
       "summary_used_fallback": false,
       "title": "Aggregation-Induced Charge Separation in a Redox-Active Carbenium Dye Enhances Photodynamic Activity"
     },
+    "10.1002/anie-26-23364": {
+      "doi": "10.1002/anie-26-23364",
+      "posted_at": "2026-12-31T13:54:29+00:00",
+      "score": 45,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798725269.863799",
+      "summary_character_count": 332,
+      "summary_japanese": "A noncovalent through-space chiral perturbation strategy placed a helical arylamine near a multiple-resonance emissive core using an ortho-phenylene linker, enhancing narrowband CPL. The optimized device achieved 32.0% external quantum efficiency, an electroluminescence dissymmetry factor of −8.0 × 10−3, and a 29 nm emission FWHM.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Intramolecular Through-Space Chiral Perturbation Enables Efficient Narrowband Circularly Polarized Luminescence"
+    },
     "10.1002/anie-26-23660": {
       "doi": "10.1002/anie-26-23660",
       "posted_at": "2026-12-17T17:39:37+00:00",
@@ -4550,6 +4589,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "A Borane-Cluster-Anion-Pillared Supramolecular Framework for High-Capacity CO 2 Capture and One-Step C 2 H 4 Purification From Ternary Mixtures"
+    },
+    "10.1002/anie-26-25280": {
+      "doi": "10.1002/anie-26-25280",
+      "posted_at": "2026-12-31T13:54:19+00:00",
+      "score": 48,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798725259.509369",
+      "summary_character_count": 113,
+      "summary_japanese": "d-/l-tartaric acidをUCNP表面に配位して鏡像UC-CPLを誘起し、glum≈10−2を達成した。Er3+/Tm3+コアシェルでは発光帯ごとに独立したキラル応答を示し、透明膜で多チャネル光学符号化を実証した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Interfacial-Chirality-Induced Upconverted Circularly Polarized Luminescence From Lanthanide-Doped Nanoparticles"
     },
     "10.1002/anie-26-25282": {
       "doi": "10.1002/anie-26-25282",
@@ -35505,6 +35557,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The structure of Durene (1,2,4,5-tetramethylbenzene) revisited: Molecular properties and intermolecular interactions in the solid state"
+    },
+    "10.26434/chemrxiv.15015214/v1": {
+      "doi": "10.26434/chemrxiv.15015214/v1",
+      "posted_at": "2026-12-31T13:54:34+00:00",
+      "score": 42,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798725274.131389",
+      "summary_character_count": 113,
+      "summary_japanese": "1,1′-biaryl-2,2′diolを主鎖に融合したPQXdiol由来のPQXphamを設計し、溶媒でP/Mらせんを反転させた。Cu触媒Et2Zn共役付加ではchalconeのR/S比を89:11から9:91へ切り替えた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Thermodynamically Chirality-Switchable Macromolecular Phosphoramidite Ligands for Asymmetric Synthesis on the Basis of a 1,1′-Biaryl-2,2′diol Motif Fused with the Main Chain of Helical Poly(quinoxaline-2,3-diyl)"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
