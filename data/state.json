@@ -31,7 +31,8 @@
     "2026-12-29": 11,
     "2026-12-30": 14,
     "2026-12-31": 19,
-    "2027-01-01": 16
+    "2027-01-01": 16,
+    "2027-01-02": 5
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -2582,6 +2583,19 @@
       "summary_used_fallback": false,
       "title": "Extrinsic-Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches"
     },
+    "10.1002/ange-26-23995": {
+      "doi": "10.1002/ange-26-23995",
+      "posted_at": "2027-01-01T17:26:01+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798824361.877059",
+      "summary_character_count": 112,
+      "summary_japanese": "Graphene oxide上にCucurbit[6]urilを空間的に孤立固定し、凝集を抑えて空孔・ポータル・外表面を協調的認識部位として活性化した。芳香族炭化水素の吸着容量は、空孔包接のみでなく多部位認識により増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Whole-Surface Activation of Cucurbit[6]uril on Graphene Oxide for Cooperative Hydrocarbon Separation"
+    },
     "10.1002/ange-26-24643": {
       "doi": "10.1002/ange-26-24643",
       "posted_at": "2026-12-26T21:23:40+00:00",
@@ -4524,6 +4538,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Extrinsic-Intrinsic Chirality Coupling Enables Hierarchical Chirality Transfer and Chiroptical Response Amplification in Photoswitches"
+    },
+    "10.1002/anie-26-23995": {
+      "doi": "10.1002/anie-26-23995",
+      "posted_at": "2027-01-01T17:25:49+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798824349.907719",
+      "summary_character_count": 129,
+      "summary_japanese": "Graphene Oxide上にCucurbit[6]urilを空間的に孤立化して固定化し、凝集を抑えつつcavity、portal、外表面を協働認識部位として活性化した。芳香族炭化水素の吸着容量は、cavity包接のみでなく全界面の協働利用により増大した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Whole-Surface Activation of Cucurbit[6]uril on Graphene Oxide for Cooperative Hydrocarbon Separation"
     },
     "10.1002/anie-26-24265": {
       "doi": "10.1002/anie-26-24265",
@@ -18406,6 +18433,19 @@
       "summary_used_fallback": true,
       "title": "Synthesis of Inherently Chiral Oxazole Analogues of Tetraphenylene through Asymmetric Condensation and Diversification of 1,2-Dicarbonyl Compounds"
     },
+    "10.1021/acs.orglett.6c04871": {
+      "doi": "10.1021/acs.orglett.6c04871",
+      "posted_at": "2027-01-01T17:26:16+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798824376.465839",
+      "summary_character_count": 131,
+      "summary_japanese": "配座不安定なheterobiaryl aldehydeとphosphorus ylideの有機触媒的動的速度論分割Wittig反応により、初のheterobiaryl atropisomer合成を実現し、最大88:12 erでortho-alkenyl体を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Organocatalytic Atroposelective Synthesis of Axially Chiral Heterobiaryl Alkenes via a Dynamic Kinetic Wittig Reaction"
+    },
     "10.1021/acs.orglett.6c04917": {
       "doi": "10.1021/acs.orglett.6c04917",
       "posted_at": "2026-12-30T13:40:29+00:00",
@@ -18431,6 +18471,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Synthesis of Heterogeneous Chiral Macrocycles for Enantioselective Recognition"
+    },
+    "10.1021/acs.orglett.6c05212": {
+      "doi": "10.1021/acs.orglett.6c05212",
+      "posted_at": "2027-01-01T17:26:09+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798824369.683519",
+      "summary_character_count": 428,
+      "summary_japanese": "Chiral cage compounds bearing a 3-azatricyclo[3.2.1.02,7]oct-3-ene framework were synthesized from α-(3-isoindolinonyl)propargylic alcohols and 4-substituted Hantzsch esters. A chiral phosphoric acid generated 3-alkynyl-1H-isoindol-1-ones in situ, followed by stereoselective 1,4-conjugate addition and intramolecular Diels–Alder reaction, affording the products in high to excellent yields and outstanding enantioselectivities.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Use of the Hantzsch Ester 1,4-Dihydropyridine Scaffold for the Enantioselective Construction of Chiral Cage Compounds"
     },
     "10.1021/acsabm.6c00819": {
       "doi": "10.1021/acsabm.6c00819",
@@ -36623,6 +36676,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Design of a Helical Variable-Angle End Mill for Thin-Walled Frame-Beam Components with Spatially Varying Stiffness: Machining Quality and Tool Wear"
+    },
+    "10.3390/compounds0004762664": {
+      "doi": "10.3390/compounds0004762664",
+      "posted_at": "2027-01-01T17:25:57+00:00",
+      "score": 20,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798824356.972889",
+      "summary_character_count": 117,
+      "summary_japanese": "Novozym 435による速度論的光学分割を経て(R,R)-tripyridino-crown etherを合成し、protonated 1-phenylethylamineへの蛍光滴定で見かけのエナンチオ選択性因子2.22を得た。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Synthesis and Enantiomeric Recognition of an Enantiopure Tripyridino-Crown Ether: Insights into Heteroaromatic Contributions to Enantioselectivity"
     },
     "10.3390/computation14080166": {
       "doi": "10.3390/computation14080166",
