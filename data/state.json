@@ -31,7 +31,7 @@
     "2026-12-29": 11,
     "2026-12-30": 14,
     "2026-12-31": 19,
-    "2027-01-01": 11
+    "2027-01-01": 16
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -10959,6 +10959,19 @@
       "summary_used_fallback": false,
       "title": "Excited-State Distortion Boosts Chiral Discrimination via Amplified Dissymmetry Factor in a Self-Powered Electrochemical Detection Platform"
     },
+    "10.1002/lpor.72408": {
+      "doi": "10.1002/lpor.72408",
+      "posted_at": "2027-01-01T14:30:24+00:00",
+      "score": 35,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798813824.279629",
+      "summary_character_count": 127,
+      "summary_japanese": "アキラルおよびキラルCu(I) iodide cluster hybridsを合成し、キラル体は強いCPLを示した。R/S-Ch-1の柔軟性シンチレーションスクリーンは、Ach-1を上回る20.23/21.49 lp mm−1のX線画像分解能を達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Copper(I) Iodide Cluster Scintillators Enabling Strong Circularly Polarized Luminescence and High-Resolution X-Ray Imaging"
+    },
     "10.1002/maco.70299": {
       "doi": "10.1002/maco.70299",
       "posted_at": "2026-11-05T06:47:22+00:00",
@@ -11972,6 +11985,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Exploring the Role of Structural Flexibility and Molecular Chirality of Amino Acids on the Supramolecular Assembly of Dipeptides"
+    },
+    "10.1002/smll.77518": {
+      "doi": "10.1002/smll.77518",
+      "posted_at": "2027-01-01T14:30:11+00:00",
+      "score": 45,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798813810.991599",
+      "summary_character_count": 121,
+      "summary_japanese": "L-alanine由来PDはTHFで2D hexagonal columnar orderをもつ(M)型ホモキラルらせん超構造を形成し、CBでは長距離六方充填なしにらせん性を維持した。溶媒選択により内部秩序とメソスケールらせん性を分離できた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Solvent-Controlled Decoupling of 2D Hexagonal Columnar Order and Chirality Amplification in Homochiral Helical Superstructures"
     },
     "10.1002/smm2.70121": {
       "doi": "10.1002/smm2.70121",
@@ -35713,6 +35739,45 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Hierarchical Origins of Chirality-Induced Spin Selectivity"
+    },
+    "10.26434/chemrxiv.15015280/v1": {
+      "doi": "10.26434/chemrxiv.15015280/v1",
+      "posted_at": "2027-01-01T14:30:38+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798813838.430789",
+      "summary_character_count": 112,
+      "summary_japanese": "混合ホスホン酸でアスペクト比を制御したCdSe量子ロッドを合成し、L/D-cysteineまたはhistidineで水相配位子交換した。鏡像CDはサイズ依存の励起子遷移に対応し、キラリティーは経時的・高官能化後も保持された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiroptical CdSe Quantum Rods with Different Aspect Ratios"
+    },
+    "10.26434/chemrxiv.15015316/v1": {
+      "doi": "10.26434/chemrxiv.15015316/v1",
+      "posted_at": "2027-01-01T14:30:19+00:00",
+      "score": 36,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798813819.762199",
+      "summary_character_count": 123,
+      "summary_japanese": "methoxy置換cyclic [3]spirobifluorenylene 3merOMeは、長鎖アルキル基や水素結合部位なしにorganogelを形成した。得られたxerogelは粉末の約8倍のBET比表面積と高いヨウ素吸着・再生能を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Unconventional Supramolecular Gelation of Rigid Spirobifluorene Macrocycles"
+    },
+    "10.26434/chemrxiv.15015330/v1": {
+      "doi": "10.26434/chemrxiv.15015330/v1",
+      "posted_at": "2027-01-01T14:30:31+00:00",
+      "score": 32,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798813831.129519",
+      "summary_character_count": 337,
+      "summary_japanese": "NEFlow 1.5.2 automates conformer-weighted NMR and ECD workflows for natural products on Slurm clusters while preserving atom numbering and stereochemical information. In tests on (+)-(S)-carvone, it captured two equatorial rotamers and an axial conformer, and produced 13C and 1H chemical shifts that closely matched BMRB reference data.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "NEFlow: Automated Conformer-Weighted NMR and ECD Workflows for Natural Product Structure Elucidation on Slurm Clusters"
     },
     "10.26599/nr.2026.94909050": {
       "doi": "10.26599/nr.2026.94909050",
