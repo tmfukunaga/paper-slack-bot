@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-11-30": 20,
     "2026-12-01": 5,
     "2026-12-02": 5,
     "2026-12-03": 5,
@@ -32,7 +31,7 @@
     "2026-12-29": 11,
     "2026-12-30": 14,
     "2026-12-31": 19,
-    "2027-01-01": 10
+    "2027-01-01": 11
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -25562,6 +25561,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents"
+    },
+    "10.1038/s41467-026-79945-0": {
+      "doi": "10.1038/s41467-026-79945-0",
+      "posted_at": "2027-01-01T05:21:48+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798780908.614169",
+      "summary_character_count": 382,
+      "summary_japanese": "α-Ketoester-derived triftosylhydrazones were developed as bench-stable alternatives to α-diazo esters for chiral dirhodium-catalyzed asymmetric [2+1] cycloadditions. Reactions with allenes, terminal alkynes, and methylene oxazolidinones provided diverse enantioenriched strained cyclic products, including alkylidenecyclopropanes, cyclopropenes, and spirocyclopropyl oxazolidinones.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "Triftosylhydrazones derived from α-Ketoesters as alternatives to α-diazo esters for enantioselective [2+1] cycloaddition"
     },
     "10.1038/s41467-026-79983-8": {
       "doi": "10.1038/s41467-026-79983-8",
