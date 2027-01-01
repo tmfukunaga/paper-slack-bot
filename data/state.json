@@ -32,7 +32,7 @@
     "2026-12-30": 14,
     "2026-12-31": 19,
     "2027-01-01": 16,
-    "2027-01-02": 5
+    "2027-01-02": 10
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -749,6 +749,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Conformational Reconfiguration of Helical Molecules With Tunable Molecular Conductance"
+    },
+    "10.1002/adfm.80603": {
+      "doi": "10.1002/adfm.80603",
+      "posted_at": "2027-01-01T21:35:09+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798839309.025409",
+      "summary_character_count": 127,
+      "summary_japanese": "同構造キラルハイブリッド圧電体(S-MBA)2CuCl4と臭素化体を比較し、ハロゲン結合による有機カチオン再配向の拘束が圧電応答を抑制すると示した。前者はd33=24 pC N−1、g33=729 mV m N−1を示し、柔軟発電器で43 Vを発生した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Engineering Chiral Hybrid Piezoelectrics for Flexible Energy Harvesting and Self-Powered Motion Sensing"
     },
     "10.1002/adhm.71957": {
       "doi": "10.1002/adhm.71957",
@@ -5896,6 +5909,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Anthracene-Based Tetraimidazolium Nanotube as Molecular Glue for DNA Hierarchically Chiral Assembly in Water"
+    },
+    "10.1002/anie.3914708": {
+      "doi": "10.1002/anie.3914708",
+      "posted_at": "2027-01-01T21:34:54+00:00",
+      "score": 19,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798839294.775479",
+      "summary_character_count": 105,
+      "summary_japanese": "pyranine–viologen電荷移動錯体の可逆的レドックス集合・解離と密度差対流を連結し、外場なしで点・縞・花状パターンを形成した。有限要素法と安定性解析で対流動力学、発生条件、特性波長を再現・予測した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chemically Fueled Spatiotemporal Patterns From Charge-Transfer Supramolecular Assembly"
     },
     "10.1002/anie.3935543": {
       "doi": "10.1002/anie.3935543",
@@ -30984,6 +31010,19 @@
       "summary_used_fallback": false,
       "title": "A comparative study of conventional drilling and helical milling of carbon-Kevlar hybrid thermoplastic composite"
     },
+    "10.1177/09544054261515942": {
+      "doi": "10.1177/09544054261515942",
+      "posted_at": "2027-01-01T21:35:04+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798839304.405209",
+      "summary_character_count": 104,
+      "summary_japanese": "AFRP/Al/AFRP積層材の5 mm穴加工で、実験と有限要素解析によりCMとVPHMを比較した。VPHMは最大推力を43.64–61.73%低減し、層間剥離や繊維バリ、界面剥離を抑制して穴品質を改善した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Hole machining of AFRP/Al/AFRP stacks: Conventional milling versus variable-parameter helical milling"
+    },
     "10.1177/09544062261505599": {
       "doi": "10.1177/09544062261505599",
       "posted_at": "2026-11-19T11:07:14+00:00",
@@ -32322,6 +32361,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "The Yang-Baxter equation for the chiral Potts model and integrable parafermions"
+    },
+    "10.21608/edj.2026.548240.4120": {
+      "doi": "10.21608/edj.2026.548240.4120",
+      "posted_at": "2027-01-01T21:34:59+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798839299.443729",
+      "summary_character_count": 114,
+      "summary_japanese": "人工白斑病変を付与したヒト小臼歯エナメル質でS-PRG Barrier CoatとCPP-ACPFを比較し、硬さ・色調を評価した。PRGは即時回復に優れたが、20,000回熱サイクル後の色調維持はCPP-ACPFでより安定した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Surface Microhardness Recovery and Color Stability of Artificial Enamel White Spot Lesions Treated with S-PRG Barrier Coat or Fluoridated CPP-ACP: An In Vitro Study"
     },
     "10.2174/0115680266538762261209114215": {
       "doi": "10.2174/0115680266538762261209114215",
@@ -36390,6 +36442,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Hierarchical chirality transfer and thermally induced supramolecular chirality inversion in cholesteryl schiff-base liquid crystal dimers"
+    },
+    "10.3390/act0004726212": {
+      "doi": "10.3390/act0004726212",
+      "posted_at": "2027-01-01T21:35:14+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798839314.881339",
+      "summary_character_count": 102,
+      "summary_japanese": "海底堆積物上を走行する2自由度ヘリカル駆動系の電気機械モデルと浮力可変試験装置を開発し、定常時の電流・角速度を誤差6%未満で予測した。運動学的滑りが沈下深さに依存し、最小滑り沈下域が存在することを示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Effects of Sinkage Depth on Kinematic Slip in Helical Drive Propulsion of Amphibious and Benthic Rovers"
     },
     "10.3390/analytica7030053": {
       "doi": "10.3390/analytica7030053",
