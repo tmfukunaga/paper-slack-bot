@@ -1,6 +1,5 @@
 {
   "daily_counts": {
-    "2026-12-01": 5,
     "2026-12-02": 5,
     "2026-12-03": 5,
     "2026-12-04": 10,
@@ -32,7 +31,7 @@
     "2026-12-30": 14,
     "2026-12-31": 19,
     "2027-01-01": 16,
-    "2027-01-02": 10
+    "2027-01-02": 14
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -31036,6 +31035,19 @@
       "summary_used_fallback": false,
       "title": "Stiffness modeling and dynamics analysis of a chiral-type cylindrical structure with selective deployability and collapsibility"
     },
+    "10.1177/09544070261516671": {
+      "doi": "10.1177/09544070261516671",
+      "posted_at": "2027-01-02T04:51:03+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798865463.676959",
+      "summary_character_count": 115,
+      "summary_japanese": "歯形修整を考慮したはすば遊星歯車のかみあい剛性・動応答連成解析と並進―ねじりモデルを構築し、修整で剛性変動と伝達誤差が低減した。実験では振動加速度RMSがx方向30.51%、y方向14.78%低下し、計算との差は12%未満だった。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Analysis of dynamic characteristics for helical planetary gears with tooth profile modification"
+    },
     "10.1177/09544089261509315": {
       "doi": "10.1177/09544089261509315",
       "posted_at": "2026-11-23T01:24:00+00:00",
@@ -32414,6 +32426,19 @@
       "summary_used_fallback": false,
       "title": "Catalysts Augmenting the Synthesis of Chiral Compounds and their Future Prospects: A Review"
     },
+    "10.2174/0122133461514860261221141534": {
+      "doi": "10.2174/0122133461514860261221141534",
+      "posted_at": "2027-01-02T04:51:08+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798865468.661379",
+      "summary_character_count": 107,
+      "summary_japanese": "β-cyclodextrinの包接能を利用するPd触媒Suzuki、Heck、Sonogashira C–Cカップリングを総説し、水系での基質可溶化、反応性向上、中間体・遷移状態安定化によるbiaryl構築を扱う。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "β-Cyclodextrin: An Efficient Supramolecular Catalyst for Cross-Coupling Reactions"
+    },
     "10.2174/0129504023485704260820173552": {
       "doi": "10.2174/0129504023485704260820173552",
       "posted_at": "2026-09-06T04:40:14+00:00",
@@ -32556,6 +32581,32 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Analisis Sekumder Dinamika Akumulasi Energi Termal Sensibel Air Dari Panas Buang Kondensor AC Split 2 PK Pada Variasi Helical Coil"
+    },
+    "10.24176/cra.v9i4.19035": {
+      "doi": "10.24176/cra.v9i4.19035",
+      "posted_at": "2027-01-02T04:51:16+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798865476.713689",
+      "summary_character_count": 107,
+      "summary_japanese": "CPP GundihのFin-Fan Cooler E-0205A1を振動・部品・保全記録およびFTAで解析し、shaft・bearing摩耗と4要因を特定した。補修・alignment後、再使用可能と判定された。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Uji Eksperimental Kegagalan Fin-fan Cooler dengan Metode Fault Tree Analysis di CPP Gundih"
+    },
+    "10.24176/cra.v9i4.19042": {
+      "doi": "10.24176/cra.v9i4.19042",
+      "posted_at": "2027-01-02T04:51:23+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798865483.888679",
+      "summary_character_count": 407,
+      "summary_japanese": "Mechanical seal leakage in the AGRU centrifugal pump P-0201C was analyzed using predictive-maintenance data, dismantling inspection, dimensional measurements, and fault tree analysis. Thermal aging of the bearing isolator O-ring after 13 years of service was identified as the most supported root cause. Following component replacement and alignment, the pump passed a test run and was deemed ready for use.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "ANALISIS KEGAGALAN MECHANICAL SEAL PADA POMPA SENTRIFUGAL SOLVENT CHARGE P-0201C MENGGUNAKAN METODE FAULT TREE ANALYSIS DI CPP GUNDIH"
     },
     "10.24214/jcbps.a.16.4.52842": {
       "doi": "10.24214/jcbps.a.16.4.52842",
