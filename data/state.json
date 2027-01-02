@@ -31,7 +31,8 @@
     "2026-12-30": 14,
     "2026-12-31": 19,
     "2027-01-01": 16,
-    "2027-01-02": 19
+    "2027-01-02": 19,
+    "2027-01-03": 2
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -30164,6 +30165,19 @@
       "summary_used_fallback": false,
       "title": "Exergo-energetic evaluation and predictive modeling of a double helical coil air heater for sustainable energy applications"
     },
+    "10.1109/jsen.2026.3767723": {
+      "doi": "10.1109/jsen.2026.3767723",
+      "posted_at": "2027-01-02T16:17:13+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798906633.297659",
+      "summary_character_count": 116,
+      "summary_japanese": "螺旋コア光ファイバとpolyurethane被覆を用いる分布型ハイドロフォンを設計し、最適pitch 6 mm・被覆厚5 mmを導出した。10–250 Hzで平均感度−147 dB、最小検出圧力0.794 mPa/√Hzを達成した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "High-Sensitivity Ultra-Fine-Diameter Fiber-Optic Hydrophone Based on Helical Optical Fiber"
+    },
     "10.1111/andr.70353": {
       "doi": "10.1111/andr.70353",
       "posted_at": "2026-08-29T10:05:43+00:00",
@@ -36129,6 +36143,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Pedagogical Practices in Early Childhood Development: Roles of Facilitators in Community School ECD Centres"
+    },
+    "10.3126/jgmc-n.v19i2.95982": {
+      "doi": "10.3126/jgmc-n.v19i2.95982",
+      "posted_at": "2027-01-02T16:17:17+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798906637.382749",
+      "summary_character_count": 120,
+      "summary_japanese": "交通事故でantihelix軟骨欠損を伴う左耳介裂創を呈した23歳女性に、debridementと軟骨修復後、conchalおよびhelical rim advancement flapsを併用した再建を行い、合併症なく耳介輪郭を保持した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Conchal and helical rim advancement flaps for avulsed antihelix reconstruction of pinna"
     },
     "10.3126/shantij.v5i1.100817": {
       "doi": "10.3126/shantij.v5i1.100817",
