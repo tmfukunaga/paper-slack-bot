@@ -31,7 +31,7 @@
     "2026-12-30": 14,
     "2026-12-31": 19,
     "2027-01-01": 16,
-    "2027-01-02": 14
+    "2027-01-02": 19
   },
   "posted": {
     "10.1002/1873-3468.70458": {
@@ -1347,6 +1347,19 @@
       "summary_used_fallback": false,
       "title": "Magnetic Programming of Chiral Mechanical Metamaterials"
     },
+    "10.1002/adma.76351": {
+      "doi": "10.1002/adma.76351",
+      "posted_at": "2027-01-02T13:00:52+00:00",
+      "score": 16,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798894852.678729",
+      "summary_character_count": 87,
+      "summary_japanese": "CB[6]@PEI超分子複合体を界面重合して、CB[6]空孔を低抵抗サブナノチャネルとする膜を作製した。湿潤条件でCO2透過度906 GPU、CO2/N2選択性40を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Supramolecular Membranes With Bioinspired Lubricated Subnanochannels for High-Efficiency Gas Separation"
+    },
     "10.1002/adom.71455": {
       "doi": "10.1002/adom.71455",
       "posted_at": "2026-07-20T09:43:17+00:00",
@@ -2022,6 +2035,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Chirality-Directed Magnetic Capture and Recycling of Homogeneous Organocatalysts"
+    },
+    "10.1002/adsc.70987": {
+      "doi": "10.1002/adsc.70987",
+      "posted_at": "2027-01-02T13:01:00+00:00",
+      "score": 15,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798894860.128499",
+      "summary_character_count": 308,
+      "summary_japanese": "A transition-metal-free, N-heterocyclic carbene-catalyzed oxidative [3 + 3] annulation was developed for atroposelective synthesis of N─N axially chiral carbazoles. Under mild metal-free conditions, the method afforded a broad range of products in moderate to excellent yields with high enantioselectivities.",
+      "summary_language": "en",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": true,
+      "title": "N -Heterocyclic Carbene-Catalyzed (3 + 3) Annulation for the Atroposelective Synthesis of N─N Axially Chiral Carbazoles"
     },
     "10.1002/advs.202522741": {
       "doi": "10.1002/advs.202522741",
@@ -8476,6 +8502,19 @@
       "summary_used_fallback": false,
       "title": "44pi Core-Modified Decaphyrin: Synthesis, Spectral and Computational Studies"
     },
+    "10.1002/asia.71117": {
+      "doi": "10.1002/asia.71117",
+      "posted_at": "2027-01-02T13:00:44+00:00",
+      "score": 29,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798894844.309409",
+      "summary_character_count": 93,
+      "summary_japanese": "L-又はD-cysteineで機能化したCdSe/CdS量子ロッドをLS/LB法で秩序配列し、三転写ブロック間を45°回転積層することで、|glum|を4.41×10−2まで増大させた。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Enhancing Circularly Polarized Luminescence in CdSe/CdS Quantum Rod Films Through Ligand Functionalization and Twisted Interfacial Assembly"
+    },
     "10.1002/bio.70656": {
       "doi": "10.1002/bio.70656",
       "posted_at": "2026-10-31T23:59:15+00:00",
@@ -10438,6 +10477,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Aldehyde-End-Capped Chiral 1,4-Phenylene-Based pi-Conjugated Dyes With Nonreciprocal Chiroptical Properties in Thin Films"
+    },
+    "10.1002/ejoc.71099": {
+      "doi": "10.1002/ejoc.71099",
+      "posted_at": "2027-01-02T13:00:37+00:00",
+      "score": 39,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798894837.709369",
+      "summary_character_count": 120,
+      "summary_japanese": "キラルheliceneとxanthene coreを融合した(P)/(M)-6H-TG・6H-PGを合成し、約530 nmの緑色発光と鏡像CD/CPLを確認した。フッ素化6H-PGは低pKaを示し、HeLa細胞内への取り込みと発光を示した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "Chiral Fluoresceins: Merging Prototropic Scaffolds With Chiroptical Properties"
     },
     "10.1002/elan.70232": {
       "doi": "10.1002/elan.70232",
@@ -36259,6 +36311,19 @@
       "summary_model": "gpt-5.6-terra",
       "summary_used_fallback": false,
       "title": "Dc generation in Weyl semimetals MnZn1-х(Cr,Fe)xSb"
+    },
+    "10.31788/rjc.2027.20110025": {
+      "doi": "10.31788/rjc.2027.20110025",
+      "posted_at": "2027-01-02T13:00:49+00:00",
+      "score": 18,
+      "slack_channel_id": "C0BJ2U6NNG4",
+      "slack_ts": "1798894849.008849",
+      "summary_character_count": 132,
+      "summary_japanese": "スチレン‐divinylbenzene共重合体にaza-・thia-crown etherを固定化し、水・メタノール中の金属イオン吸着を評価した。硫黄含有macrocycleはPb2+、Hg2+に高い吸着を示し、選択性は硫黄数、空孔径、溶媒などの組合せに依存した。",
+      "summary_language": "ja",
+      "summary_model": "gpt-5.6-terra",
+      "summary_used_fallback": false,
+      "title": "POLYMERIC AZA- AND THIACROWNETHERSASSELECTIVE SORBENTS WITH ENHANCEDSORPTIONOFHg 2+ AND Pb 2+ IONS"
     },
     "10.32972/dms.2012.016": {
       "doi": "10.32972/dms.2012.016",
